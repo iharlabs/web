@@ -1,6 +1,6 @@
 // Empresa de ejemplo para las capturas de la web (datos inventados: «Vértice Comercial, S.L.»).
 // Sale de la del vídeo del Cash Flow (video-anuncio/fuentes/seed.ts), adaptada a Flow.
-// Uso, con la API de Flow sin claves en el puerto 8791: npx tsx herramientas/flow-semilla.ts
+// Uso, con la API de Flow sin claves en el puerto 8791: COLOR_MARCA=#0a0a0a npx tsx herramientas/flow-semilla.ts
 import { newProject, newBank } from '../../Cash Flow Empresas/src/model/defaults';
 import { C, newId } from '../../Cash Flow Empresas/src/model/concepts';
 import { compute } from '../../Cash Flow Empresas/src/model/engine';
@@ -195,6 +195,8 @@ function facturae(n: number, emisor: string, nif: string, fecha: string, vence: 
 async function main() {
   const otras = ['Panadería Ríos', 'Taller Moreno e Hijos', 'Clínica Dental Sonrisa', 'Hostal El Mirador', 'Óptica Centro', 'Estudio Lago Arquitectos', 'Frutas del Valle', 'Gimnasio Forma', 'Librería La Página', 'Bodegas Sierra Alta', 'Consultora Norte', 'Floristería Jazmín', 'Restaurante La Brasa', 'Academia Idiomas Plus'];
   const doc = build();
+  // color de marca de la empresa de ejemplo (la web va en negro): COLOR_MARCA=#0a0a0a
+  if (process.env.COLOR_MARCA) doc.settings = { ...doc.settings, marca: { ...doc.settings?.marca, color: process.env.COLOR_MARCA } };
   const fs = await import('node:fs');
   fs.mkdirSync("herramientas/datos", { recursive: true });
   fs.writeFileSync("herramientas/datos/movimientos_santander_noviembre.csv", extracto, 'latin1');

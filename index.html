@@ -3,15 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ihar Labs · De Excel a su propia aplicación</title>
-  <meta name="description" content="Convertimos la hoja de Excel que sostiene su empresa en una aplicación propia: con usuarios, móvil, historial y sus mismos números. Precio cerrado antes de empezar y puesta en marcha con usted.">
-  <meta name="theme-color" content="#060913">
+  <title>Ihar Labs · Aplicaciones y automatizaciones con IA para tu empresa</title>
+  <meta name="description" content="Creamos aplicaciones, automatizamos tareas y conectamos los programas de tu empresa, con inteligencia artificial donde ayuda. Primera conversación sin coste.">
+  <meta name="theme-color" content="#f5f4f0">
+  <link rel="canonical" href="https://iharlabs.com/">
   <link rel="icon" href="img/marca.svg" type="image/svg+xml">
-  <link rel="preload" href="fuentes/geist-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="img/flow/inicio.webp" as="image">
-  <meta property="og:title" content="Ihar Labs · De Excel a su propia aplicación">
-  <meta property="og:description" content="Su hoja de Excel, convertida en una aplicación de verdad. Precio cerrado y puesta en marcha con usted.">
-  <meta property="og:image" content="https://iharlabs.com/img/flow/inicio.webp">
+  <link rel="preload" href="fuentes/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <meta property="og:title" content="Ihar Labs · Aplicaciones y automatizaciones para tu empresa">
+  <meta property="og:description" content="Aplicaciones, automatizaciones y programas conectados, con inteligencia artificial donde ayuda.">
+  <meta property="og:image" content="https://iharlabs.com/img/compartir.png">
+  <meta property="og:url" content="https://iharlabs.com/">
   <meta property="og:type" content="website">
   <link rel="stylesheet" href="estilos.css">
 </head>
@@ -20,360 +21,348 @@
 
 <header class="barra" id="arriba">
   <div class="cont barra-in">
-    <a class="logo" href="#arriba" aria-label="Ihar Labs, inicio"><img src="img/marca.svg" alt="" width="32" height="32"><span>Ihar Labs</span></a>
+    <a class="logo" href="#arriba" aria-label="Ihar Labs, inicio"><span class="logo-palabra"><b>Ihar</b>Labs</span></a>
     <nav class="menu" aria-label="Secciones">
-      <a href="#apps">Apps hechas</a>
-      <a href="#medida">A medida</a>
-      <a href="#comparativa">Alternativas</a>
-      <a href="#como">Cómo funciona</a>
+      <a href="#como">Así trabajamos</a>
+      <a href="#servicios">Qué hacemos</a>
+      <a href="#apps">Aplicaciones</a>
+      <a href="#ejemplos">Ejemplos</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="btn btn-prim btn-peq" href="#contacto">Convertir mi Excel</a>
+    <a class="btn btn-prim btn-peq" href="#contacto">Cuéntanos tu caso</a>
   </div>
 </header>
 
 <main id="principal">
 
 <!-- ======================= portada ======================= -->
-<section class="portada">
-  <div class="cont">
-    <div class="portada-txt" data-entrada>
-      <p class="pill"><span class="pill-punto"></span>Para empresas que viven en Excel</p>
-      <h1>De <span class="celda">Excel</span> a su <span class="brillo">propia aplicación</span>.</h1>
-      <p class="entrada">Convertimos la hoja de cálculo que sostiene su empresa en una aplicación de verdad: con usuarios, móvil, historial y sus mismos números. Con precio cerrado y puesta en marcha con usted.</p>
+<section class="portada i-portada">
+  <div class="cont i-portada-rejilla">
+    <div class="i-portada-texto">
+      <h1 class="i-marca">Ihar Labs</h1>
+      <p class="i-que">Aplicaciones y automatizaciones para tu empresa</p>
+      <p class="i-promesa">No vendemos horas ni informes: te dejamos funcionando la aplicación, la automatización o la conexión entre tus programas.</p>
       <div class="acciones">
-        <a class="btn btn-prim btn-grande" href="#contacto">Convertir mi Excel</a>
-        <a class="btn btn-sec btn-grande" href="#apps">Ver las apps ya hechas</a>
+        <a class="btn btn-prim" href="#contacto">Cuéntanos tu caso</a>
+        <a class="btn btn-sec" href="#como">Así trabajamos</a>
       </div>
-      <ul class="sellos">
-        <li>Precio cerrado antes de empezar</li>
-        <li>Una cuota por empresa, no por usuario</li>
-        <li>Datos en la Unión Europea</li>
-      </ul>
+      <p class="i-prueba"><b>2</b><span>aplicaciones propias,<br>hechas por nosotros</span></p>
     </div>
-
-    <!-- la conversión, en bucle: la hoja de cálculo se convierte sola en la aplicación -->
-    <figure class="escena" data-entrada>
-      <div class="escena-cab" aria-hidden="true">
-        <span class="archivo"><i class="ico-hoja"></i>CASH FLOW v42 definitivo FINAL.xlsm</span>
-        <span class="escena-via"><b></b></span>
-        <span class="archivo archivo-app"><img src="img/flow/icono-flow.png" alt="" width="20" height="20">flow.iharlabs.com</span>
-      </div>
-      <div class="escena-marco">
-        <div class="escena-excel" aria-hidden="true">
-          <div class="hoja">
-            <div class="hoja-barra"><span class="hoja-celda">D14</span><span class="hoja-fx">=SI(D12-D13&lt;&gt;0;"NO CUADRA";"ok")</span></div>
-            <table class="hoja-tabla">
-              <thead>
-                <tr><th class="n"></th><th>A</th><th>B</th><th>C</th><th>D</th><th>E</th></tr>
-              </thead>
-              <tbody>
-                <tr><td class="n">1</td><td class="tit" colspan="5">CASH FLOW SANTANDER 2026 (v42 definitivo FINAL)</td></tr>
-                <tr><td class="n">2</td><td class="enc">CONCEPTO</td><td class="enc num">oct 1ª</td><td class="enc num">oct 2ª</td><td class="enc num">oct 3ª</td><td class="enc num">TOTAL</td></tr>
-                <tr><td class="n">3</td><td>Saldo inicial</td><td class="num">412.907,30</td><td class="num">428.611,02</td><td class="num">441.230,15</td><td class="num"></td></tr>
-                <tr><td class="n">4</td><td>RE Cobro transferencia clientes</td><td class="num">24.812,40</td><td class="num">26.330,15</td><td class="num">27.418,60</td><td class="num">78.561,15</td></tr>
-                <tr><td class="n">5</td><td>RE Cobros tienda online</td><td class="num">6.102,33</td><td class="num">5.874,20</td><td class="num">6.455,18</td><td class="num">18.431,71</td></tr>
-                <tr><td class="n">6</td><td>RE Traspaso de CaixaBank</td><td class="num">18.400,00</td><td class="num">17.900,00</td><td class="num">19.100,00</td><td class="num">55.400,00</td></tr>
-                <tr><td class="n">7</td><td>RS Pago proveedores</td><td class="num">-14.962,80</td><td class="num">-9.311,45</td><td class="num">-16.204,10</td><td class="num">-40.478,35</td></tr>
-                <tr><td class="n">8</td><td>RS Nóminas</td><td class="num"></td><td class="num"></td><td class="num">-33.072,00</td><td class="num">-33.072,00</td></tr>
-                <tr><td class="n">9</td><td>RS Seguros sociales</td><td class="num">-10.981,20</td><td class="num"></td><td class="num"></td><td class="num">-10.981,20</td></tr>
-                <tr><td class="n">10</td><td>RS Alquiler local</td><td class="num">-3.872,00</td><td class="num"></td><td class="num"></td><td class="num">-3.872,00</td></tr>
-                <tr><td class="n">11</td><td>RS Varios (ver hoja 3)</td><td class="num">-3.794,01</td><td class="num">-28.173,77</td><td class="num">-5.650,99</td><td class="num err">#¡REF!</td></tr>
-                <tr><td class="n">12</td><td class="neg">Saldo final</td><td class="num neg">428.611,02</td><td class="num neg">441.230,15</td><td class="num neg">439.276,84</td><td class="num"></td></tr>
-                <tr><td class="n">13</td><td>Saldo según banco</td><td class="num">428.611,02</td><td class="num">441.230,15</td><td class="num">439.124,44</td><td class="num"></td></tr>
-                <tr><td class="n">14</td><td>Cuadre</td><td class="num ok">ok</td><td class="num ok">ok</td><td class="num mal sel">NO CUADRA</td><td class="num"></td></tr>
-              </tbody>
-            </table>
-            <div class="hoja-pestanas"><span class="on">Santander</span><span>BBVA</span><span>Caixa</span><span>Resumen (no tocar)</span><span>Hoja3</span></div>
-          </div>
-        </div>
-        <div class="escena-app">
-          <img src="img/flow/inicio.webp" alt="La misma tesorería convertida en aplicación: posición, cash flow del año, bancos cuadrados y evolución" width="1680" height="1050">
-        </div>
-        <div class="escena-haz" aria-hidden="true"></div>
-      </div>
-      <figcaption>La misma empresa y los mismos números, antes y después. Empresa y cifras de ejemplo.</figcaption>
-    </figure>
-  </div>
-</section>
-
-<!-- lo que se oye en una oficina con Excel -->
-<div class="cinta" aria-hidden="true">
-  <div class="cinta-in">
-    <span>#¡REF!</span><span>Copia de Copia de PRESUPUESTO (2).xlsx</span><span>¿Quién ha tocado la fórmula?</span><span>v42_definitivo_FINAL.xlsm</span><span>#¡VALOR!</span><span>«No abrir sin avisar a Marta»</span><span>El archivo está bloqueado por otro usuario</span><span>#¡DIV/0!</span><span>«Te lo reenvío, que el mío es el bueno»</span><span>Resumen (no tocar)</span>
-    <span>#¡REF!</span><span>Copia de Copia de PRESUPUESTO (2).xlsx</span><span>¿Quién ha tocado la fórmula?</span><span>v42_definitivo_FINAL.xlsm</span><span>#¡VALOR!</span><span>«No abrir sin avisar a Marta»</span><span>El archivo está bloqueado por otro usuario</span><span>#¡DIV/0!</span><span>«Te lo reenvío, que el mío es el bueno»</span><span>Resumen (no tocar)</span>
-  </div>
-</div>
-
-<!-- ======================= excel frente a app ======================= -->
-<section class="secc" id="diferencia">
-  <div class="cont">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Qué cambia</p>
-      <h2>Lo que su Excel no puede hacer. Y su aplicación, sí.</h2>
-      <p>Excel es una maravilla para empezar. El problema llega cuando la empresa entera depende de un archivo.</p>
-    </div>
-    <div class="dif" data-revelar>
-      <div class="dif-cab"><span><i class="ico-hoja"></i>Con su Excel</span><span><i class="ico-app"></i>Con su aplicación</span></div>
-      <div class="dif-fila"><p class="menos">Vive en un archivo que va y viene por correo.</p><p class="mas">Un enlace. Cada persona entra con su usuario y ve lo que le toca.</p></div>
-      <div class="dif-fila"><p class="menos">Una fórmula tocada sin querer lo descuadra todo.</p><p class="mas">Los cálculos están protegidos y probados. Nadie los rompe.</p></div>
-      <div class="dif-fila"><p class="menos">Solo se usa bien en un ordenador.</p><p class="mas">Funciona en el móvil, instalada como una app más.</p></div>
-      <div class="dif-fila"><p class="menos">Nadie sabe quién cambió qué, ni cuándo.</p><p class="mas">Historial de cambios con nombre y fecha, y deshacer.</p></div>
-      <div class="dif-fila"><p class="menos">Copiar y pegar del banco, de las facturas, de otro Excel.</p><p class="mas">Importa extractos y lee facturas sola. Usted solo revisa.</p></div>
-      <div class="dif-fila"><p class="menos">«v42 definitivo FINAL (2).xlsx»</p><p class="mas">Una sola versión, siempre al día, con copias de seguridad.</p></div>
+    <div class="i-foto">
+      <img src="img/flow/inicio.webp" alt="Flow, una de nuestras aplicaciones, con una empresa de ejemplo: tesorería, cash flow del año y evolución" width="1680" height="1050">
+      <p class="i-insignia"><img src="img/flow/icono-flow.png" alt="" width="40" height="40"><span><b>Flow, nuestra app de cash flow</b><a href="flow/">Conócela</a></span></p>
     </div>
   </div>
 </section>
 
-<!-- ======================= apps hechas ======================= -->
-<section class="secc" id="apps">
-  <div class="cont">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Apps hechas</p>
-      <h2>Dos Excel que ya son aplicaciones</h2>
-      <p>No es teoría. Las dos nacieron de una hoja de cálculo y hoy se usan cada día. Puede contratarlas tal cual o pedirnos la suya.</p>
-    </div>
-
-    <article class="app" data-revelar>
-      <div class="app-txt">
-        <div class="origen"><span class="archivo"><i class="ico-hoja"></i>CASH FLOW.xlsm</span><i class="flecha"></i><span class="archivo archivo-app"><img src="img/flow/icono-flow.png" alt="" width="20" height="20">Flow</span></div>
-        <p class="estado ok">Disponible</p>
-        <h3>Flow: la tesorería de su empresa, clara y al día</h3>
-        <p>Era una plantilla de cash flow por decenas, con cuarenta versiones. Hoy es una aplicación: lo que entra y sale de cada banco, lo que falta por cobrar y pagar, y cuánto dinero tendrá dentro de un mes.</p>
-        <ul class="lista">
-          <li>Sube el extracto del banco y se clasifica solo. Aprende de cada corrección.</li>
-          <li>Una foto de una factura y ya está en la previsión, con su vencimiento.</li>
-          <li>Cada decena se cuadra con el banco. Si algo no coincide, lo señala.</li>
-          <li>Posición de tesorería, comparativa y gráficas. También en el móvil.</li>
-        </ul>
-        <div class="tarifa">
-          <div class="tarifa-precio"><b>30 días</b><span>de prueba gratis, sin tarjeta</span></div>
-          <ul>
-            <li>Puesta en marcha con nosotros, con su Excel importado</li>
-            <li>Una cuota por empresa, sin pagar por usuario</li>
-            <li>Sin permanencia</li>
-          </ul>
-        </div>
-        <div class="acciones">
-          <a class="btn btn-prim" href="#contacto" data-interes="Flow (tesorería)">Probar Flow 30 días</a>
-          <a class="btn btn-sec" href="flow/">Ver Flow por dentro</a>
-        </div>
-      </div>
-      <div class="app-vis">
-        <div class="pestanas" role="tablist" aria-label="Pantallas de Flow">
-          <button type="button" role="tab" aria-selected="true" data-img="img/flow/inicio.webp" data-alt="Inicio de Flow: posición de tesorería, cash flow del año y evolución por decenas">Inicio</button>
-          <button type="button" role="tab" aria-selected="false" data-img="img/flow/graficas.webp" data-alt="Gráficas de Flow: posición de tesorería, en qué se va el dinero, cash flow por mes">Gráficas</button>
-          <button type="button" role="tab" aria-selected="false" data-img="img/flow/posicion.webp" data-alt="Posición de tesorería por decenas, con cada decena cuadrada con el banco">Posición</button>
-          <button type="button" role="tab" aria-selected="false" data-img="img/flow/comparativa.webp" data-alt="Comparativa de un año con el anterior">Comparativa</button>
-        </div>
-        <div class="marco">
-          <img class="pant" src="img/flow/inicio.webp" alt="Inicio de Flow: posición de tesorería, cash flow del año y evolución por decenas" width="1680" height="1050" loading="lazy">
-        </div>
-        <div class="tel"><img src="img/flow/movil-inicio.webp" alt="Flow en el móvil" width="640" height="1385" loading="lazy"></div>
-        <p class="nota">Empresa y cifras de ejemplo.</p>
-      </div>
-    </article>
-
-    <article class="app app-inv" data-revelar>
-      <div class="app-txt">
-        <div class="origen"><span class="archivo"><i class="ico-hoja"></i>CALENDARIO LABORAL.xlsm</span><i class="flecha"></i><span class="archivo archivo-app"><i class="ico-app"></i>Turnos</span></div>
-        <p class="estado espera">En uso en farmacias · para otras empresas, lista de espera</p>
-        <h3>Turnos y fichaje: el cuadrante de todo el equipo</h3>
-        <p>Era una plantilla de calendario laboral. Hoy es la aplicación con la que farmacias planifican turnos, vacaciones y guardias, y registran la jornada.</p>
-        <ul class="lista">
-          <li>Cuadrante mensual con horas, convenio y cobertura por franjas.</li>
-          <li>Fichaje desde el móvil o una tableta en la entrada, comparado con el turno.</li>
-          <li>Vacaciones y cambios de turno pedidos desde el móvil.</li>
-          <li>Un asistente propone cómo cubrir una baja respetando el convenio.</li>
-        </ul>
-        <div class="tarifa tarifa-sola">
-          <ul>
-            <li>Una cuota por empresa, sin pagar por empleado</li>
-            <li>Puesta en marcha con nosotros</li>
-            <li>Le avisamos cuando abramos plazas</li>
-          </ul>
-        </div>
-        <div class="acciones">
-          <a class="btn btn-prim" href="#contacto" data-interes="Turnos y fichaje">Apuntarme a la lista</a>
-        </div>
-      </div>
-      <div class="app-vis">
-        <div class="pestanas" role="tablist" aria-label="Pantallas de Turnos">
-          <button type="button" role="tab" aria-selected="true" data-img="img/turnos/turnos-cuadrante.webp" data-alt="Cuadrante mensual del equipo, con los turnos de cada persona y las horas del mes">Cuadrante</button>
-          <button type="button" role="tab" aria-selected="false" data-img="img/turnos/turnos-asistente.webp" data-alt="El asistente propone cómo cubrir una baja respetando el convenio">Asistente</button>
-        </div>
-        <div class="marco">
-          <img class="pant" src="img/turnos/turnos-cuadrante.webp" alt="Cuadrante mensual del equipo, con los turnos de cada persona y las horas del mes" width="1430" height="894" loading="lazy">
-        </div>
-        <div class="tel"><img src="img/turnos/m_hoy.webp" alt="La pantalla «Hoy» en el móvil: quién trabaja y quién falta" width="640" height="1385" loading="lazy"></div>
-        <p class="nota">Farmacia y personas de ejemplo.</p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<!-- ======================= a medida: tres tamaños (sin precios publicados desde el 11-11-2026) ======================= -->
-<section class="secc" id="medida">
-  <div class="cont">
-    <div class="secc-cab centro" data-revelar>
-      <p class="pill">A medida</p>
-      <h2>Y ahora, el suyo. Con precio cerrado.</h2>
-      <p>Tres tamaños, según lo que hace su Excel. Nos lo enseña y le decimos el precio, por escrito, antes de empezar.</p>
-    </div>
-    <div class="packs">
-      <article class="pack" data-revelar>
-        <h3>Hoja</h3>
-        <p class="pack-para">Un Excel de una hoja: un registro, un listado, un control.</p>
-        <ul class="lista">
-          <li>Hasta tres pantallas</li>
-          <li>Sus datos actuales, importados</li>
-          <li>Usuarios y permisos</li>
-          <li>Funciona en el móvil</li>
-        </ul>
-        <a class="btn btn-sec" href="#contacto" data-interes="Convertir mi Excel en aplicación">Pedir precio de Hoja</a>
-      </article>
-      <article class="pack pack-top" data-revelar>
-        <p class="pack-sello">El más habitual</p>
-        <h3>Libro</h3>
-        <p class="pack-para">Un Excel con varias hojas que se hablan entre sí.</p>
-        <ul class="lista">
-          <li>Todo lo de Hoja</li>
-          <li>Sus fórmulas y cálculos entre hojas</li>
-          <li>Informes y gráficas</li>
-          <li>Exporta a Excel y a PDF</li>
-          <li>Historial de cambios</li>
-        </ul>
-        <a class="btn btn-prim" href="#contacto" data-interes="Convertir mi Excel en aplicación">Pedir precio de Libro</a>
-      </article>
-      <article class="pack" data-revelar>
-        <h3>Macro</h3>
-        <p class="pack-para">Un Excel con macros, o que quiere ir más allá.</p>
-        <ul class="lista">
-          <li>Todo lo de Libro</li>
-          <li>Lee facturas, PDF y extractos con IA</li>
-          <li>Se conecta con sus otros programas</li>
-          <li>Varias empresas o sedes</li>
-        </ul>
-        <a class="btn btn-sec" href="#contacto" data-interes="Convertir mi Excel en aplicación">Pedir precio de Macro</a>
-      </article>
-    </div>
-    <ul class="siempre" data-revelar>
-      <li>Puesta en marcha con usted</li>
-      <li>Una cuota por empresa, entren 3 o 30 personas</li>
-      <li>Servidor y copias en la Unión Europea</li>
-      <li>Sus datos se descargan cuando quiera</li>
-    </ul>
-    <p class="pie-nota" data-revelar>El precio tiene dos partes: la conversión, que se paga una vez, y una cuota mensual por empresa con servidor, copias de seguridad, soporte y pequeños ajustes. ¿No sabe cuál es su tamaño? <a href="#contacto">Enséñenos su Excel</a> y se lo decimos.</p>
-  </div>
-</section>
-
-<!-- ======================= alternativas ======================= -->
-<section class="secc" id="comparativa">
-  <div class="cont">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Alternativas</p>
-      <h2>Las otras maneras de salir de Excel</h2>
-      <p>Las hemos mirado todas. Esto es lo que cuestan y lo que no cuentan.</p>
-    </div>
-    <div class="tabla" role="table" aria-label="Comparativa de alternativas" data-revelar>
-      <div class="tabla-fila tabla-cab" role="row"><span role="columnheader">Opción</span><span role="columnheader">Cuánto cuesta</span><span role="columnheader">Quién lo hace</span><span role="columnheader">La pega</span></div>
-      <div class="tabla-fila" role="row"><b role="cell">Seguir con Excel</b><span role="cell" data-t="Cuánto cuesta">Nada, salvo las horas que se pierden</span><span role="cell" data-t="Quién lo hace">Usted</span><span role="cell" data-t="La pega">Errores, versiones y una sola persona que lo entiende</span></div>
-      <div class="tabla-fila" role="row"><b role="cell">Herramientas para hacérselo usted</b><span role="cell" data-t="Cuánto cuesta">De 5 a 20 $ por usuario y mes, o planes de 50 a 300 $ al mes</span><span role="cell" data-t="Quién lo hace">Usted, en sus ratos libres</span><span role="cell" data-t="La pega">Hay que aprenderlas, se paga por usuario y tienen límites</span></div>
-      <div class="tabla-fila" role="row"><b role="cell">Un programa genérico</b><span role="cell" data-t="Cuánto cuesta">De 4 a 8 € por empleado y mes, o de 59 a 119 € al mes</span><span role="cell" data-t="Quién lo hace">Ya está hecho</span><span role="cell" data-t="La pega">Se adapta usted al programa, no el programa a usted</span></div>
-      <div class="tabla-fila" role="row"><b role="cell">Una agencia de software</b><span role="cell" data-t="Cuánto cuesta">Desde 5.000 €, y de 200 a 800 € al mes de mantenimiento</span><span role="cell" data-t="Quién lo hace">Un equipo, en meses</span><span role="cell" data-t="La pega">Presupuestos abiertos y plazos largos</span></div>
-      <div class="tabla-fila tabla-nos" role="row"><b role="cell">Ihar Labs</b><span role="cell" data-t="Cuánto cuesta">Precio cerrado, según el tamaño de su Excel. Se lo decimos al verlo</span><span role="cell" data-t="Quién lo hace">Nosotros, con usted</span><span role="cell" data-t="La pega">Hacemos pocas a la vez: hay lista de espera</span></div>
-    </div>
-    <p class="pie-nota" data-revelar>Precios públicos orientativos de cada tipo de alternativa, consultados en noviembre de 2026. Pueden variar.</p>
-  </div>
-</section>
-
-<!-- ======================= calculadora ======================= -->
-<section class="secc" id="coste">
-  <div class="cont calc-secc">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Calculadora</p>
-      <h2>¿Cuánto le cuesta su Excel cada año?</h2>
-      <p>El Excel parece gratis. Lo que cuesta son las horas de copiar, pegar, cuadrar y arreglar. Haga la cuenta con sus números.</p>
-    </div>
-    <form class="calc tarjeta" aria-label="Calculadora del coste de su Excel" onsubmit="return false" data-revelar>
-      <div class="calc-campo">
-        <label for="c-personas">Personas que trabajan con él</label>
-        <output for="c-personas" data-o="personas">3</output>
-        <input id="c-personas" type="range" min="1" max="20" value="3" data-i="personas">
-      </div>
-      <div class="calc-campo">
-        <label for="c-horas">Horas a la semana, cada una</label>
-        <output for="c-horas" data-o="horas">3 h</output>
-        <input id="c-horas" type="range" min="1" max="15" value="3" data-i="horas">
-      </div>
-      <div class="calc-campo">
-        <label for="c-coste">Coste de una hora de trabajo</label>
-        <output for="c-coste" data-o="coste">25 €</output>
-        <input id="c-coste" type="range" min="15" max="60" step="1" value="25" data-i="coste">
-      </div>
-      <div class="calc-res" aria-live="polite">
-        <div><span>Horas al año</span><b data-o="horasAnyo">414 h</b></div>
-        <div><span>Le cuesta al año</span><b class="brillo" data-o="anual">10.350,00 €</b></div>
-      </div>
-      <p class="calc-nota">Con 46 semanas de trabajo al año. Una aplicación no elimina todas esas horas, pero sí la mayoría.</p>
-      <a class="btn btn-prim" href="#contacto" data-interes="Convertir mi Excel en aplicación">Convertir mi Excel</a>
-    </form>
-  </div>
-</section>
-
-<!-- ======================= cómo funciona ======================= -->
+<!-- ======================= así trabajamos ======================= -->
 <section class="secc" id="como">
   <div class="cont">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Cómo funciona</p>
-      <h2>De su archivo a su aplicación, en cuatro pasos</h2>
+    <div class="secc-cab">
+      <h2>Así trabajamos</h2>
+      <p>De la primera llamada a tenerlo funcionando. Toca cada paso.</p>
     </div>
-    <ol class="pasos">
-      <li data-revelar><span class="paso-n">1</span><b>Nos enseña su Excel</b><p>En una videollamada, compartiendo pantalla. Nos cuenta qué hace y qué le duele. Sin coste y sin enviarnos nada.</p></li>
-      <li data-revelar><span class="paso-n">2</span><b>Precio cerrado</b><p>Le decimos qué tamaño es, qué hará la aplicación y cuándo estará. Por escrito, antes de empezar.</p></li>
-      <li data-revelar><span class="paso-n">3</span><b>Primera versión con sus datos</b><p>La prueba con sus números reales, no con una demo. La ajustamos con usted.</p></li>
-      <li data-revelar><span class="paso-n">4</span><b>Puesta en marcha</b><p>Importamos su histórico, creamos los usuarios y formamos a su equipo. El primer mes, a su lado.</p></li>
-    </ol>
+    <div class="me">
+      <div class="me-pasos" role="tablist" aria-label="Pasos">
+        <button type="button" class="me-paso" role="tab" id="paso-t0" aria-controls="paso-0" aria-selected="true"><span class="me-numero">1</span><span class="me-paso-nombre">Primera llamada</span></button>
+        <button type="button" class="me-paso" role="tab" id="paso-t1" aria-controls="paso-1" aria-selected="false" tabindex="-1"><span class="me-numero">2</span><span class="me-paso-nombre">Te decimos qué haríamos</span></button>
+        <button type="button" class="me-paso" role="tab" id="paso-t2" aria-controls="paso-2" aria-selected="false" tabindex="-1"><span class="me-numero">3</span><span class="me-paso-nombre">Precio cerrado</span></button>
+        <button type="button" class="me-paso" role="tab" id="paso-t3" aria-controls="paso-3" aria-selected="false" tabindex="-1"><span class="me-numero">4</span><span class="me-paso-nombre">Lo ponemos en marcha</span></button>
+      </div>
+      <div class="me-panel" id="paso-0" role="tabpanel" aria-labelledby="paso-t0">
+        <div>
+          <p class="me-grande" aria-hidden="true">1</p>
+          <h3>Primera llamada</h3>
+          <p>Media hora por videollamada, gratis. Nos cuentas qué hace tu empresa, qué programas usas y qué tarea te quita más tiempo.</p>
+          <div class="me-botones"><button type="button" class="btn btn-fantasma btn-peq" data-paso="-1" disabled>Anterior</button><button type="button" class="btn btn-noche btn-peq" data-paso="1">Siguiente paso</button></div>
+        </div>
+        <div class="me-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Lo que nos cuentas</p><ul><li><span><i class="punto r"></i>Pasar facturas a mano</span><b>Cada día</b></li><li><span><i class="punto a"></i>Copiar pedidos a la facturación</span><b>Cada día</b></li><li><span><i class="punto a"></i>El cuadrante, en un Excel</span><b>Cada mes</b></li></ul><p class="ficha-pie">Con esto ya sabemos por dónde empezar</p></div></div>
+      </div>
+      <div class="me-panel" id="paso-1" role="tabpanel" aria-labelledby="paso-t1" hidden>
+        <div>
+          <p class="me-grande" aria-hidden="true">2</p>
+          <h3>Te decimos qué haríamos</h3>
+          <p>Te explicamos, sin jerga, qué se puede automatizar, qué conviene conectar y qué no merece la pena tocar. Si te basta con algo que ya existe, te lo decimos.</p>
+          <div class="me-botones"><button type="button" class="btn btn-fantasma btn-peq" data-paso="-1">Anterior</button><button type="button" class="btn btn-noche btn-peq" data-paso="1">Siguiente paso</button></div>
+        </div>
+        <div class="me-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Qué haríamos</p><ul><li><span><i class="punto v"></i>Las facturas</span><b>Automatizar</b></li><li><span><i class="punto v"></i>Pedidos y facturación</span><b>Conectar</b></li><li><span><i class="punto v"></i>El cuadrante</span><b>Ya existe: Turnos</b></li><li><span><i class="punto g"></i>El informe del mes</span><b>Dejarlo como está</b></li></ul></div></div>
+      </div>
+      <div class="me-panel" id="paso-2" role="tabpanel" aria-labelledby="paso-t2" hidden>
+        <div>
+          <p class="me-grande" aria-hidden="true">3</p>
+          <h3>Precio cerrado</h3>
+          <p>Por escrito y antes de empezar: qué incluye, cuándo lo tendrás y cuánto cuesta. Sin horas sueltas ni sorpresas después.</p>
+          <div class="me-botones"><button type="button" class="btn btn-fantasma btn-peq" data-paso="-1">Anterior</button><button type="button" class="btn btn-noche btn-peq" data-paso="1">Siguiente paso</button></div>
+        </div>
+        <div class="me-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Nuestra propuesta</p><ul><li><span><i class="punto v"></i>Qué incluye</span><b>Por escrito</b></li><li><span><i class="punto v"></i>Fecha de entrega</span><b>Fijada</b></li><li><span><i class="punto v"></i>Precio</span><b>Cerrado</b></li></ul><p class="ficha-pie">Si no te encaja, no pasa nada</p></div></div>
+      </div>
+      <div class="me-panel" id="paso-3" role="tabpanel" aria-labelledby="paso-t3" hidden>
+        <div>
+          <p class="me-grande" aria-hidden="true">4</p>
+          <h3>Lo ponemos en marcha</h3>
+          <p>Lo montamos con tus datos reales, lo probamos contigo y enseñamos a tu equipo a usarlo, hasta que lo manejéis sin nosotros.</p>
+          <div class="me-botones"><button type="button" class="btn btn-fantasma btn-peq" data-paso="-1">Anterior</button><a class="btn btn-noche btn-peq" href="#contacto">Empezar por la llamada</a></div>
+        </div>
+        <div class="me-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Puesta en marcha</p><ul><li><span><i class="punto v"></i>Montado con tus datos</span><b>Hecho</b></li><li><span><i class="punto v"></i>Probado contigo</span><b>Hecho</b></li><li><span><i class="punto v"></i>Tu equipo sabe usarlo</span><b>Hecho</b></li></ul><p class="ficha-pie">A partir de aquí, funciona solo</p></div></div>
+      </div>
+      <p class="nota">Las fichas son ejemplos inventados.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= qué hacemos ======================= -->
+<section class="secc niebla" id="servicios">
+  <div class="cont">
+    <div class="secc-cab">
+      <h2>Cuatro cosas que hacemos</h2>
+      <p>Elige una y mira un ejemplo.</p>
+    </div>
+    <div class="fr">
+      <div class="fr-lista" role="tablist" aria-label="Qué hacemos">
+        <button type="button" class="fr-tab" role="tab" id="fr-t-automatizar" aria-controls="fr-automatizar" aria-selected="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 0 1 13.7-5.7L20 8M20 4v4h-4M20 12a8 8 0 0 1-13.7 5.7L4 16M4 20v-4h4"/></svg><i aria-hidden="true">1</i><span>Automatizar tareas</span></button>
+        <button type="button" class="fr-tab" role="tab" id="fr-t-conectar" aria-controls="fr-conectar" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><i aria-hidden="true">2</i><span>Conectar tus programas</span></button>
+        <button type="button" class="fr-tab" role="tab" id="fr-t-crear" aria-controls="fr-crear" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2.5"/><path d="M11 17.5h2"/></svg><i aria-hidden="true">3</i><span>Crear aplicaciones</span></button>
+        <button type="button" class="fr-tab" role="tab" id="fr-t-aprovechar" aria-controls="fr-aprovechar" aria-selected="false" tabindex="-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg><i aria-hidden="true">4</i><span>Aprovechar lo que ya pagas</span></button>
+      </div>
+      <div class="fr-panel" id="fr-automatizar" role="tabpanel" aria-labelledby="fr-t-automatizar">
+        <div class="fr-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Factura leída</p><ul><li><span><i class="punto v"></i>Proveedor</span><b>Maderas Olmo</b></li><li><span><i class="punto v"></i>Total</span><b>871,20 €</b></li><li><span><i class="punto v"></i>Se paga el</span><b>30/01/2027</b></li></ul><p class="ficha-pie">Los números cuadran</p></div></div>
+        <div class="fr-texto">
+          <h3>Automatizar tareas</h3>
+          <ul class="fr-puntos">
+            <li class="r"><b>Lo que pasa</b>Alguien pasa cada factura a la tabla, a mano, todas las semanas.</li>
+            <li class="a"><b>Lo que hacemos</b>La factura se lee sola, con IA, y el pago queda apuntado. Tú solo revisas.</li>
+            <li class="v"><b>Lo que ganas</b><strong>Horas libres y menos errores al copiar.</strong></li>
+          </ul>
+          <a class="enlace" href="#contacto" data-interes="Automatizar una tarea">Contarnos tu caso</a>
+        </div>
+      </div>
+      <div class="fr-panel" id="fr-conectar" role="tabpanel" aria-labelledby="fr-t-conectar" hidden>
+        <div class="fr-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Pedido 1042</p><ul><li><span><i class="punto v"></i>Tienda online</span><b>Recibido</b></li><li><span><i class="punto v"></i>Facturación</span><b>Factura creada</b></li><li><span><i class="punto v"></i>Almacén</span><b>Avisado</b></li></ul><p class="ficha-pie">Nadie ha tocado nada</p></div></div>
+        <div class="fr-texto">
+          <h3>Conectar tus programas</h3>
+          <ul class="fr-puntos">
+            <li class="r"><b>Lo que pasa</b>El pedido entra en la tienda y alguien lo copia en la facturación y avisa al almacén.</li>
+            <li class="a"><b>Lo que hacemos</b>Hacemos que tus programas se pasen los datos entre ellos.</li>
+            <li class="v"><b>Lo que ganas</b><strong>Se acabó copiar y pegar.</strong></li>
+          </ul>
+          <a class="enlace" href="#contacto" data-interes="Conectar mis programas">Contarnos tu caso</a>
+        </div>
+      </div>
+      <div class="fr-panel" id="fr-crear" role="tabpanel" aria-labelledby="fr-t-crear" hidden>
+        <div class="fr-escena"><img class="fr-movil" src="img/flow/movil-inicio.webp" alt="" width="640" height="1385" loading="lazy"></div>
+        <div class="fr-texto">
+          <h3>Crear aplicaciones</h3>
+          <ul class="fr-puntos">
+            <li class="r"><b>Lo que pasa</b>Un Excel sostiene media empresa y solo lo entiende una persona.</li>
+            <li class="a"><b>Lo que hacemos</b>Lo convertimos en una aplicación hecha a tu medida, con tus reglas.</li>
+            <li class="v"><b>Lo que ganas</b><strong>Lo usa todo el equipo, desde el ordenador o el móvil.</strong></li>
+          </ul>
+          <a class="enlace" href="#contacto" data-interes="Una aplicación a medida">Contarnos tu caso</a>
+        </div>
+      </div>
+      <div class="fr-panel" id="fr-aprovechar" role="tabpanel" aria-labelledby="fr-t-aprovechar" hidden>
+        <div class="fr-escena"><div class="ficha" aria-hidden="true"><p class="ficha-titulo">Tus programas</p><ul><li><span><i class="punto v"></i>Facturación</span><b>Bien aprovechado</b></li><li><span><i class="punto a"></i>Gestor de tareas</span><b>A medias</b></li><li><span><i class="punto r"></i>Segundo almacenamiento</span><b>Sobra</b></li></ul></div></div>
+        <div class="fr-texto">
+          <h3>Aprovechar lo que ya pagas</h3>
+          <ul class="fr-puntos">
+            <li class="r"><b>Lo que pasa</b>Pagas varios programas y de cada uno usas solo una parte.</li>
+            <li class="a"><b>Lo que hacemos</b>Revisamos qué usas, qué sobra y qué puedes hacer ya con lo que tienes.</li>
+            <li class="v"><b>Lo que ganas</b><strong>Menos cuotas y más partido a lo que te quedas.</strong></li>
+          </ul>
+          <a class="enlace" href="#contacto" data-interes="Aprovechar mejor mis programas">Contarnos tu caso</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= aplicaciones propias ======================= -->
+<section class="secc oscuro" id="apps">
+  <div class="cont">
+    <div class="secc-cab"><h2>Dos aplicaciones nuestras. Listas para usar.</h2></div>
+    <div class="he-tabs" role="tablist" aria-label="Aplicación">
+      <button type="button" class="he-tab" role="tab" id="he-t-flow" aria-controls="he-flow" aria-selected="true"><b>Flow</b><small>Cash flow</small></button>
+      <button type="button" class="he-tab" role="tab" id="he-t-turnos" aria-controls="he-turnos" aria-selected="false" tabindex="-1"><b>Turnos</b><small>Calendario laboral y fichaje</small></button>
+    </div>
+    <div class="he-panel" id="he-flow" role="tabpanel" aria-labelledby="he-t-flow">
+      <div>
+        <h3>Sabe cuánto dinero tendrás dentro de un mes.</h3>
+        <ul class="checks">
+          <li>Subes el extracto del banco y se ordena solo</li>
+          <li>Haces una foto a la factura y ya cuenta en la previsión</li>
+          <li>Todos tus bancos, en una pantalla</li>
+        </ul>
+        <div class="acciones">
+          <a class="btn btn-menta" href="#contacto" data-interes="Flow (cash flow)">Probar 30 días gratis</a>
+          <a class="btn btn-sec" href="flow/">Conocer Flow</a>
+        </div>
+      </div>
+      <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Inicio</span></p><img src="img/flow/inicio.webp" alt="Inicio de Flow con una empresa de ejemplo: posición de tesorería, cash flow del año y evolución" width="1680" height="1050" loading="lazy"></div>
+    </div>
+    <div class="he-panel" id="he-turnos" role="tabpanel" aria-labelledby="he-t-turnos" hidden>
+      <div>
+        <h3>El cuadrante de todo el equipo, sin Excel.</h3>
+        <ul class="checks">
+          <li>Los turnos de mañana y de tarde, de un vistazo</li>
+          <li>Cada persona ficha desde su móvil</li>
+          <li>La IA propone quién puede cubrir una baja</li>
+        </ul>
+        <div class="acciones"><a class="btn btn-menta" href="#contacto" data-interes="Turnos (calendario y fichaje)">Apuntarme a la lista de espera</a></div>
+      </div>
+      <div class="he-vis">
+        <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Calendario mensual</span></p><img src="img/turnos/calendario.webp" alt="Calendario mensual de Turnos con una empresa de ejemplo: nueve personas con sus turnos de mañana, tarde y partido, y las horas del mes" width="1680" height="1050" loading="lazy"></div>
+        <img class="he-movil" src="img/turnos/movil-hoy.webp" alt="Turnos en el móvil: quién trabaja hoy por la mañana y por la tarde" width="640" height="1385" loading="lazy">
+      </div>
+    </div>
+    <p class="nota">Empresas, personas y cifras de ejemplo.</p>
+  </div>
+</section>
+
+<!-- ======================= ejemplos =======================
+     Se puede enlazar a un caso desde redes: iharlabs.com/?caso=taller (o bar, tienda, asesoria, clinica, reformas,
+     administracion, ventas, atencion, marketing, personas, equipo). -->
+<section class="secc" id="ejemplos">
+  <div class="cont">
+    <div class="secc-cab">
+      <h2>¿Qué podemos hacer en tu empresa?</h2>
+      <p>Dos formas de empezar y unos cuantos ejemplos.</p>
+    </div>
+    <div class="cu">
+      <div class="cu-tarjeta cu-amarilla">
+        <p class="cu-ante">Si todo cuelga de un Excel</p>
+        <p class="cu-titulo">Lo convertimos en <mark>aplicación</mark></p>
+        <p>Nos lo enseñas compartiendo pantalla, sin enviarnos nada, y te damos un precio cerrado.</p>
+        <a class="btn btn-tostado" href="#contacto" data-interes="Una aplicación a medida">Enseñar mi Excel</a>
+      </div>
+      <div class="cu-tarjeta cu-suave">
+        <p class="cu-ante">Si no sabes por dónde empezar</p>
+        <p class="cu-titulo">La primera llamada es gratis</p>
+        <p>Media hora para ver qué tarea te quita más tiempo y si tiene arreglo. Sin compromiso.</p>
+        <a class="btn btn-prim" href="#contacto" data-interes="Todavía no lo sé">Pedir la llamada</a>
+      </div>
+    </div>
+    <div class="cu-temas">
+      <p class="cu-temas-titulo">Ejemplos por negocio y por departamento</p>
+    <div class="elegir" role="tablist" aria-label="Para quién">
+      <button type="button" role="tab" id="tab-empresa" aria-controls="grupo-empresa" aria-selected="true">Por negocio</button>
+      <button type="button" role="tab" id="tab-persona" aria-controls="grupo-persona" aria-selected="false" tabindex="-1">Por departamento</button>
+    </div>
+    <div class="grupo" id="grupo-empresa" role="tabpanel" aria-labelledby="tab-empresa">
+      <div class="chips" role="tablist" aria-label="Tipo de negocio">
+        <button type="button" role="tab" id="tab-taller" aria-controls="caso-taller" aria-selected="true">Un taller</button>
+        <button type="button" role="tab" id="tab-bar" aria-controls="caso-bar" aria-selected="false" tabindex="-1">Un bar o restaurante</button>
+        <button type="button" role="tab" id="tab-tienda" aria-controls="caso-tienda" aria-selected="false" tabindex="-1">Una tienda</button>
+        <button type="button" role="tab" id="tab-asesoria" aria-controls="caso-asesoria" aria-selected="false" tabindex="-1">Una asesoría</button>
+        <button type="button" role="tab" id="tab-clinica" aria-controls="caso-clinica" aria-selected="false" tabindex="-1">Una clínica</button>
+        <button type="button" role="tab" id="tab-reformas" aria-controls="caso-reformas" aria-selected="false" tabindex="-1">Una empresa de reformas</button>
+      </div>
+      <div class="casos">
+        <div id="caso-taller" role="tabpanel" aria-labelledby="tab-taller"><ul>
+          <li><h3>Presupuestos por escrito</h3><p>Dictas lo que has visto en el coche. La IA redacta el presupuesto, ordenado y sin faltas, y tú pones el precio.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Avisar a los clientes</h3><p>Prepara el mensaje de «ya está listo» o «falta una pieza» para cada coche. Tú lo revisas y lo envías.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Facturas de recambios</h3><p>Lee cada factura, saca el importe y el vencimiento y los lleva a tu control de pagos.</p><span class="nivel montar">Proyecto a medida</span></li>
+        </ul></div>
+        <div id="caso-bar" role="tabpanel" aria-labelledby="tab-bar" hidden><ul>
+          <li><h3>Responder reseñas</h3><p>Propone una respuesta para cada reseña, con tu tono. También para las malas, que son las que cuestan.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>La carta en otros idiomas</h3><p>Traduce la carta y explica los platos de la casa. Los alérgenos los compruebas siempre tú.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Compras de la semana</h3><p>Cruza lo vendido otras semanas con las reservas y propone el pedido a cada proveedor.</p><span class="nivel montar">Proyecto a medida</span></li>
+        </ul></div>
+        <div id="caso-tienda" role="tabpanel" aria-labelledby="tab-tienda" hidden><ul>
+          <li><h3>Fichas de producto</h3><p>Con una foto y cuatro datos, escribe la descripción para la web y para redes.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Preguntas repetidas</h3><p>Prepara respuestas claras sobre tallas, envíos y devoluciones, con las condiciones de tu tienda.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Qué reponer</h3><p>Mira ventas y existencias y te avisa de lo que se va a agotar y de lo que no se mueve.</p><span class="nivel montar">Proyecto a medida</span></li>
+        </ul></div>
+        <div id="caso-asesoria" role="tabpanel" aria-labelledby="tab-asesoria" hidden><ul>
+          <li><h3>Explicar una norma a un cliente</h3><p>Convierte un texto legal en un correo que se entiende. Tú compruebas que diga lo correcto.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Resumir reuniones</h3><p>De las notas de la reunión saca los acuerdos, quién hace qué y para cuándo.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Clasificar documentos</h3><p>Separa facturas, nóminas y contratos de cada cliente, y señala lo que falta por llegar.</p><span class="nivel montar">Proyecto a medida</span></li>
+        </ul></div>
+        <div id="caso-clinica" role="tabpanel" aria-labelledby="tab-clinica" hidden><ul>
+          <li><h3>Textos para pacientes</h3><p>Escribe instrucciones sencillas para antes y después de una cita. Las aprueba el profesional.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Huecos de la agenda</h3><p>Avisa de las citas, recoge las cancelaciones y ofrece el hueco a quien estaba esperando.</p><span class="nivel montar">Proyecto a medida</span></li>
+          <li><h3>Papeleo de administración</h3><p>Lee autorizaciones y facturas y las deja en su sitio. Los datos de salud piden protección especial, y se decide antes de empezar.</p><span class="nivel montar">Proyecto a medida</span></li>
+        </ul></div>
+        <div id="caso-reformas" role="tabpanel" aria-labelledby="tab-reformas" hidden><ul>
+          <li><h3>Memorias y ofertas</h3><p>De tus notas de la visita saca una oferta por partidas, lista para que tú pongas cantidades y precios.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Comparar proveedores</h3><p>Pone tres presupuestos en una misma tabla y señala qué incluye uno y qué no el otro.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Partes de obra</h3><p>El equipo manda un audio desde la obra y queda un parte ordenado, con horas y materiales.</p><span class="nivel montar">Proyecto a medida</span></li>
+        </ul></div>
+      </div>
+    </div>
+    <div class="grupo" id="grupo-persona" role="tabpanel" aria-labelledby="tab-persona" hidden>
+      <div class="chips" role="tablist" aria-label="Departamento">
+        <button type="button" role="tab" id="tab-administracion" aria-controls="caso-administracion" aria-selected="true">Administración</button>
+        <button type="button" role="tab" id="tab-ventas" aria-controls="caso-ventas" aria-selected="false" tabindex="-1">Ventas</button>
+        <button type="button" role="tab" id="tab-atencion" aria-controls="caso-atencion" aria-selected="false" tabindex="-1">Atención al cliente</button>
+        <button type="button" role="tab" id="tab-marketing" aria-controls="caso-marketing" aria-selected="false" tabindex="-1">Marketing</button>
+        <button type="button" role="tab" id="tab-personas" aria-controls="caso-personas" aria-selected="false" tabindex="-1">Recursos humanos</button>
+        <button type="button" role="tab" id="tab-equipo" aria-controls="caso-equipo" aria-selected="false" tabindex="-1">Llevar un equipo</button>
+      </div>
+      <div class="casos">
+        <div id="caso-administracion" role="tabpanel" aria-labelledby="tab-administracion"><ul>
+          <li><h3>Correos difíciles</h3><p>Reclamar una factura sin perder al cliente: la IA te da un borrador firme y educado.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Fórmulas de Excel</h3><p>Le explicas con palabras lo que quieres calcular y te escribe la fórmula, paso a paso.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Pasar datos de un PDF a una tabla</h3><p>Te entrega la tabla hecha. Tú comparas los totales antes de usarla.</p><span class="nivel">Se monta rápido</span></li>
+        </ul></div>
+        <div id="caso-ventas" role="tabpanel" aria-labelledby="tab-ventas" hidden><ul>
+          <li><h3>Preparar una visita</h3><p>Reúne lo que publica una empresa y te propone tres buenas preguntas para la reunión.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Seguimiento</h3><p>Con tus notas de la llamada, escribe el correo de después y la fecha del siguiente paso.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Ensayar objeciones</h3><p>Hace de cliente que dice «es caro». Tú practicas antes de la reunión de verdad.</p><span class="nivel">Se monta rápido</span></li>
+        </ul></div>
+        <div id="caso-atencion" role="tabpanel" aria-labelledby="tab-atencion" hidden><ul>
+          <li><h3>Contestar mejor</h3><p>Convierte una respuesta seca en una amable y clara, sin alargarla.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Resumir un caso largo</h3><p>De veinte mensajes saca qué ha pasado, qué se prometió y qué falta.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Detectar lo que se repite</h3><p>Agrupa las consultas del mes y te enseña las cinco que más tiempo quitan.</p><span class="nivel">Se monta rápido</span></li>
+        </ul></div>
+        <div id="caso-marketing" role="tabpanel" aria-labelledby="tab-marketing" hidden><ul>
+          <li><h3>De una idea, varias piezas</h3><p>Con un buen texto tuyo prepara el correo, la publicación y el guion. Tú cuidas la voz.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Entender los resultados</h3><p>Te explica en claro qué ha funcionado y qué probar la semana que viene.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Primeros bocetos</h3><p>Te da diez caminos en un minuto. Elegir el bueno sigue siendo tu trabajo.</p><span class="nivel">Se monta rápido</span></li>
+        </ul></div>
+        <div id="caso-personas" role="tabpanel" aria-labelledby="tab-personas" hidden><ul>
+          <li><h3>Ofertas de empleo</h3><p>Redacta la oferta con lo que de verdad hace falta para el puesto, sin frases hechas.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Manual de bienvenida</h3><p>Ordena lo que hoy se cuenta de palabra en una guía para quien llega.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Dudas del equipo</h3><p>Prepara respuestas sobre vacaciones y permisos con tu convenio delante. Decidir sobre personas no se delega en una IA.</p><span class="nivel">Se monta rápido</span></li>
+        </ul></div>
+        <div id="caso-equipo" role="tabpanel" aria-labelledby="tab-equipo" hidden><ul>
+          <li><h3>Actas y tareas</h3><p>De la reunión salen los acuerdos y los responsables, no tres páginas que nadie lee.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Decidir con más calma</h3><p>Te pone los argumentos en contra de tu plan antes de que lo haga otro.</p><span class="nivel">Se monta rápido</span></li>
+          <li><h3>Informes para dirección</h3><p>Resume el mes en una página, con las cifras que tú le das y has comprobado.</p><span class="nivel">Se monta rápido</span></li>
+        </ul></div>
+      </div>
+    </div>
+    <p class="casos-pie">«Se monta rápido»: se resuelve con herramientas que ya existen, bien configuradas. «Proyecto a medida»: hay que conectarlo con tus datos o tus programas. Son ejemplos: cada empresa es distinta.</p>
+    </div>
   </div>
 </section>
 
 <!-- ======================= preguntas ======================= -->
-<section class="secc" id="preguntas">
-  <div class="cont cont-estrecho">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Preguntas</p>
-      <h2>Lo que suelen preguntarnos</h2>
-    </div>
-    <div class="faq" data-revelar>
-      <details><summary>¿Cuánto cuesta?</summary><p>Depende de lo que haga su Excel. Nos lo enseña, sin coste, y le damos un precio cerrado y por escrito antes de empezar: la conversión, que se paga una vez, y una cuota mensual por empresa. Sin sorpresas después.</p></details>
-      <details><summary>Mi Excel tiene macros y fórmulas muy complicadas. ¿Se puede?</summary><p>Sí. Flow nació de una plantilla con macros, decenas de hojas y años de arreglos. Lo complicado se convierte en cálculos probados, que ya no se rompen al tocar una celda. Ese caso es el tamaño Macro.</p></details>
-      <details><summary>¿Tengo que dejar de usar Excel?</summary><p>No. Su aplicación exporta a Excel cuando lo necesite: para su asesoría, para el banco o para hacer sus propias cuentas. Lo que deja de hacer es depender de un archivo.</p></details>
-      <details><summary>¿Cobran por usuario?</summary><p>No. Se paga una cuota por empresa y dentro entran las personas que haga falta. Es la diferencia con casi todos los programas, que cobran por cada usuario y cada mes.</p></details>
-      <details><summary>¿Cuánto tardan?</summary><p>Depende del tamaño y de la cola: hacemos pocas a la vez para hacerlas bien. El plazo se lo damos por escrito en la propuesta, antes de empezar.</p></details>
-      <details><summary>¿Tengo que enviarles mi Excel? Tiene datos delicados.</summary><p>Para empezar, no. Nos lo enseña en una videollamada compartiendo pantalla, y con eso le damos el precio. Solo si sigue adelante nos pasa el archivo, y antes firmamos un acuerdo de confidencialidad y de tratamiento de datos. Si lo prefiere, puede mandarnos una copia con los datos cambiados.</p></details>
-      <details><summary>¿Dónde quedan mis datos?</summary><p>En servidores de la Unión Europea, con copias de seguridad. Son suyos: puede descargarlos cuando quiera. A la inteligencia artificial solo se le envía lo necesario para cada tarea, y puede usar la aplicación sin ella.</p></details>
-      <details><summary>¿Y si después quiero cambiar o añadir algo?</summary><p>La cuota mensual incluye servidor, copias, soporte y pequeños ajustes. Las funciones nuevas se presupuestan aparte, también con precio cerrado.</p></details>
-      <details><summary>¿Puedo probar Flow antes de decidir?</summary><p>Sí. Le damos de alta con 30 días gratis, importamos su Excel de tesorería y le ayudamos a ponerla en marcha. Si no sigue, sus datos se borran.</p></details>
+<section class="secc niebla" id="preguntas">
+  <div class="cont preguntas-in">
+    <div class="secc-cab"><h2>Preguntas frecuentes</h2></div>
+    <div class="faq">
+      <details><summary>No entiendo de tecnología. ¿Es para mí?</summary><p>Sí. Tú conoces tu trabajo y nosotros la tecnología. Te hablamos sin jerga y empezamos por una sola tarea.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>La primera conversación, nada. Después depende del proyecto: una automatización pequeña no cuesta lo que una aplicación. Siempre con un precio cerrado y por escrito antes de empezar.</p></details>
+      <details><summary>¿Es seguro darle datos de mi empresa a una IA?</summary><p>Depende de la herramienta, del plan contratado y de cómo esté configurada. Algunas pueden usar lo que escribes para mejorar sus modelos si no lo desactivas. Es lo primero que revisamos: qué datos se pueden usar, en cuál y con qué condiciones.</p></details>
+      <details><summary>¿La IA va a sustituir a mi equipo?</summary><p>Hoy hace tareas sueltas, no el trabajo completo de una persona, y hay que revisarla. Lo que buscamos es quitar horas de copiar y pegar para dedicarlas a lo que hacen mejor las personas.</p></details>
+      <details><summary>¿Tengo que cambiar los programas que ya uso?</summary><p>Casi nunca. Primero intentamos aprovechar y conectar lo que ya tienes. Solo proponemos algo nuevo cuando lo actual no da más de sí.</p></details>
+      <details><summary>¿Dais formación?</summary><p>No damos cursos. Sí te enseñamos a usar lo que te entregamos, a ti y a tu equipo, hasta que lo manejéis sin nosotros.</p></details>
+      <details><summary>Tengo un Excel que sostiene media empresa. ¿Lo convertís en aplicación?</summary><p>Sí. Nos lo enseñas compartiendo pantalla, sin enviarnos nada, y te damos un precio cerrado.</p></details>
+      <details><summary>¿Dónde quedan mis datos si me hacéis una aplicación?</summary><p>En servidores de la Unión Europea, con copias de seguridad. Son tuyos y puedes descargarlos cuando quieras. A la IA solo se le envía lo necesario para cada tarea.</p></details>
     </div>
   </div>
 </section>
 
 <!-- ======================= contacto ======================= -->
-<section class="secc" id="contacto">
-  <div class="cont contacto">
-    <div class="contacto-txt" data-revelar>
-      <p class="pill">Contacto</p>
-      <h2>Enséñenos su <span class="celda">Excel</span></h2>
-      <p>Cuéntenos en dos líneas qué hace su Excel. No hace falta adjuntarlo: nos lo enseña después, cuando hayamos hablado.</p>
-      <ol class="despues">
-        <li><b>Nos escribe</b><span>Con este formulario. Solo texto, sin archivos.</span></li>
-        <li><b>Le respondemos</b><span>En un día laborable, para quedar en una videollamada de 30 minutos.</span></li>
-        <li><b>Nos enseña su Excel</b><span>Compartiendo pantalla. No nos queda ninguna copia.</span></li>
-        <li><b>Precio cerrado</b><span>Por escrito. Si seguimos adelante, firmamos la confidencialidad y entonces nos pasa el archivo.</span></li>
-      </ol>
-      <p class="contacto-correo">O escríbanos a <a href="mailto:hola@iharlabs.com">hola@iharlabs.com</a></p>
+<section class="cierre" id="contacto">
+  <div class="cont">
+  <div class="cierre-tarjeta">
+    <div class="cierre-texto">
+      <h2>Cuéntanos qué te quita tiempo</h2>
+      <p class="cierre-entradilla">Con dos líneas basta. Te respondemos en un día laborable para quedar en una videollamada de 30 minutos, gratis.</p>
+      <a class="cierre-correo" href="mailto:hola@iharlabs.com"><span>O escríbenos</span><b>hola@iharlabs.com</b></a>
     </div>
-    <form class="form tarjeta" id="form-contacto" data-endpoint="https://api.web3forms.com/submit" data-clave="d937025f-797b-4668-9349-6230d847dc70" novalidate data-revelar>
+    <form class="form" id="form-contacto" data-endpoint="https://api.web3forms.com/submit" data-clave="d937025f-797b-4668-9349-6230d847dc70" novalidate>
       <div class="fila2">
         <div class="campo"><label for="f-nombre">Nombre</label><input id="f-nombre" name="nombre" autocomplete="name" required></div>
         <div class="campo"><label for="f-empresa">Empresa</label><input id="f-empresa" name="empresa" autocomplete="organization"></div>
@@ -383,47 +372,60 @@
         <div class="campo"><label for="f-tel">Teléfono <span class="opc">(opcional)</span></label><input id="f-tel" name="telefono" type="tel" autocomplete="tel"></div>
       </div>
       <div class="campo">
-        <label for="f-interes">Qué le interesa</label>
+        <label for="f-interes">Qué te interesa</label>
         <select id="f-interes" name="interes">
-          <option>Convertir mi Excel en aplicación</option>
-          <option>Flow (tesorería)</option>
-          <option>Turnos y fichaje</option>
-          <option>Otra cosa</option>
+          <option>Automatizar una tarea</option>
+          <option>Conectar mis programas</option>
+          <option>Una aplicación a medida</option>
+          <option>Aprovechar mejor mis programas</option>
+          <option>Flow (cash flow)</option>
+          <option>Turnos (calendario y fichaje)</option>
+          <option>Todavía no lo sé</option>
         </select>
       </div>
       <div class="campo">
-        <label for="f-mensaje">Qué hace su Excel y qué le gustaría mejorar <span class="opc">(sin adjuntos: lo vemos después)</span></label>
-        <textarea id="f-mensaje" name="mensaje" rows="4" required placeholder="Por ejemplo: llevamos los pedidos en un Excel con cinco hojas y cada semana alguien pisa los cambios de otro."></textarea>
+        <label for="f-mensaje">Qué hace tu empresa y qué te quita tiempo</label>
+        <textarea id="f-mensaje" name="mensaje" rows="4" required placeholder="Por ejemplo: tengo una tienda y cada tarde contesto las mismas veinte preguntas."></textarea>
       </div>
       <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="campo campo-check">
         <input id="f-priv" type="checkbox" name="privacidad" required>
-        <label for="f-priv">He leído la <a href="legal/privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que usen mis datos para responderme.</label>
+        <label for="f-priv">He leído la <a href="legal/privacidad.html" target="_blank" rel="noopener">política de privacidad</a> y acepto que uséis mis datos para responderme.</label>
       </div>
       <button class="btn btn-prim btn-grande" type="submit">Enviar el mensaje</button>
       <p class="form-estado" role="status" aria-live="polite"></p>
     </form>
   </div>
+  </div>
 </section>
 
 </main>
 
-<footer class="pie">
-  <div class="cont pie-in">
+<footer class="pie oscuro">
+  <div class="cont pie-in pie-4">
     <div class="pie-marca">
-      <a class="logo" href="#arriba"><img src="img/marca.svg" alt="" width="28" height="28"><span>Ihar Labs</span></a>
-      <p>De Excel a su propia aplicación.</p>
+      <a class="logo" href="#arriba" aria-label="Ihar Labs, inicio"><span class="logo-palabra"><b>Ihar</b>Labs</span></a>
+      <p>Aplicaciones y automatizaciones con IA para empresas.</p>
     </div>
-    <nav class="pie-enl" aria-label="Enlaces">
-      <a href="#apps">Apps hechas</a><a href="#medida">A medida</a><a href="#como">Cómo funciona</a><a href="flow/">Flow</a><a href="https://flow.iharlabs.com" rel="noopener">Entrar en Flow</a><a href="#contacto">Contacto</a>
+    <nav class="pie-enl" aria-label="Ihar Labs">
+      <h2>Ihar Labs</h2>
+      <a href="#como">Así trabajamos</a><a href="#servicios">Qué hacemos</a><a href="#ejemplos">Ejemplos</a><a href="#preguntas">Preguntas</a><a href="#contacto">Contacto</a>
     </nav>
-    <nav class="pie-enl" aria-label="Legal">
-      <a href="legal/aviso-legal.html">Aviso legal</a><a href="legal/privacidad.html">Privacidad</a><a href="legal/privacidad.html#cookies">Cookies</a>
+    <nav class="pie-enl pie-apps" aria-label="Nuestras aplicaciones">
+      <h2>Nuestras aplicaciones</h2>
+      <a href="flow/"><span><small>Conocer</small>Flow</span><i aria-hidden="true">↗</i></a>
+      <a href="https://flow.iharlabs.com" rel="noopener"><span><small>Entrar en</small>Flow</span><i aria-hidden="true">↗</i></a>
+      <a href="#apps"><span><small>Lista de espera de</small>Turnos</span><i aria-hidden="true">↗</i></a>
     </nav>
+    <div class="pie-enl">
+      <h2>Contacto</h2>
+      <a class="pie-correo" href="mailto:hola@iharlabs.com">hola@iharlabs.com</a>
+      <a href="https://www.instagram.com/ihar.labs/" rel="noopener">Instagram: @ihar.labs</a>
+    </div>
   </div>
   <div class="cont pie-legal">
-    <p>Ihar Labs es un nombre comercial de Farmaconsultores Gestión y Formación, S.L. (NIF B48997266), Barrio Lasier 31, 48840 Güeñes, Bizkaia. <a href="mailto:hola@iharlabs.com">hola@iharlabs.com</a></p>
-    <p>© <span data-anyo>2026</span> Ihar Labs</p>
+    <p>© <span data-anyo>2026</span> Ihar Labs, nombre comercial de Farmaconsultores Gestión y Formación, S.L. (NIF B48997266), Barrio Lasier 31, 48840 Güeñes, Bizkaia.</p>
+    <p><a href="legal/aviso-legal.html">Aviso legal</a><a href="legal/privacidad.html">Privacidad</a><a href="legal/privacidad.html#cookies">Cookies</a></p>
   </div>
 </footer>
 

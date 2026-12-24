@@ -1,5 +1,5 @@
-// Ihar Labs · web «De Excel a su propia aplicación». Sin cookies ni rastreo.
-// La conversión de la portada y la cinta son CSS; aquí van las pestañas, la calculadora, el formulario y las apariciones.
+// Ihar Labs · aplicaciones y automatizaciones con IA. Sin cookies ni rastreo.
+// Aquí van la cabecera, las pestañas (pasos, qué hacemos, aplicaciones, ejemplos), las pantallas de Flow y el formulario.
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -7,11 +7,43 @@
   // año del pie
   $$('[data-anyo]').forEach((e) => { e.textContent = String(new Date().getFullYear()); });
 
-  // las piezas aparecen una vez al llegar a ellas (sin movimiento si el visitante lo pide así)
-  const sinMovimiento = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const revelar = $$('[data-revelar]');
-  if (sinMovimiento || !('IntersectionObserver' in window)) revelar.forEach((e) => e.classList.add('visto'));
-  else { const obs = new IntersectionObserver((es) => es.forEach((x) => { if (x.isIntersecting) { x.target.classList.add('visto'); obs.unobserve(x.target); } }), { rootMargin: '0px 0px -6% 0px' }); revelar.forEach((e) => obs.observe(e)); }
+  // la cabecera flota sobre la portada y se pega arriba al bajar
+  const barra = $('.barra');
+  if (barra) { const mirar = () => barra.toggleAttribute('data-movido', scrollY > 24); mirar(); addEventListener('scroll', mirar, { passive: true }); }
+
+  // pestañas (pasos, qué hacemos, aplicaciones, ejemplos): cada una enseña el panel de su aria-controls
+  const elegir = (b, foco) => {
+    const hermanas = $$('[role=tab]', b.parentElement);
+    hermanas.forEach((x, i) => {
+      const si = x === b;
+      x.setAttribute('aria-selected', String(si)); x.tabIndex = si ? 0 : -1;
+      x.toggleAttribute('data-hecho', i < hermanas.indexOf(b));
+      document.getElementById(x.getAttribute('aria-controls')).hidden = !si;
+    });
+    if (foco) b.focus();
+  };
+  const conPanel = (e) => { const b = e.target.closest?.('[role=tab][aria-controls]'); return b; };
+  document.addEventListener('click', (e) => {
+    const b = conPanel(e); if (b) { elegir(b); return; }
+    // «Anterior» y «Siguiente paso»
+    const mover = e.target.closest?.('[data-paso]'); if (!mover) return;
+    const pasos = $$('.me-pasos [role=tab]');
+    const j = pasos.findIndex((x) => x.getAttribute('aria-selected') === 'true') + Number(mover.dataset.paso);
+    if (pasos[j]) { elegir(pasos[j]); $('[data-paso="1"], a.btn', document.getElementById(pasos[j].getAttribute('aria-controls')))?.focus({ preventScroll: true }); }
+  });
+  document.addEventListener('keydown', (e) => {
+    const b = conPanel(e); if (!b) return;
+    const hermanas = $$('[role=tab]', b.parentElement);
+    const paso = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key]; if (!paso) return;
+    e.preventDefault(); elegir(hermanas[(hermanas.indexOf(b) + paso + hermanas.length) % hermanas.length], true);
+  });
+  // desde redes se puede enlazar a un caso: iharlabs.com/?caso=taller
+  const ejemplos = $('#ejemplos');
+  if (ejemplos) {
+    const caso = new URLSearchParams(location.search).get('caso');
+    const tab = caso && $$('.chips [role=tab]', ejemplos).find((x) => x.id === `tab-${caso}`);
+    if (tab) { elegir(document.getElementById(tab.closest('.grupo').getAttribute('aria-labelledby'))); elegir(tab); $('.cu-temas', ejemplos).scrollIntoView(); }
+  }
 
   // pestañas de pantallas: cambia la imagen al pulsar
   $$('.pestanas').forEach((grupo) => {
@@ -31,26 +63,6 @@
       if (j >= 0) { e.preventDefault(); botones[j].focus(); elegir(botones[j]); }
     });
   });
-
-  // calculadora: lo que cuesta el Excel al año (personas × horas a la semana × coste por hora × 46 semanas)
-  const SEMANAS = 46;
-  // punto de miles siempre (es-ES no lo pone en 4 cifras) y coma decimal
-  const miles = (s) => s.replace(/\B(?=(\d{3})+(?!\d))/g, '.');
-  const eur = (n) => { const [e, d] = n.toFixed(2).split('.'); return `${miles(e)},${d} €`; };
-  const calc = $('.calc');
-  if (calc) {
-    const v = (k) => Number($(`[data-i="${k}"]`, calc).value);
-    const o = (k) => $(`[data-o="${k}"]`, calc);
-    const pintar = () => {
-      const horas = v('personas') * v('horas') * SEMANAS;
-      o('personas').textContent = String(v('personas'));
-      o('horas').textContent = `${v('horas')} h`;
-      o('coste').textContent = `${v('coste')} €`;
-      o('horasAnyo').textContent = `${miles(String(horas))} h`;
-      o('anual').textContent = eur(horas * v('coste'));
-    };
-    calc.addEventListener('input', pintar); pintar();
-  }
 
   // los enlaces con data-interes dejan elegido el tema en el formulario
   const form = $('#form-contacto');
@@ -79,11 +91,11 @@
       const f = form.elements;
       limpiar();
       const errores = [];
-      if (!f.nombre.value.trim()) errores.push([f.nombre, 'Escriba su nombre.']);
-      if (!f.correo.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.correo.value.trim())) errores.push([f.correo, 'Escriba un correo como nombre@empresa.com.']);
-      if (!f.mensaje.value.trim()) errores.push([f.mensaje, 'Cuéntenos en una o dos frases qué hace su Excel.']);
-      if (!f.privacidad.checked) errores.push([f.privacidad, 'Marque la casilla para que podamos responderle.']);
-      if (errores.length) { errores.forEach(([c, t]) => marcar(c, t)); decir('Falta algo: revise lo marcado.', 'error'); errores[0][0].focus(); return; }
+      if (!f.nombre.value.trim()) errores.push([f.nombre, 'Escribe tu nombre.']);
+      if (!f.correo.value.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(f.correo.value.trim())) errores.push([f.correo, 'Escribe un correo como nombre@empresa.com.']);
+      if (!f.mensaje.value.trim()) errores.push([f.mensaje, 'Cuéntanos en una o dos frases en qué podemos ayudarte.']);
+      if (!f.privacidad.checked) errores.push([f.privacidad, 'Marca la casilla para que podamos responderte.']);
+      if (errores.length) { errores.forEach(([c, t]) => marcar(c, t)); decir('Falta algo: revisa lo marcado.', 'error'); errores[0][0].focus(); return; }
       if (f.botcheck.checked) return;
 
       const datos = { nombre: f.nombre.value.trim(), empresa: f.empresa.value.trim(), correo: f.correo.value.trim(), telefono: f.telefono.value.trim(), interes: f.interes.value, mensaje: f.mensaje.value.trim() };
@@ -91,7 +103,7 @@
       if (!form.dataset.endpoint || !form.dataset.clave) {
         const cuerpo = `Nombre: ${datos.nombre}\nEmpresa: ${datos.empresa}\nCorreo: ${datos.correo}\nTeléfono: ${datos.telefono}\nLe interesa: ${datos.interes}\n\n${datos.mensaje}`;
         location.href = `mailto:hola@iharlabs.com?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
-        decir('Se ha abierto su correo con el mensaje escrito. Solo falta pulsar «Enviar».', 'ok');
+        decir('Se ha abierto tu correo con el mensaje escrito. Solo falta pulsar «Enviar».', 'ok');
         return;
       }
       const boton = $('button[type=submit]', form);
@@ -102,9 +114,9 @@
           body: JSON.stringify({ access_key: form.dataset.clave, subject: asunto, from_name: 'Web de Ihar Labs', replyto: datos.correo, ...datos }),
         });
         if (!r.ok) throw new Error(String(r.status));
-        form.reset(); decir('Recibido. Le escribimos en un día laborable para quedar en una videollamada y que nos enseñe su Excel.', 'ok');
+        form.reset(); decir('Recibido. Te escribimos en un día laborable para quedar en una videollamada de 30 minutos.', 'ok');
       } catch {
-        decir('No se ha podido enviar. Escríbanos a hola@iharlabs.com y le respondemos igual.', 'error');
+        decir('No se ha podido enviar. Escríbenos a hola@iharlabs.com y te respondemos igual.', 'error');
       } finally { boton.disabled = false; }
     });
   }
