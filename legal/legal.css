@@ -1,19 +1,19 @@
 @font-face { font-family: 'Archivo'; src: url('../fuentes/archivo-latin-wdth-normal.woff2') format('woff2'); font-weight: 100 900; font-stretch: 62% 125%; font-display: swap; }
 * { box-sizing: border-box; }
 :root { color-scheme: dark; }
-body { margin: 0; font-family: 'Archivo', system-ui, sans-serif; color: #f3f4ee; background: #0b0c0a; line-height: 1.65; font-size: 16px; -webkit-font-smoothing: antialiased; }
-.cab { border-bottom: 1px solid #2a2f24; }
+body { margin: 0; font-family: 'Archivo', system-ui, sans-serif; color: #f3f4ee; background: #17191c; line-height: 1.65; font-size: 16px; -webkit-font-smoothing: antialiased; }
+.cab { border-bottom: 1px solid #353b42; }
 .cab a { display: inline-flex; align-items: center; gap: 10px; color: #f3f4ee; text-decoration: none; font-size: 18px; font-weight: 600; padding: 16px 0; }
 .cab img { width: 30px; height: 30px; border-radius: 8px; }
 .cont { width: min(820px, 100% - 32px); margin-inline: auto; }
-main { background: #151812; border: 1px solid #2a2f24; margin: 32px auto 48px; padding: 40px clamp(20px, 5vw, 52px); border-radius: 14px; }
+main { background: #23272c; border: 1px solid #353b42; margin: 32px auto 48px; padding: 40px clamp(20px, 5vw, 52px); border-radius: 14px; }
 h1 { font-size: clamp(28px, 4vw, 36px); line-height: 1.2; margin: 0 0 6px; letter-spacing: -.02em; }
 h2 { font-size: 20px; margin: 32px 0 8px; }
 p, td { color: #d2d5c9; }
-.fecha { color: #a9ae9f; font-size: 14px; margin: 0 0 24px; }
+.fecha { color: #b0b5ba; font-size: 14px; margin: 0 0 24px; }
 table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 15px; }
-td, th { overflow-wrap: anywhere; text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid #2a2f24; }
-th { width: 34%; color: #a9ae9f; font-weight: 600; }
+td, th { overflow-wrap: anywhere; text-align: left; vertical-align: top; padding: 9px 12px; border-bottom: 1px solid #353b42; }
+th { width: 34%; color: #b0b5ba; font-weight: 600; }
 a { color: #f3f4ee; text-underline-offset: 3px; }
 :focus-visible { outline: 3px solid #f3f4ee; outline-offset: 3px; border-radius: 6px; }
 .pie { text-align: center; font-size: 14px; padding-bottom: 32px; }
