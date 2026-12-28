@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://iharlabs.com/sitemap.xml

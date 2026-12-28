@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ihar Labs · Aplicaciones para pymes: Flow, Turnos y la tuya</title>
-  <meta name="description" content="Aplicaciones para pymes. Flow: tu tesorería al día a partir del extracto del banco. Turnos: el cuadrante del año y el fichaje. Y la tuya, a medida.">
+  <title>Ihar Labs · Aplicaciones para pymes: Flow y Turnos</title>
+  <meta name="description" content="Flow para saber si llegas a fin de mes. Turnos para organizar cuadrantes y fichaje. Y aplicaciones a medida para lo que hoy haces a mano.">
   <meta name="theme-color" content="#17191c">
   <link rel="canonical" href="https://iharlabs.com/">
   <link rel="icon" href="img/marca.svg" type="image/svg+xml">
   <link rel="preload" href="fuentes/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <meta property="og:title" content="Hacemos la aplicación que te falta · Ihar Labs">
-  <meta property="og:description" content="Flow lleva tu tesorería a partir del extracto del banco. Turnos rellena el cuadrante del año y lleva el fichaje. Y la tuya, la hacemos a medida.">
+  <meta property="og:title" content="Tu dinero y tu equipo, bajo control · Ihar Labs">
+  <meta property="og:description" content="Flow para saber si llegas a fin de mes. Turnos para organizar cuadrantes y fichaje. Y aplicaciones a medida para lo que hoy haces a mano.">
   <meta property="og:image" content="https://iharlabs.com/img/compartir.png">
   <meta property="og:url" content="https://iharlabs.com/">
   <meta property="og:type" content="website">
@@ -24,12 +24,12 @@
   <div class="cont barra-in">
     <a class="logo" href="#arriba" aria-label="Ihar Labs, inicio"><span class="logo-palabra"><b>Ihar</b>Labs</span></a>
     <button type="button" class="barra-menu" aria-expanded="false" aria-controls="menu"><span class="barra-menu-rayas" aria-hidden="true"></span>Menú</button>
-    <nav class="menu" id="menu" aria-label="Secciones">
-      <a href="#flow">Flow</a>
-      <a href="#turnos">Turnos</a>
-      <a href="#servicios">A medida</a>
-      <a href="#como">Cómo trabajamos</a>
-      <a href="#contacto">Contacto</a>
+    <nav class="menu" id="menu" aria-label="Principal">
+      <a href="flow/" data-secc="flow">Flow</a>
+      <a href="turnos/" data-secc="turnos">Turnos</a>
+      <a href="#servicios" data-secc="servicios">A medida</a>
+      <a href="#como" data-secc="como">Cómo trabajamos</a>
+      <a href="#contacto" data-secc="contacto">Contacto</a>
     </nav>
     <a class="btn btn-prim btn-peq barra-cta" href="#contacto">Cuéntanos tu caso</a>
   </div>
@@ -38,16 +38,22 @@
 <main id="principal">
 
 <!-- ======================= portada ======================= -->
-<section class="inicio">
+<section class="inicio cuadros">
   <div class="cont">
-    <h1>Hacemos la aplicación que te falta.</h1>
+    <p class="ante">Aplicaciones para pymes y autónomos</p>
+    <h1>Tu dinero y tu equipo, <br>bajo control.</h1>
     <div class="inicio-pie">
-      <p class="entrada">Aplicaciones para pymes. Flow, para saber si llegas a fin de mes. Turnos, para organizar al equipo. Y para lo que solo pasa en tu empresa, la tuya.</p>
+      <p class="entrada">Flow te dice cuánto dinero vas a tener. Turnos organiza los cuadrantes y el fichaje. Y lo que solo pasa en tu empresa, te lo hacemos a medida.</p>
       <div class="acciones">
-        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Una aplicación a medida">Cuéntanos la tuya</a>
-        <a class="btn btn-sec btn-grande" href="#que-hacemos">Ver lo que hacemos</a>
+        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Probar Flow">Probar Flow</a>
+        <a class="btn btn-sec btn-grande" href="turnos/">Ver Turnos</a>
       </div>
     </div>
+    <ul class="sellos">
+      <li>Flow: 30 días gratis, sin tarjeta</li>
+      <li>Turnos: ya se puede usar</li>
+      <li>A medida: precio cerrado por escrito</li>
+    </ul>
 
     <!-- Una ventana con tres pestañas: Flow, Turnos y la aplicación del visitante. Los bocetos están en web.js. -->
     <div class="trio-marco">
@@ -96,9 +102,8 @@
   </div>
 </section>
 
-<!-- ======================= qué hacemos ======================= -->
+<!-- ======================= las tres ======================= -->
 <section class="secc" id="que-hacemos">
-  <span class="ancla" id="ecosistema"></span><span class="ancla" id="apps"></span>
   <div class="cont">
     <div class="secc-cab">
       <h2>Dos ya están hechas. La tercera es la tuya.</h2>
@@ -107,11 +112,11 @@
       <li>
         <div class="tres-vis tres-foto"><img src="img/flow/t-flow.webp" alt="" width="1800" height="891" loading="lazy"></div>
         <p class="tres-eti"><b>01</b> Hecha · Dinero</p>
-        <h3>Flow</h3><p>Sabes cuánto dinero vas a tener y si llegas a las nóminas.</p><a class="enlace" href="#flow">Ver Flow</a></li>
+        <h3>Flow</h3><p>Sabes cuánto dinero vas a tener y si llegas a las nóminas.</p><a class="enlace" href="flow/">Ver Flow</a></li>
       <li>
         <div class="tres-vis tres-foto"><img src="img/turnos/t-turnos.webp" alt="" width="1800" height="891" loading="lazy"></div>
         <p class="tres-eti"><b>02</b> Hecha · Equipo</p>
-        <h3>Turnos</h3><p>Sabes quién trabaja, quién libra y quién ha fichado.</p><a class="enlace" href="#turnos">Ver Turnos</a></li>
+        <h3>Turnos</h3><p>Sabes quién trabaja, quién libra y quién ha fichado.</p><a class="enlace" href="turnos/">Ver Turnos</a></li>
       <li class="tres-tuya">
         <div class="tres-vis tres-hueco" aria-hidden="true"><span>+</span><p>Aquí va la tuya.</p></div>
         <p class="tres-eti"><b>03</b> Por hacer · A medida</p>
@@ -121,270 +126,84 @@
 </section>
 
 <!-- ======================= Flow ======================= -->
-<section class="secc franja" id="flow">
-  <div class="cont">
-    <div class="app-cab">
-      <div>
-        <p class="ante">01 · Flow · Dinero</p>
-        <h2>Sube el extracto. Flow hace el cash flow.</h2>
-      </div>
-      <p>Flow es el control de tesorería de tu empresa. Clasifica solo tus extractos y tus facturas, pone cada importe en su casilla y te enseña cuánto dinero vas a tener, de diez en diez días.</p>
-    </div>
-    <ul class="cifras" aria-label="En la empresa de ejemplo">
-      <li><b>20 de 20</b><span>movimientos del banco clasificados solos</span></li>
-      <li><b>5 de 5</b><span>facturas leídas y con su pago apuntado</span></li>
-      <li><b>3 bancos</b><span>en una sola posición de tesorería</span></li>
-      <li class="cifras-nota">Empresa y cifras de ejemplo: las de las capturas.</li>
-    </ul>
-
-    <!-- Las funciones, una a una. En ordenador, a la izquierda la lista y a la derecha la captura (web.js). -->
-    <div class="explora">
-      <article class="rasgo es-activo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="true"><span class="num">01</span>El extracto se clasifica solo</button></h3>
-        <p class="rasgo-txt">Arrastras el Excel, el CSV o el PDF del banco. Flow reconoce cada movimiento y le pone su concepto. Lo que corrijas una vez, lo recuerda la siguiente.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/flow/e-extracto.webp" alt="Cinco movimientos del banco, cada uno ya con su concepto puesto por Flow, y el botón para aplicar los veinte" width="1020" height="1335" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Extractos bancarios</span></p>
-            <picture><img src="img/flow/v-extracto.webp" alt="Extracto del banco en Flow: veinte movimientos, cada uno con su destino en la hoja, clasificados por regla" width="1500" height="1134" loading="lazy"></picture></div>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">02</span>Cada importe, en su casilla</button></h3>
-        <p class="rasgo-txt">Pulsas Aplicar y cada cobro y cada pago cae en su línea y en su decena. Sin copiar ni pegar. Y el saldo queda cuadrado con el del banco.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/flow/e-casilla.webp" alt="La hoja del banco por decenas: los importes del extracto en su casilla y, en ámbar, lo previsto" width="1020" height="1095" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Santander</span></p>
-            <picture><img src="img/flow/v-banco.webp" alt="Hoja del banco en Flow: los importes del extracto en sus casillas de noviembre y, en ámbar, lo previsto" width="1500" height="1134" loading="lazy"></picture></div>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">03</span>Las facturas se leen solas</button></h3>
-        <p class="rasgo-txt">Subes el PDF, le haces una foto con el móvil o arrastras la factura electrónica. Flow saca proveedor, importe y vencimiento y apunta el pago en su fecha. Cuando el banco lo carga, lo casa con la factura.</p>
-        <figure class="escena con-tel">
-          <img class="esc-movil" src="img/flow/e-facturas.webp" alt="Una factura fotografiada y, al lado, los datos que Flow ha leído: proveedor, importe, vencimiento y dónde se apunta" width="1020" height="1227" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Facturas</span></p>
-            <picture><img src="img/flow/v-facturas.webp" alt="Facturas en Flow: cinco facturas leídas, comprobadas y listas para registrar, con su vencimiento y dónde se apuntan" width="1500" height="1134" loading="lazy"></picture></div>
-          <img class="tel" src="img/flow/movil-facturas.webp" alt="" width="640" height="1385" loading="lazy">
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">04</span>La previsión del año, en dos clics</button></h3>
-        <p class="rasgo-txt">Lo fijo (nóminas, alquiler, impuestos, cuotas) se escribe una vez y se repite solo. El resto te lo propone el asistente con tu histórico: lo revisas y lo aplicas. Lo previsto se distingue siempre de lo real.</p>
-        <figure class="escena con-tel">
-          <img class="esc-movil" src="img/flow/e-prevision.webp" alt="La posición prevista a 31 de diciembre, con la curva del año y los pagos fijos que se repiten solos" width="1020" height="1158" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Inicio</span></p>
-            <picture><img src="img/flow/v-prevision.webp" alt="Inicio de Flow: la posición prevista a 31 de diciembre y el cash flow del año, con la previsión en línea discontinua" width="1500" height="1134" loading="lazy"></picture></div>
-          <img class="tel" src="img/flow/movil-inicio.webp" alt="" width="640" height="1385" loading="lazy">
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">05</span>Compara y entiende qué ha cambiado</button></h3>
-        <p class="rasgo-txt">Un mes, un trimestre o un año frente a otro. Flow te dice qué ha subido, qué ha bajado y cuánto pesa cada cosa. Lo guardas o lo imprimes en PDF.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/flow/e-comparativa.webp" alt="El cash flow de 2026 frente al de 2025, la diferencia y los conceptos que más han cambiado" width="1020" height="1074" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Comparativa</span></p>
-            <picture><img src="img/flow/v-comparativa.webp" alt="Comparativa de Flow: el cash flow de 2026 frente al de 2025, la diferencia y qué conceptos han cambiado más" width="1500" height="1134" loading="lazy"></picture></div>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">06</span>Un asistente que conoce tus cuentas</button></h3>
-        <p class="rasgo-txt">Le preguntas como a una persona y responde con los datos de tu empresa. Busca por qué no cuadra un periodo y te propone el arreglo. No cambia nada hasta que tú pulsas Aplicar.</p>
-        <figure class="escena escena-voz">
-          <img class="esc-movil" src="img/flow/e-asistente.webp" alt="Una conversación con el asistente: explica por qué no cuadra octubre y propone el apunte, con el botón Aplicar" width="1020" height="1125" loading="lazy">
-          <p class="voz">«¿Por qué no me cuadra octubre?»</p>
-          <p class="voz">«¿Llego a las nóminas de diciembre?»</p>
-          <p class="voz">«Hazme la previsión hasta fin de año.»</p>
-          <figcaption>Ejemplos de lo que le puedes pedir.</figcaption>
-        </figure>
-      </article>
-    </div>
-
-    <p class="tambien-cab">Y además</p>
-    <ul class="tambien">
-      <li><b>Todos tus bancos, juntos</b><span>Cuentas y pólizas de crédito en una sola posición de tesorería.</span></li>
-      <li><b>Cartera de cobros y pagos</b><span>Quién te debe, desde cuándo y qué vence en los próximos 30 días.</span></li>
-      <li><b>De diez en diez días</b><span>El mes se ve por decenas: sabes en cuál aprieta antes de que llegue.</span></li>
-      <li><b>También en el móvil</b><span>Haces una foto a la factura o subes el extracto desde el teléfono.</span></li>
-      <li><b>Se lleva a Excel</b><span>Exportas la hoja con sus fórmulas, o la imprimes en PDF.</span></li>
-      <li><b>Nada se pierde</b><span>Historial de cambios con su autor, deshacer y copia de tus datos cuando quieras.</span></li>
-    </ul>
-
-    <div class="prueba">
-      <div class="app-cab">
-        <div>
-          <p class="ante">Haz la prueba</p>
-          <h3>No mires el saldo. Mira el calendario.</h3>
-        </div>
-        <p>El día 1 hay 9.000 € y todo parece ir bien. Mueve el día y mira qué pasa cuando llegan las nóminas.</p>
-      </div>
-
-    <!-- El mes de ejemplo: las cuentas salen de data-importe, partiendo de data-saldo. -->
-    <div class="mes" id="mes" data-saldo="9000">
-      <ol class="mes-dias" aria-hidden="true">
-          <li data-dia="1"><b>1</b></li>
-          <li data-dia="2"><b>2</b></li>
-          <li data-dia="3"><b>3</b></li>
-          <li data-dia="4"><b>4</b></li>
-          <li data-dia="5" data-que="Recambios" data-importe="-3900"><b>5</b><span>Recambios<strong>−3.900</strong></span></li>
-          <li data-dia="6"><b>6</b></li>
-          <li data-dia="7"><b>7</b></li>
-          <li data-dia="8" data-que="Cobro" data-importe="2400"><b>8</b><span>Cobro<strong>+2.400</strong></span></li>
-          <li data-dia="9"><b>9</b></li>
-          <li data-dia="10" data-que="Alquiler" data-importe="-1200"><b>10</b><span>Alquiler<strong>−1.200</strong></span></li>
-          <li data-dia="11"><b>11</b></li>
-          <li data-dia="12"><b>12</b></li>
-          <li data-dia="13"><b>13</b></li>
-          <li data-dia="14" data-que="Cobro" data-importe="3100"><b>14</b><span>Cobro<strong>+3.100</strong></span></li>
-          <li data-dia="15"><b>15</b></li>
-          <li data-dia="16"><b>16</b></li>
-          <li data-dia="17" data-que="Recambios" data-importe="-2750"><b>17</b><span>Recambios<strong>−2.750</strong></span></li>
-          <li data-dia="18"><b>18</b></li>
-          <li data-dia="19"><b>19</b></li>
-          <li data-dia="20" data-que="Cuota" data-importe="-1500"><b>20</b><span>Cuota<strong>−1.500</strong></span></li>
-          <li data-dia="21"><b>21</b></li>
-          <li data-dia="22"><b>22</b></li>
-          <li data-dia="23" data-que="Cobro" data-importe="1900"><b>23</b><span>Cobro<strong>+1.900</strong></span></li>
-          <li data-dia="24"><b>24</b></li>
-          <li data-dia="25" data-que="Recambios" data-importe="-1450"><b>25</b><span>Recambios<strong>−1.450</strong></span></li>
-          <li data-dia="26"><b>26</b></li>
-          <li data-dia="27"><b>27</b></li>
-          <li data-dia="28" data-que="Nóminas" data-importe="-6800" class="es-hoy"><b>28</b><span>Nóminas<strong>−6.800</strong></span></li>
-          <li data-dia="29"><b>29</b></li>
-          <li data-dia="30"><b>30</b></li>
-      </ol>
-      <div class="mes-pie">
-        <div class="mes-mando" hidden>
-          <label for="mes-dia">Mueve el día</label>
-          <input type="range" id="mes-dia" min="1" max="30" value="28" step="1">
-        </div>
-        <p class="mes-saldo" role="status"><span data-mes-dia>El día 28 · Nóminas −6.800 €</span><b data-mes-saldo class="mal">Te faltan 1.200 €</b></p>
-      </div>
-      <div class="mes-idea" hidden>
-        <button type="button" class="btn btn-sec" aria-pressed="false">¿Y si pagas los recambios del 25 el mes que viene?</button>
-        <p class="nota">Un mes de ejemplo, con cifras inventadas. En Flow lo ves de diez en diez días.</p>
-      </div>
-    </div>
-    </div>
-
-    <div class="app-cta">
-      <p>Pruébalo con los números de tu empresa.</p>
+<section class="secc franja cuadros" id="flow">
+  <div class="cont app-bloque">
+    <div class="app-bloque-txt">
+      <p class="ante">01 · Flow · Dinero</p>
+      <h2>Sube el extracto. Flow hace el cash flow.</h2>
+      <p>Hoy hay 9.000 € en el banco y todo parece ir bien. Flow suma lo que te van a pagar y lo que tienes que pagar, y te enseña cómo llegas a fin de mes. Antes de que pase.</p>
+      <ul class="checks dos">
+        <li>Clasifica solo tus extractos y tus facturas</li>
+        <li>Previsión de lo que entra y lo que sale las próximas semanas</li>
+        <li>Cobros, pagos y cartera, con su fecha</li>
+        <li>Todos tus bancos en una sola posición</li>
+        <li>Si un mes no llegas a las nóminas, lo ves en rojo con tiempo</li>
+        <li>Un asistente que responde con tus datos y no cambia nada sin que lo apliques</li>
+      </ul>
       <div class="acciones">
-        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Flow (dinero y cartera)">Probar 30 días gratis</a>
-        <a class="btn btn-sec btn-grande" href="flow/">Conocer Flow</a>
+        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Probar Flow">Probar Flow 30 días gratis</a>
+        <a class="enlace" href="flow/">Ver todo lo que hace Flow</a>
       </div>
     </div>
+    <!-- La cuenta de ejemplo: los saldos salen de data-importe, partiendo de data-saldo (web.js). -->
+    <figure class="cuenta app-vis" data-saldo="9000" data-tope="12000">
+      <figcaption class="cuenta-cab"><b>Cómo llegas a fin de mes</b><span>Ejemplo</span></figcaption>
+      <ol class="cuenta-filas">
+        <li><span class="cuenta-que">Hoy tienes en el banco</span><b class="cuenta-saldo">9.000 €</b><i class="cuenta-barra" style="--w: 75%"></i></li>
+        <li data-importe="3000"><span class="cuenta-que">Te pagan los clientes <em class="mas">+3.000 €</em></span><b class="cuenta-saldo">12.000 €</b><i class="cuenta-barra" style="--w: 100%"></i></li>
+        <li data-importe="-2400" data-aplazable><span class="cuenta-que">Pagas a proveedores <em>−2.400 €</em></span><b class="cuenta-saldo">9.600 €</b><i class="cuenta-barra" style="--w: 80%"></i></li>
+        <li data-importe="-5000"><span class="cuenta-que">Pagas el IVA del trimestre <em>−5.000 €</em></span><b class="cuenta-saldo">4.600 €</b><i class="cuenta-barra" style="--w: 38.3%"></i></li>
+        <li data-importe="-6800" class="en-rojo"><span class="cuenta-que">Pagas las nóminas <em>−6.800 €</em></span><b class="cuenta-saldo">−2.200 €</b><i class="cuenta-barra" style="--w: 18.3%"></i></li>
+      </ol>
+      <p class="cuenta-fin" role="status"><span>A fin de mes, si no cambias nada</span><b class="mal">Te faltan 2.200 €</b></p>
+      <div class="cuenta-idea">
+        <button type="button" aria-pressed="false" hidden>¿Y si aplazas el pago a proveedores?</button>
+        <p>Un mes de ejemplo, con cifras inventadas.</p>
+      </div>
+    </figure>
   </div>
 </section>
 
 <!-- ======================= Turnos ======================= -->
-<section class="secc" id="turnos">
-  <div class="cont">
-    <div class="app-cab">
-      <div>
-        <p class="ante">02 · Turnos · Equipo</p>
-        <h2>El cuadrante de todo el año, en diez minutos.</h2>
-      </div>
-      <p>Turnos es el cuadrante y el fichaje de tu equipo. Le dices cómo rotáis y rellena el calendario. Cada persona ve sus turnos, pide sus vacaciones y ficha desde el móvil.</p>
-    </div>
-    <ul class="cifras" aria-label="En la empresa de ejemplo">
-      <li><b>2.192</b><span>turnos puestos en el calendario de una vez</span></li>
-      <li><b>12 meses</b><span>planificados sin abrir una hoja de cálculo</span></li>
-      <li><b>9 personas</b><span>con sus horas del año al día</span></li>
-      <li class="cifras-nota">Empresa y cifras de ejemplo: las de las capturas.</li>
-    </ul>
-
-    <div class="explora">
-      <article class="rasgo es-activo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="true"><span class="num">01</span>El programador rellena el año</button></h3>
-        <p class="rasgo-txt">Eliges la rotación (una semana de mañana y otra de tarde, por ejemplo), a quién y entre qué fechas. Turnos reparte al equipo y rellena el calendario de golpe. No pisa vacaciones, bajas ni festivos. Y si no te convence, lo quitas con un clic.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/turnos/e-programador.webp" alt="Una rotación de dos semanas, mañana y tarde, y el botón que pone 2.192 turnos en el calendario del año" width="1020" height="1125" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Programador de turnos</span></p>
-            <picture><img src="img/turnos/v-programador.webp" alt="Programador de Turnos: una rotación de dos semanas, mañana y tarde, repartida entre nueve personas, y el botón para poner 2.192 turnos en el calendario" width="1500" height="1125" loading="lazy"></picture></div>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">02</span>Todo el equipo, de un vistazo</button></h3>
-        <p class="rasgo-txt">Cada turno con su color. Cambias una casilla con un clic o copias y pegas semanas enteras. Abajo ves cuántos hay cada mañana y cada tarde.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/turnos/e-calendario.webp" alt="Una semana del calendario: seis personas con su turno de cada día y cuántos hay por la mañana y por la tarde" width="1020" height="966" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Calendario mensual</span></p>
-            <picture><img src="img/turnos/v-calendario.webp" alt="Calendario mensual de Turnos: diciembre con los turnos de cada persona, sus horas del mes y las acumuladas" width="1500" height="1125" loading="lazy"></picture></div>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">03</span>Las horas de cada uno, al día</button></h3>
-        <p class="rasgo-txt">Horas de convenio, horas asignadas y saldo de cada persona. Ves quién va pasado y quién debe horas, y cómo se reparten sábados, domingos y festivos.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/turnos/e-horas.webp" alt="Las horas asignadas a cada persona frente a las de convenio, con su saldo" width="1020" height="888" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Resumen</span></p>
-            <picture><img src="img/turnos/v-resumen.webp" alt="Resumen de Turnos: por persona, las horas a trabajar, las asignadas, el saldo y los días de cada turno" width="1500" height="1125" loading="lazy"></picture></div>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">04</span>Vacaciones y cambios, desde el móvil</button></h3>
-        <p class="rasgo-txt">Cada persona pide sus días desde su teléfono. Tú ves si ese día te quedas sin encargado, apruebas y se apunta solo en el calendario.</p>
-        <figure class="escena con-tel">
-          <img class="esc-movil" src="img/turnos/e-solicitudes.webp" alt="Una petición de vacaciones con su aviso de que esos días sigue habiendo encargado y los botones Aprobar y Rechazar" width="1020" height="1056" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Solicitudes del equipo</span></p>
-            <picture><img src="img/turnos/v-solicitudes.webp" alt="Solicitudes del equipo en Turnos: tres peticiones de vacaciones y de cambio de turno, con los botones de aprobar y rechazar" width="1500" height="1125" loading="lazy"></picture></div>
-          <img class="tel" src="img/turnos/movil-solicitudes.webp" alt="" width="640" height="1385" loading="lazy">
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">05</span>Fichaje y registro de jornada</button></h3>
-        <p class="rasgo-txt">Se ficha desde el móvil, el ordenador o una tablet con PIN. La hora la pone el servidor, nada se borra y cada corrección guarda quién la hizo y por qué. Y compara lo fichado con el turno previsto.</p>
-        <figure class="escena solo-tel">
-          <img class="esc-movil" src="img/turnos/e-fichaje.webp" alt="La pantalla de fichar de una empleada: está dentro desde las 08:02 y lleva 3 horas y 27 minutos de 7" width="1020" height="1128" loading="lazy">
-          <img class="tel" src="img/turnos/movil-fichar.webp" alt="Turnos en el móvil de una empleada: su turno de hoy y el botón para fichar la entrada" width="640" height="1385" loading="lazy">
-          <img class="tel tel-2" src="img/turnos/movil-mical.webp" alt="Turnos en el móvil de una empleada: su calendario con el turno de cada día" width="640" height="1385" loading="lazy">
-          <figcaption>Así lo ve cada persona en su móvil.</figcaption>
-        </figure>
-      </article>
-      <article class="rasgo">
-        <h3 class="rasgo-cab"><button type="button" aria-expanded="false"><span class="num">06</span>Que no falte gente a ninguna hora</button></h3>
-        <p class="rasgo-txt">Cobertura por horas: cuántas personas hay cada media hora de cada día. Y los días que se quedan sin encargado, señalados.</p>
-        <figure class="escena">
-          <img class="esc-movil" src="img/turnos/e-cobertura.webp" alt="Cuántas personas hay a cada hora de cada día, con una franja señalada porque falta gente" width="1020" height="1017" loading="lazy">
-          <div class="vent"><p class="vent-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Cobertura por horas</span></p>
-            <picture><img src="img/turnos/v-cobertura.webp" alt="Cobertura por horas en Turnos: cuántas personas trabajan cada media hora de cada día del mes" width="1500" height="1125" loading="lazy"></picture></div>
-        </figure>
-      </article>
-    </div>
-
-    <p class="tambien-cab">Y además</p>
-    <ul class="tambien">
-      <li><b>Con tus turnos</b><span>Mañana, tarde, partido, noche… Tú defines las letras, los horarios y los colores.</span></li>
-      <li><b>Escenarios de prueba</b><span>Copias el año, pruebas un cambio y comparas las horas antes de aplicarlo.</span></li>
-      <li><b>Festivos y guardias</b><span>Añades los festivos de tu localidad y los días de guardia con un clic.</span></li>
-      <li><b>Cada uno ve lo suyo</b><span>Cada persona entra con su acceso y ve su calendario y sus horas.</span></li>
-      <li><b>Se instala en el móvil</b><span>Como una aplicación más, sin pasar por ninguna tienda.</span></li>
-      <li><b>Se lleva a Excel</b><span>Exportas el cuadrante o lo imprimes, un mes o el año entero.</span></li>
-    </ul>
-
-    <div class="app-cta">
-      <p>Turnos se abre por lista de espera.</p>
+<section class="secc cuadros" id="turnos">
+  <div class="cont app-bloque al-reves">
+    <div class="app-bloque-txt">
+      <p class="ante">02 · Turnos · Equipo</p>
+      <h2>El cuadrante de todo el año, en diez minutos.</h2>
+      <p>Le dices cómo rotáis y Turnos rellena el calendario. Cada persona ve sus turnos, pide sus vacaciones y ficha desde el móvil. Se acabó el «¿quién libra el sábado?».</p>
+      <ul class="checks dos">
+        <li>Rotaciones y calendario de todo el año</li>
+        <li>Vacaciones, bajas y festivos</li>
+        <li>Horas de convenio y saldo de cada persona</li>
+        <li>Fichaje desde el móvil</li>
+        <li>Cobertura por horas y días sin encargado</li>
+        <li>Cada persona entra con su acceso y ve lo suyo</li>
+      </ul>
       <div class="acciones">
-        <p class="estado">Lista de espera</p>
-        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Turnos (equipo)">Apuntarme a la lista</a>
+        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Probar Turnos">Probar Turnos</a>
+        <a class="enlace" href="turnos/">Ver todo lo que hace Turnos</a>
       </div>
     </div>
+    <figure class="muestra app-vis">
+      <img class="muestra-dib" src="img/turnos/e-calendario.webp" alt="Una semana del calendario de Turnos: seis personas con su turno de cada día y cuántos hay por la mañana y por la tarde" width="1020" height="966" loading="lazy">
+      <figcaption>Empresa y cifras de ejemplo.</figcaption>
+    </figure>
   </div>
 </section>
 
 <!-- ======================= a medida ======================= -->
-<section class="secc" id="servicios">
+<section class="secc franja" id="servicios">
   <div class="cont">
     <div class="secc-cab">
       <p class="ante">03 · La tuya · A medida</p>
       <h2>¿Lo tuyo es otra cosa? Lo construimos.</h2>
-      <p>La automatización o la aplicación que te falta, hecha para tu empresa. No te vendemos horas ni informes: te la dejamos funcionando.</p>
+      <p>La automatización o la aplicación que te falta, hecha para tu empresa. No te vendemos horas ni informes. Te lo dejamos funcionando.</p>
     </div>
     <ul class="servicios">
-      <li><h3>Automatizaciones</h3><p>Lo que alguien hace a mano cada semana pasa a hacerse solo. Tú solo revisas.</p><a class="enlace" href="#contacto" data-interes="Una automatización">Contar mi caso</a></li>
-      <li><h3>Aplicaciones a medida</h3><p>Hecha con tus reglas, para el ordenador y para el móvil. Así nacieron Flow y Turnos.</p><a class="enlace" href="#contacto" data-interes="Una aplicación a medida">Contar mi caso</a></li>
-      <li><h3>Tu Excel crítico, en aplicación</h3><p>Ese Excel que sostiene media empresa. Nos lo enseñas compartiendo pantalla, sin enviarnos nada.</p><a class="enlace" href="#contacto" data-interes="Convertir mi Excel en aplicación">Enseñar mi Excel</a></li>
-      <li><h3>Programas que no se hablan</h3><p>La tienda, la facturación, el almacén. Hacemos que se pasen los datos y se acabe el copiar y pegar.</p><a class="enlace" href="#contacto" data-interes="Conectar mis programas">Contar mi caso</a></li>
+      <li><h3>Automatizaciones</h3><p>Lo que alguien hace a mano cada semana pasa a hacerse solo. Tú solo revisas.</p></li>
+      <li><h3>Aplicaciones a medida</h3><p>Hecha con tus reglas, para el ordenador y para el móvil. Así nacieron Flow y Turnos.</p></li>
+      <li><h3>Tu Excel crítico, en aplicación</h3><p>Ese Excel que sostiene media empresa. Nos lo enseñas compartiendo pantalla, sin enviarnos nada.</p></li>
+      <li><h3>Programas que no se hablan</h3><p>La tienda, la facturación, el almacén. Hacemos que se pasen los datos y se acabe el copiar y pegar.</p></li>
     </ul>
 
     <!-- Se puede enlazar a un caso desde redes: iharlabs.com/?caso=taller (o bar, tienda, asesoria, clinica, reformas). -->
@@ -432,11 +251,12 @@
       </div>
       <p class="nota">Son ejemplos: cada empresa es distinta.</p>
     </div>
+    <div class="acciones centro"><a class="btn btn-prim btn-grande" href="#contacto" data-interes="Una aplicación a medida">Contar mi caso</a></div>
   </div>
 </section>
 
 <!-- ======================= cómo trabajamos ======================= -->
-<section class="secc franja" id="como">
+<section class="secc" id="como">
   <div class="cont">
     <div class="secc-cab">
       <p class="ante">Cómo trabajamos</p>
@@ -445,22 +265,43 @@
     <ol class="pasos">
       <li><span class="num">01</span><h3>Primera llamada gratuita</h3><p>Treinta minutos por videollamada. Nos cuentas qué hace tu empresa y qué programas usas.</p></li>
       <li><span class="num">02</span><h3>Detectamos el hueco</h3><p>El que más tiempo o más dinero te está costando. Si no merece la pena tocar algo, te lo decimos.</p></li>
-      <li><span class="num">03</span><h3>Precio cerrado por escrito</h3><p>Antes de empezar: qué incluye y cuánto cuesta. Sin horas sueltas ni sorpresas después.</p></li>
+      <li><span class="num">03</span><h3>Precio cerrado por escrito</h3><p>En los trabajos a medida, antes de empezar: qué incluye y cuánto cuesta. Sin horas sueltas ni sorpresas.</p></li>
       <li><span class="num">04</span><h3>Lo dejamos funcionando</h3><p>Con tus datos reales. Y enseñamos a tu equipo a usarlo, hasta que lo manejéis sin nosotros.</p></li>
     </ol>
-    <div class="acciones centro"><a class="btn btn-prim btn-grande" href="#contacto" data-interes="Todavía no lo sé">Pedir la llamada gratuita</a></div>
+    <p class="pasos-nota"><b>¿Vienes por Flow o por Turnos?</b> <span>Primero los pruebas. Si quieres seguir, hablamos de precio.</span></p>
   </div>
 </section>
 
+<!-- ======================= confianza y datos ======================= -->
+<section class="secc franja" id="datos">
+  <div class="cont datos-in">
+    <div class="secc-cab">
+      <p class="ante">Confianza y datos</p>
+      <h2>Tus datos son tuyos. Y te decimos dónde están.</h2>
+      <p>Esto es lo que pasa con lo que guardas en Flow y en Turnos. Sin letra pequeña.</p>
+    </div>
+    <ul class="garantias">
+      <li><h3>Se guardan en la Unión Europea</h3><p>La base de datos está en Alemania y el servidor, en Países Bajos.</p></li>
+      <li><h3>Con copias de seguridad</h3><p>La base de datos tiene copias automáticas. Y tú puedes descargar una copia completa cuando quieras.</p></li>
+      <li><h3>Son tuyos y te los llevas</h3><p>Los descargas en Excel cuando quieras. Si te vas, eliges: te los devolvemos o los borramos.</p></li>
+      <li><h3>La IA propone y tú decides</h3><p>En Flow, la IA lee los extractos y las facturas que subes y propone dónde va cada importe. No cambia nada sin tu visto bueno. En Turnos, los fichajes no se envían a la IA.</p></li>
+      <li><h3>Lo que sale de la Unión Europea</h3><p>El inicio de sesión y la IA los prestan proveedores de Estados Unidos. Cuáles son y con qué garantías, en la política de privacidad de <a href="https://flow.iharlabs.com/legal/privacidad.html" rel="noopener">Flow</a> y de <a href="https://turnos.iharlabs.com/legal/privacidad.html" rel="noopener">Turnos</a>.</p></li>
+      <li><h3>Sin rastreo</h3><p>Las aplicaciones no llevan analítica ni publicidad, y esta web no usa cookies. Flow no se conecta a tu banco ni te pide sus claves.</p></li>
+    </ul>
+  </div>
+  <div class="cont"><p class="nota">Las empresas y las cifras de las capturas de esta web son de ejemplo.</p></div>
+</section>
+
 <!-- ======================= preguntas ======================= -->
-<section class="secc franja" id="preguntas">
+<section class="secc" id="preguntas">
   <div class="cont preguntas-in">
     <div class="secc-cab"><p class="ante">Preguntas frecuentes</p><h2>Lo que nos suelen preguntar</h2></div>
     <div class="faq">
       <details><summary>No entiendo de tecnología. ¿Es para mí?</summary><p>Sí. Tú conoces tu negocio y nosotros la tecnología. Te hablamos sin jerga y empezamos por una sola cosa.</p></details>
-      <details><summary>¿Tengo que contratarlo todo?</summary><p>No. Cada aplicación funciona por separado y empiezas por la que más te duele. Flow lo puedes probar 30 días gratis. Turnos se abre por lista de espera: te apuntas y te avisamos.</p></details>
-      <details><summary>¿Cuánto cuesta?</summary><p>La primera llamada, nada. Flow tiene una cuota mensual por empresa, sin pagar por usuario. Los trabajos a medida, un precio cerrado y por escrito antes de empezar. Te lo decimos en la llamada, según tu caso.</p></details>
-      <details><summary>¿Mis datos están seguros?</summary><p>Se guardan en servidores de la Unión Europea, con copias de seguridad. Son tuyos y te los llevas cuando quieras. A la IA solo se le envía lo necesario para cada tarea.</p></details>
+      <details><summary>¿Tengo que contratarlo todo?</summary><p>No. Cada aplicación funciona por separado. Empiezas por la que más te duele.</p></details>
+      <details><summary>¿Puedo probar Flow y Turnos?</summary><p>Sí. Flow, 30 días gratis y sin tarjeta, con tus números. Turnos también: nos escribes, te damos acceso y lo pruebas con tu equipo.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>Primero lo pruebas. Si te encaja, hablamos de precio según tu caso. Los trabajos a medida llevan un precio cerrado y por escrito antes de empezar. Y la primera llamada no cuesta nada.</p></details>
+      <details><summary>¿Mis datos están seguros?</summary><p>La base de datos y el servidor están en la Unión Europea, con copias de seguridad automáticas. Son tuyos y te los llevas cuando quieras. El inicio de sesión y la IA los prestan proveedores de Estados Unidos: te lo contamos en <a href="#datos">Confianza y datos</a>.</p></details>
       <details><summary>¿La IA va a sustituir a mi equipo?</summary><p>No. Hoy hace tareas sueltas, no el trabajo completo de una persona, y hay que revisarla. Lo que buscamos es quitar horas de copiar y pegar.</p></details>
       <details><summary>¿Tengo que cambiar los programas que ya uso?</summary><p>Casi nunca. Primero intentamos conectar lo que ya tienes. Y tu gestoría sigue haciendo lo suyo.</p></details>
       <details><summary>¿Dais formación?</summary><p>No damos cursos. Sí enseñamos a tu equipo a usar lo que te entregamos, hasta que lo manejéis sin nosotros.</p></details>
@@ -469,7 +310,7 @@
 </section>
 
 <!-- ======================= contacto ======================= -->
-<section class="secc cierre" id="contacto">
+<section class="secc cierre cuadros cuadros-centro" id="contacto">
   <div class="cont">
   <div class="cierre-tarjeta">
     <div class="cierre-texto">
@@ -490,18 +331,19 @@
       <div class="campo">
         <label for="f-interes">Qué te interesa</label>
         <select id="f-interes" name="interes">
-          <option>Ver las aplicaciones en mi empresa</option>
-          <option>Flow (dinero y cartera)</option>
-          <option>Turnos (equipo)</option>
-          <option>Una automatización</option>
+          <option data-clave="flow" data-boton="Pedir la prueba de Flow" data-pista="30 días gratis, sin tarjeta. Te damos de alta nosotros y lo ponemos en marcha contigo.">Probar Flow</option>
+          <option data-clave="turnos" data-boton="Pedir la prueba de Turnos" data-pista="Te damos de alta nosotros y lo pruebas con tu equipo.">Probar Turnos</option>
+          <option data-clave="las-dos" data-boton="Pedir las dos pruebas" data-pista="Te damos de alta nosotros en las dos. Empiezas por la que más te duele.">Probar Flow y Turnos</option>
           <option>Una aplicación a medida</option>
+          <option>Una automatización</option>
           <option>Convertir mi Excel en aplicación</option>
           <option>Conectar mis programas</option>
-          <option>Todavía no lo sé</option>
+          <option selected>Todavía no lo sé</option>
         </select>
+        <p class="form-pista" data-form-pista hidden></p>
       </div>
       <div class="campo">
-        <label for="f-mensaje">Qué hace tu empresa y qué hueco tiene</label>
+        <label for="f-mensaje">Qué hace tu empresa y qué hueco tiene <span class="opc" data-opc hidden>(opcional)</span></label>
         <textarea id="f-mensaje" name="mensaje" rows="4" required placeholder="Por ejemplo: somos doce, llevo la caja en un Excel y los turnos por WhatsApp."></textarea>
       </div>
       <input type="checkbox" name="botcheck" class="trampa" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -526,13 +368,14 @@
     </div>
     <nav class="pie-enl" aria-label="Ihar Labs">
       <h2>Ihar Labs</h2>
-      <a href="#que-hacemos">Qué hacemos</a><a href="#servicios">Automatizaciones y a medida</a><a href="#como">Cómo trabajamos</a><a href="#preguntas">Preguntas</a>
+      <a href="#servicios">Aplicaciones a medida</a><a href="#como">Cómo trabajamos</a><a href="#datos">Confianza y datos</a><a href="#preguntas">Preguntas</a>
     </nav>
     <nav class="pie-enl" aria-label="Aplicaciones">
       <h2>Aplicaciones</h2>
-      <a href="flow/">Conocer Flow</a>
+      <a href="flow/">Flow</a>
+      <a href="turnos/">Turnos</a>
       <a href="https://flow.iharlabs.com" rel="noopener">Entrar en Flow</a>
-      <a href="#turnos">Turnos: lista de espera</a>
+      <a href="https://turnos.iharlabs.com" rel="noopener">Entrar en Turnos</a>
     </nav>
     <div class="pie-enl">
       <h2>Contacto</h2>
