@@ -131,6 +131,24 @@
     $$('[data-cuenta]').forEach((el) => alVerla.observe(el));
   }
 
+  // las funciones de Flow y de Turnos: se elige una y se ve su captura; en ordenador pasan solas hasta que se toca
+  $$('.explora').forEach((ex) => {
+    const rasgos = $$('.rasgo', ex);
+    const ancho = matchMedia('(min-width: 900px)');
+    // en móvil se ven todas a la vez: ahí no hay nada plegado que anunciar
+    const activar = (r) => rasgos.forEach((x) => { x.classList.toggle('es-activo', x === r); const b = $('button', x); if (ancho.matches) b.setAttribute('aria-expanded', String(x === r)); else b.removeAttribute('aria-expanded'); });
+    activar(rasgos[0]);
+    const sola = !matchMedia('(prefers-reduced-motion: reduce)').matches && ancho.matches
+      ? new IntersectionObserver(([e]) => ex.toggleAttribute('data-sola', e.isIntersecting), { threshold: 0.45 }) : null;
+    sola?.observe(ex);
+    const parar = () => { sola?.disconnect(); ex.removeAttribute('data-sola'); };
+    ex.addEventListener('click', (e) => { const b = e.target.closest('.rasgo-cab button'); if (b) { activar(b.closest('.rasgo')); parar(); } });
+    ex.addEventListener('animationend', (e) => {
+      if (e.animationName !== 'barra' || !ex.hasAttribute('data-sola')) return;
+      activar(rasgos[(rasgos.findIndex((x) => x.classList.contains('es-activo')) + 1) % rasgos.length]);
+    });
+  });
+
   // el mes de ejemplo de Flow: al mover el día se recalcula el saldo
   const mes = $('#mes');
   if (mes) {
