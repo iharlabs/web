@@ -67,6 +67,70 @@
     });
   });
 
+  // portada: el tercer móvil es la aplicación del visitante; al elegir un trabajo se dibuja un boceto
+  const tuya = $('#tuya');
+  if (tuya) {
+    const BOCETOS = {
+      presupuestos: { para: 'llevar los presupuestos', filas: [['Reforma de cocina', 'Enviado hace 6 días'], ['Cambio de ventanas', 'Aceptado'], ['Baño completo', 'Sin enviar'], ['Pintura del local', 'Llamar hoy']] },
+      pedidos: { para: 'llevar los pedidos', filas: [['Pedido 0412', 'Preparando'], ['Pedido 0411', 'Enviado'], ['Pedido 0410', 'Falta género'], ['Pedido 0409', 'Entregado']] },
+      citas: { para: 'llevar las citas', filas: [['9:00 · Revisión', 'Confirmada'], ['10:30 · Primera visita', 'Sin confirmar'], ['12:00 · Hueco libre', 'Ofrecer'], ['16:00 · Revisión', 'Confirmada']] },
+      partes: { para: 'llevar los partes de obra', filas: [['Calle Mayor, 12', '8 h · 2 personas'], ['Nave del polígono', 'Falta material'], ['Local del centro', 'Terminado'], ['Piso 3.º B', 'Empieza mañana']] },
+      almacen: { para: 'llevar el almacén', filas: [['Tornillería', 'Quedan 12'], ['Pintura blanca', 'Pedir'], ['Guantes', 'Suficiente'], ['Cinta de carrocero', 'Quedan 3']] },
+    };
+    const chips = $('.chips', tuya);
+    const app = $('.tuya-app', tuya);
+    const pista = $('.tuya-pista', tuya);
+    $('.tuya-fijo', tuya).hidden = true; chips.hidden = false; pista.hidden = false;
+    chips.addEventListener('click', (e) => {
+      const b = e.target.closest('button'); if (!b) return;
+      $$('button', chips).forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      $('[data-tuya-nombre]', tuya).textContent = b.textContent;
+      $('[data-tuya-filas]', tuya).replaceChildren(...BOCETOS[b.dataset.boceto].filas.map(([que, estado]) => {
+        const li = document.createElement('li');
+        li.append(Object.assign(document.createElement('span'), { textContent: que }), Object.assign(document.createElement('span'), { textContent: estado }));
+        return li;
+      }));
+      tuya.dataset.elegida = b.dataset.boceto; pista.hidden = true; app.hidden = false;
+    });
+    // al pedirla, el mensaje del formulario ya dice para qué es
+    $('.tuya-nombre a', tuya).addEventListener('click', () => {
+      const mensaje = $('#f-mensaje');
+      if (mensaje && !mensaje.value.trim()) mensaje.value = `Quiero una aplicación para ${BOCETOS[tuya.dataset.elegida].para}.`;
+    });
+  }
+
+  // la ventana de la portada cambia sola de aplicación hasta que alguien la toca; al pasar el ratón, espera
+  const trio = $('.trio');
+  if (trio && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const pestanas = $$('[role=tab]', trio);
+    const aLaVista = new IntersectionObserver(([e]) => trio.toggleAttribute('data-sola', e.isIntersecting), { threshold: 0.5 });
+    aLaVista.observe(trio);
+    $('.trio-barra', trio).addEventListener('animationend', (e) => {
+      if (e.animationName === 'avance') elegir(pestanas[(pestanas.indexOf(e.target) + 1) % pestanas.length]);
+    });
+    const parar = () => { aLaVista.disconnect(); trio.toggleAttribute('data-sola', false); };
+    trio.addEventListener('pointerdown', parar, { once: true });
+    trio.addEventListener('keydown', parar, { once: true });
+  }
+
+  // las cifras de la portada suben contando cada vez que su pestaña sale a la vista
+  if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    const DURA = 1300;
+    const euros2 = (n) => `${n.toLocaleString('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2, useGrouping: 'always' })} €`;
+    const contar = (el) => {
+      const fin = Number(el.dataset.cuenta); let inicio;
+      const paso = (t) => {
+        inicio ??= t;
+        const k = Math.min((t - inicio) / DURA, 1);
+        el.textContent = euros2(fin * (1 - (1 - k) ** 4));
+        if (k < 1) requestAnimationFrame(paso);
+      };
+      requestAnimationFrame(paso);
+    };
+    const alVerla = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) contar(e.target); }));
+    $$('[data-cuenta]').forEach((el) => alVerla.observe(el));
+  }
+
   // el mes de ejemplo de Flow: al mover el día se recalcula el saldo
   const mes = $('#mes');
   if (mes) {

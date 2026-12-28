@@ -3,14 +3,14 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ihar Labs · El ecosistema completo para tu empresa</title>
-  <meta name="description" content="Un ecosistema de aplicaciones para controlar el dinero, el equipo, las tareas y los clientes de tu empresa. Flow, Turnos, automatizaciones y aplicaciones a medida para pymes.">
+  <title>Ihar Labs · Aplicaciones para pymes: Flow, Turnos y la tuya</title>
+  <meta name="description" content="Hacemos aplicaciones para pymes: Flow para el dinero, Turnos para el equipo y aplicaciones a medida para lo que todavía haces a mano.">
   <meta name="theme-color" content="#0b0c0a">
   <link rel="canonical" href="https://iharlabs.com/">
   <link rel="icon" href="img/marca.svg" type="image/svg+xml">
   <link rel="preload" href="fuentes/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <meta property="og:title" content="Ihar Labs · El ecosistema completo para tu empresa">
-  <meta property="og:description" content="Dinero, equipo, tareas y clientes en un solo ecosistema, con una IA integrada que avisa antes de que aparezca el problema.">
+  <meta property="og:title" content="Hacemos la aplicación que te falta · Ihar Labs">
+  <meta property="og:description" content="Hacemos aplicaciones para pymes: para el dinero, para los turnos y para lo que todavía haces a mano.">
   <meta property="og:image" content="https://iharlabs.com/img/compartir.png">
   <meta property="og:url" content="https://iharlabs.com/">
   <meta property="og:type" content="website">
@@ -40,21 +40,213 @@
 <!-- ======================= portada ======================= -->
 <section class="inicio">
   <div class="cont">
-    <div class="inicio-cab">
-      <h1>El ecosistema completo para tu empresa.</h1>
-      <p>Cuatro preguntas de todas las semanas. Una aplicación para cada una.</p>
+    <h1>Hacemos la aplicación que te falta.</h1>
+    <div class="inicio-pie">
+      <p class="entrada">Aplicaciones para pymes. Flow, para saber si llegas a fin de mes. Turnos, para organizar al equipo. Y para lo que solo pasa en tu empresa, la tuya.</p>
+      <div class="acciones">
+        <a class="btn btn-prim btn-grande" href="#contacto" data-interes="Una aplicación a medida">Cuéntanos la tuya</a>
+        <a class="btn btn-sec btn-grande" href="#que-hacemos">Ver lo que hacemos</a>
+      </div>
     </div>
-    <ul class="dudas" id="ecosistema">
-      <li class="ancla" id="apps" aria-hidden="true"></li>
-      <li><a href="#flow" class="duda duda-hoy"><span class="duda-que">¿Llegamos al día 28?</span><span class="duda-app">Flow</span><span class="estado activo">En marcha</span></a></li>
-      <li><a href="#turnos" class="duda"><span class="duda-que">¿Quién libra el sábado?</span><span class="duda-app">Turnos</span><span class="estado ">Lista de espera</span></a></li>
-      <li><a href="#tareas" class="duda"><span class="duda-que">¿Esto quién lo lleva?</span><span class="duda-app">Tareas</span><span class="estado obra">En construcción</span></a></li>
-      <li><a href="#clientes" class="duda"><span class="duda-que">¿Contestó al presupuesto?</span><span class="duda-app">Clientes</span><span class="estado previsto">Previsto</span></a></li>
+
+    <!-- Una ventana con tres pestañas: Flow, Turnos y la aplicación del visitante. Los bocetos están en web.js. -->
+    <div class="trio-marco">
+    <div class="trio">
+      <div class="trio-barra" role="tablist" aria-label="Aplicaciones">
+        <button type="button" role="tab" id="tab-ap-flow" aria-controls="ap-flow" aria-selected="true">Flow <small>Dinero</small></button>
+        <button type="button" role="tab" id="tab-ap-turnos" aria-controls="ap-turnos" aria-selected="false" tabindex="-1">Turnos <small>Equipo</small></button>
+        <button type="button" role="tab" id="tab-ap-tuya" class="trio-mas" aria-controls="ap-tuya" aria-selected="false" tabindex="-1">+ La tuya</button>
+        <p class="trio-pista" aria-hidden="true">← Pulsa para cambiar de aplicación</p>
+      </div>
+      <div class="trio-panel" id="ap-flow" role="tabpanel" aria-labelledby="tab-ap-flow">
+        <img class="mini-foto" src="img/flow/movil-inicio.webp" alt="Flow en el móvil con una empresa de ejemplo: 846.226,83 euros de tesorería, lo que entró y salió en noviembre y el cash flow por meses" width="640" height="1385">
+        <div class="mini mini-flow" role="img" aria-label="Flow con una empresa de ejemplo: 846.226,83 euros entre tres bancos, el cash flow del año, la evolución de la tesorería y lo que viene en enero">
+          <div class="mini-lado">
+            <p class="mini-logo"><img src="img/flow/icono-flow.png" alt="" width="26" height="26"><span>Flow<small>by Ihar Labs</small></span></p>
+            <p class="mini-emp">Vértice Comercial, S.L.<small>Año 2026</small></p>
+            <span class="i on">Inicio</span>
+            <p class="mini-grupo">1 · Preparar</p>
+            <span class="i">Bancos y saldo inicial</span>
+            <span class="i">Conceptos</span>
+            <p class="mini-grupo">2 · Registrar</p>
+            <span class="i">Santander</span>
+            <span class="i">BBVA<b class="punto">1</b></span>
+            <span class="i">CaixaBank</span>
+            <span class="i">Extractos bancarios</span>
+            <span class="i">Facturas</span>
+            <span class="i">Cartera</span>
+            <p class="mini-grupo">3 · Analizar</p>
+            <span class="i">Posición de tesorería</span>
+            <span class="i">Comparativa</span>
+            <span class="i">Gráficas</span>
+          </div>
+          <div class="mini-main">
+            <div class="f-hola">
+              <div>
+                <p class="mini-eti">Jueves, 24 de diciembre de 2026</p>
+                <p class="f-saludo">Buenos días, Vértice Comercial, S.L.</p>
+                <p class="f-chips"><span>Año 2026</span><span>3 bancos</span><span>Empresa de ejemplo</span></p>
+              </div>
+              <div class="f-saldo">
+                <p class="mini-eti">Posición de tesorería a 20/12/2026</p>
+                <p class="f-cifra" data-cuenta="846226.83">846.226,83 €</p>
+              </div>
+            </div>
+            <div class="f-kpis">
+              <div class="mini-t"><i class="k-i k-verde">↗</i><p class="k-n">Cash flow generado en 2026</p><p class="k-v verde" data-cuenta="410892.38">410.892,38 €</p><p class="k-s">Enero – noviembre</p></div>
+              <div class="mini-t"><i class="k-i k-verde">↗</i><p class="k-n">Cash flow del último mes</p><p class="k-v verde" data-cuenta="76388.30">76.388,30 €</p><p class="k-s">Noviembre de 2026</p></div>
+              <div class="mini-t mini-pc"><i class="k-i">↙</i><p class="k-n">Entradas de 2026</p><p class="k-v" data-cuenta="2119624.13">2.119.624,13 €</p><p class="k-s">Enero – noviembre</p></div>
+              <div class="mini-t mini-pc"><i class="k-i k-negro">↗</i><p class="k-n">Salidas de 2026</p><p class="k-v" data-cuenta="1706764.18">1.706.764,18 €</p><p class="k-s">Enero – noviembre</p></div>
+            </div>
+            <div class="f-fila">
+              <div class="mini-t f-grafica">
+                <p class="mini-cab"><b>Evolución de la posición de tesorería</b><span>por decenas · 2026</span></p>
+                <svg viewBox="0 0 600 160" preserveAspectRatio="none" aria-hidden="true"><path class="g-raya" d="M0 40H600M0 80H600M0 120H600"/><polygon points="0,122 50,120 100,114 150,116 200,102 250,98 300,86 350,82 400,68 450,62 500,46 550,32 600,28 600,160 0,160"/><polyline points="0,122 50,120 100,114 150,116 200,102 250,98 300,86 350,82 400,68 450,62 500,46 550,32 600,28"/></svg>
+                <p class="g-meses"><span>ene</span><span>mar</span><span>may</span><span>jul</span><span>sep</span><span>nov</span></p>
+              </div>
+              <div class="mini-t f-bancos">
+                <p class="mini-cab"><b>Sus bancos</b><span>Gestionar</span></p>
+                <ul>
+                  <li><i>S</i><span><b>Santander</b><small>hasta oct 3.ª 2026</small></span><span class="der"><b>460.063,84 €</b><small class="verde">Cuadrado</small></span></li>
+                  <li><i>B</i><span><b>BBVA</b><small>hasta nov 1.ª 2026</small></span><span class="der"><b>219.068,36 €</b><small class="rojo">1 sin cuadrar</small></span></li>
+                  <li><i>C</i><span><b>CaixaBank</b><small>hasta nov 1.ª 2026</small></span><span class="der"><b>167.094,63 €</b><small class="verde">Cuadrado</small></span></li>
+                </ul>
+              </div>
+            </div>
+            <div class="mini-t f-dec">
+              <p class="mini-cab"><b>Lo que viene</b><span>enero de 2027 · de diez en diez días</span></p>
+              <p class="dec"><span>Del 1 al 10</span><b class="verde">+42.300,00 €</b></p>
+              <p class="dec"><span>Del 11 al 20</span><b>−18.750,00 €</b></p>
+              <p class="dec dec-mal"><span>Del 21 al 31 · nóminas e IVA</span><b class="rojo">−61.200,00 €</b></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trio-panel" id="ap-turnos" role="tabpanel" aria-labelledby="tab-ap-turnos" hidden>
+        <img class="mini-foto" src="img/turnos/movil-hoy.webp" alt="Turnos en el móvil con una empresa de ejemplo: quién trabaja hoy por la mañana y por la tarde, con su horario" width="640" height="1385" loading="lazy">
+        <div class="mini mini-turnos" role="img" aria-label="Turnos con una empresa de ejemplo: el cuadrante de diciembre con turnos de mañana, tarde y partido, las vacaciones, quién trabaja el sábado y los fichajes de hoy">
+          <div class="mini-lado">
+            <p class="mini-logo"><i class="mini-sigla">T</i><span>Turnos<small>by Ihar Labs</small></span></p>
+            <p class="mini-emp">Vértice Comercial, S.L.<small>Año 2026</small></p>
+            <span class="i">Resumen</span>
+            <p class="mini-grupo">1 · Preparar</p>
+            <span class="i">Equipo y convenio</span>
+            <span class="i">Catálogo de turnos</span>
+            <span class="i">Festivos y guardias</span>
+            <p class="mini-grupo">2 · Planificar</p>
+            <span class="i on">Calendario mensual</span>
+            <span class="i">Programador de turnos</span>
+            <p class="mini-grupo">3 · Consultar</p>
+            <span class="i">Calendario por empleado</span>
+            <span class="i">Cobertura por horas</span>
+            <span class="i">Fichajes</span>
+            <span class="i">Solicitudes del equipo<b class="punto">2</b></span>
+          </div>
+          <div class="mini-main">
+            <div class="t-cab">
+              <p><b>Turnos de diciembre de 2026</b><small>Vértice Comercial, S.L. · empresa de ejemplo</small></p>
+              <p class="t-leyenda"><span class="c-m">Mañana</span><span class="c-t">Tarde</span><span class="c-p">Partido</span><span class="c-v mini-pc">Vacaciones</span></p>
+            </div>
+            <div class="t-cuerpo">
+              <div class="mini-t t-tabla">
+                <div class="cuadrante">
+            <span></span><span class="c-dia mini-pc">L<b>14</b></span><span class="c-dia mini-pc">M<b>15</b></span><span class="c-dia mini-pc">X<b>16</b></span><span class="c-dia mini-pc">J<b>17</b></span><span class="c-dia mini-pc">V<b>18</b></span><span class="c-dia c-sab mini-pc">S<b>19</b></span><span class="c-dia c-dom mini-pc">D<b>20</b></span><span class="c-dia">L<b>21</b></span><span class="c-dia">M<b>22</b></span><span class="c-dia">X<b>23</b></span><span class="c-dia">J<b>24</b></span><span class="c-dia">V<b>25</b></span><span class="c-dia c-sab c-hoy">S<b>26</b></span><span class="c-dia c-dom">D<b>27</b></span><span class="c-dia mini-pc">Horas</span>
+            <b class="c-nombre" style="--p:#1e3a8a">Alba</b><span style="--c:0" class="c-m mini-pc">M</span><span style="--c:1" class="c-m mini-pc">M</span><span style="--c:2" class="c-m mini-pc">M</span><span style="--c:3" class="c-m mini-pc">M</span><span style="--c:4" class="c-m mini-pc">M</span><span style="--c:5" class="c-l c-sab mini-pc"></span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-m">M</span><span style="--c:8" class="c-m">M</span><span style="--c:9" class="c-m">M</span><span style="--c:10" class="c-m">M</span><span style="--c:11" class="c-m">M</span><span style="--c:12" class="c-l c-sab"></span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">70 h</span>
+            <b class="c-nombre" style="--p:#c2410c">Mario</b><span style="--c:0" class="c-t mini-pc">T</span><span style="--c:1" class="c-t mini-pc">T</span><span style="--c:2" class="c-t mini-pc">T</span><span style="--c:3" class="c-t mini-pc">T</span><span style="--c:4" class="c-l mini-pc"></span><span style="--c:5" class="c-t c-sab mini-pc">T</span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-t">T</span><span style="--c:8" class="c-t">T</span><span style="--c:9" class="c-t">T</span><span style="--c:10" class="c-t">T</span><span style="--c:11" class="c-l"></span><span style="--c:12" class="c-t c-sab">T</span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">70 h</span>
+            <b class="c-nombre" style="--p:#ea8a1a">Ana</b><span style="--c:0" class="c-m mini-pc">M</span><span style="--c:1" class="c-m mini-pc">M</span><span style="--c:2" class="c-l mini-pc"></span><span style="--c:3" class="c-m mini-pc">M</span><span style="--c:4" class="c-m mini-pc">M</span><span style="--c:5" class="c-l c-sab mini-pc"></span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-m">M</span><span style="--c:8" class="c-m">M</span><span style="--c:9" class="c-l"></span><span style="--c:10" class="c-m">M</span><span style="--c:11" class="c-m">M</span><span style="--c:12" class="c-l c-sab"></span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">56 h</span>
+            <b class="c-nombre" style="--p:#4d7c0f">Elena</b><span style="--c:0" class="c-l mini-pc"></span><span style="--c:1" class="c-t mini-pc">T</span><span style="--c:2" class="c-t mini-pc">T</span><span style="--c:3" class="c-t mini-pc">T</span><span style="--c:4" class="c-t mini-pc">T</span><span style="--c:5" class="c-l c-sab mini-pc"></span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-l"></span><span style="--c:8" class="c-t">T</span><span style="--c:9" class="c-t">T</span><span style="--c:10" class="c-t">T</span><span style="--c:11" class="c-t">T</span><span style="--c:12" class="c-m c-sab">M</span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">63 h</span>
+            <b class="c-nombre" style="--p:#0e7490">Lucas</b><span style="--c:0" class="c-t mini-pc">T</span><span style="--c:1" class="c-l mini-pc"></span><span style="--c:2" class="c-t mini-pc">T</span><span style="--c:3" class="c-t mini-pc">T</span><span style="--c:4" class="c-t mini-pc">T</span><span style="--c:5" class="c-l c-sab mini-pc"></span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-t">T</span><span style="--c:8" class="c-l"></span><span style="--c:9" class="c-t">T</span><span style="--c:10" class="c-t">T</span><span style="--c:11" class="c-t">T</span><span style="--c:12" class="c-l c-sab"></span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">56 h</span>
+            <b class="c-nombre" style="--p:#be185d">Marta</b><span style="--c:0" class="c-p mini-pc">P</span><span style="--c:1" class="c-p mini-pc">P</span><span style="--c:2" class="c-p mini-pc">P</span><span style="--c:3" class="c-p mini-pc">P</span><span style="--c:4" class="c-l mini-pc"></span><span style="--c:5" class="c-m c-sab mini-pc">M</span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-p">P</span><span style="--c:8" class="c-p">P</span><span style="--c:9" class="c-p">P</span><span style="--c:10" class="c-p">P</span><span style="--c:11" class="c-l"></span><span style="--c:12" class="c-m c-sab">M</span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">70 h</span>
+            <b class="c-nombre" style="--p:#7c3aed">Álvaro</b><span style="--c:0" class="c-m mini-pc">M</span><span style="--c:1" class="c-m mini-pc">M</span><span style="--c:2" class="c-m mini-pc">M</span><span style="--c:3" class="c-m mini-pc">M</span><span style="--c:4" class="c-l mini-pc"></span><span style="--c:5" class="c-m c-sab mini-pc">M</span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-v">V</span><span style="--c:8" class="c-v">V</span><span style="--c:9" class="c-v">V</span><span style="--c:10" class="c-v">V</span><span style="--c:11" class="c-v">V</span><span style="--c:12" class="c-l c-sab"></span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">35 h</span>
+            <b class="c-nombre" style="--p:#a16207">Paula</b><span style="--c:0" class="c-t mini-pc">T</span><span style="--c:1" class="c-t mini-pc">T</span><span style="--c:2" class="c-l mini-pc"></span><span style="--c:3" class="c-m mini-pc">M</span><span style="--c:4" class="c-m mini-pc">M</span><span style="--c:5" class="c-l c-sab mini-pc"></span><span style="--c:6" class="c-l c-dom mini-pc"></span><span style="--c:7" class="c-t">T</span><span style="--c:8" class="c-t">T</span><span style="--c:9" class="c-l"></span><span style="--c:10" class="c-m">M</span><span style="--c:11" class="c-m">M</span><span style="--c:12" class="c-l c-sab"></span><span style="--c:13" class="c-l c-dom"></span><span class="c-h mini-pc">56 h</span>
+            <b class="c-total c-total-m mini-pc">Mañana</b><span class="c-total c-total-m mini-pc">4</span><span class="c-total c-total-m mini-pc">4</span><span class="c-total c-total-m mini-pc">3</span><span class="c-total c-total-m mini-pc">5</span><span class="c-total c-total-m mini-pc">3</span><span class="c-total c-total-m mini-pc">2</span><span class="c-total c-total-m mini-pc">·</span><span class="c-total c-total-m mini-pc">3</span><span class="c-total c-total-m mini-pc">3</span><span class="c-total c-total-m mini-pc">2</span><span class="c-total c-total-m mini-pc">4</span><span class="c-total c-total-m mini-pc">3</span><span class="c-total c-total-m mini-pc">2</span><span class="c-total c-total-m mini-pc">·</span><span class="c-total c-total-m mini-pc"></span>
+            <b class="c-total c-total-t mini-pc">Tarde</b><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">2</span><span class="c-total c-total-t mini-pc">1</span><span class="c-total c-total-t mini-pc">·</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">4</span><span class="c-total c-total-t mini-pc">2</span><span class="c-total c-total-t mini-pc">1</span><span class="c-total c-total-t mini-pc">·</span><span class="c-total c-total-t mini-pc"></span>
+                </div>
+              </div>
+              <div class="t-lado">
+                <div class="mini-caja">
+                  <p class="mini-eti">Sábado 26</p>
+                  <p class="mini-frase">Trabajan Mario, Elena y Marta.</p>
+                  <p class="mini-sub">El resto libra. Y lo sabe desde su móvil.</p>
+                </div>
+                <div class="mini-t f-bancos mini-pc">
+                  <p class="mini-cab"><b>Fichajes de hoy</b><span>Jueves 24</span></p>
+                  <ul>
+                    <li><i style="background:#1e3a8a">A</i><span><b>Alba</b><small>Entrada</small></span><span class="der"><b>8:02</b><small class="verde">En su turno</small></span></li>
+                    <li><i style="background:#ea8a1a">A</i><span><b>Ana</b><small>Entrada</small></span><span class="der"><b>7:58</b><small class="verde">En su turno</small></span></li>
+                    <li><i style="background:#c2410c">M</i><span><b>Mario</b><small>Entra a las 14:00</small></span><span class="der"><b>—</b><small class="rojo">Sin fichar</small></span></li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="trio-panel trio-tuya" id="ap-tuya" role="tabpanel" aria-labelledby="tab-ap-tuya" hidden>
+        <div class="tuya" id="tuya">
+          <div class="tuya-elige">
+            <p class="tuya-que">¿Qué haces todavía a mano?</p>
+            <p class="tuya-fijo">Nos lo enseñas y te hacemos la aplicación. <a href="#servicios">Ver qué podemos hacer</a></p>
+            <div class="chips" hidden>
+              <button type="button" data-boceto="presupuestos" aria-pressed="false">Presupuestos</button>
+              <button type="button" data-boceto="pedidos" aria-pressed="false">Pedidos</button>
+              <button type="button" data-boceto="citas" aria-pressed="false">Citas</button>
+              <button type="button" data-boceto="partes" aria-pressed="false">Partes de obra</button>
+              <button type="button" data-boceto="almacen" aria-pressed="false">Almacén</button>
+              <a href="#contacto" data-interes="Una aplicación a medida">Otra cosa</a>
+            </div>
+            <p class="tuya-pista" hidden>Elige una y mira por dónde empezaría.</p>
+          </div>
+          <p class="tuya-hueco">Aquí va la tuya.</p>
+          <div class="tuya-app" hidden aria-live="polite">
+            <p class="tuya-nombre"><b data-tuya-nombre></b><a class="btn btn-peq" href="#contacto" data-interes="Una aplicación a medida">Quiero la mía</a></p>
+            <ul data-tuya-filas></ul>
+            <p class="tuya-nota">Boceto de ejemplo. La tuya se hace con tus reglas.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+      <img class="trio-movil trio-movil-flow" src="img/flow/movil-inicio.webp" alt="" width="640" height="1385">
+      <img class="trio-movil trio-movil-turnos" src="img/turnos/movil-hoy.webp" alt="" width="640" height="1385" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<!-- ======================= qué hacemos ======================= -->
+<section class="secc" id="que-hacemos">
+  <span class="ancla" id="ecosistema"></span><span class="ancla" id="apps"></span>
+  <div class="cont">
+    <div class="secc-cab">
+      <h2>Dos ya están hechas. La tercera es la tuya.</h2>
+    </div>
+    <ul class="camino tres">
+      <li>
+        <div class="tres-vis tres-flow" aria-hidden="true">
+          <p class="mini-eti">Tesorería · empresa de ejemplo</p>
+          <p class="tres-cifra">846.226,83 €</p>
+          <svg viewBox="0 0 300 60" preserveAspectRatio="none"><polygon points="0,48 30,46 60,42 90,44 120,36 150,33 180,27 210,24 240,17 270,10 300,7 300,60 0,60"/><polyline points="0,48 30,46 60,42 90,44 120,36 150,33 180,27 210,24 240,17 270,10 300,7"/></svg>
+          <p class="tres-chip">▲ +76.388 € en un mes</p>
+        </div>
+        <p class="tres-eti"><b>01</b> Hecha · Dinero</p>
+        <h3>Flow</h3><p>Sabes cuánto dinero vas a tener y si llegas a las nóminas.</p><a class="enlace" href="#flow">Ver Flow</a></li>
+      <li>
+        <div class="tres-vis tres-turnos" aria-hidden="true">
+          <p class="mini-eti">Diciembre · empresa de ejemplo</p>
+          <div class="tres-cuad mini">
+            <span></span><em>L</em><em>M</em><em>X</em><em>J</em><em>V</em><em>S</em><em>D</em>
+            <b>Alba</b><i class="c-m">M</i><i class="c-m">M</i><i class="c-m">M</i><i class="c-m">M</i><i class="c-m">M</i><i class="c-l"></i><i class="c-l"></i>
+            <b>Mario</b><i class="c-t">T</i><i class="c-t">T</i><i class="c-t">T</i><i class="c-t">T</i><i class="c-l"></i><i class="c-t">T</i><i class="c-l"></i>
+            <b>Marta</b><i class="c-p">P</i><i class="c-p">P</i><i class="c-p">P</i><i class="c-p">P</i><i class="c-l"></i><i class="c-m">M</i><i class="c-l"></i>
+            <b>Álvaro</b><i class="c-m">M</i><i class="c-m">M</i><i class="c-l"></i><i class="c-v">V</i><i class="c-v">V</i><i class="c-v">V</i><i class="c-l"></i>
+          </div>
+        </div>
+        <p class="tres-eti"><b>02</b> Hecha · Equipo</p>
+        <h3>Turnos</h3><p>Sabes quién trabaja, quién libra y quién ha fichado.</p><a class="enlace" href="#turnos">Ver Turnos</a></li>
+      <li class="tres-tuya">
+        <div class="tres-vis tres-hueco" aria-hidden="true"><span>+</span><p>Aquí va la tuya.</p></div>
+        <p class="tres-eti"><b>03</b> Por hacer · A medida</p>
+        <h3>La tuya</h3><p>Nos enseñas lo que hoy haces a mano y te hacemos la aplicación.</p><a class="enlace" href="#servicios">Ver qué podemos hacer</a></li>
     </ul>
-    <div class="acciones">
-      <a class="btn btn-prim btn-grande" href="#contacto">Quiero verlo en mi empresa</a>
-      <a class="btn btn-sec btn-grande" href="#servicios">¿Tu pregunta es otra? La construimos</a>
-    </div>
   </div>
 </section>
 
@@ -160,27 +352,12 @@
   </div>
 </section>
 
-<!-- ======================= lo que viene ======================= -->
-<section class="secc franja" id="en-camino">
-  <div class="cont">
-    <div class="secc-cab">
-      <p class="ante">Lo que viene</p>
-      <h2>Todavía no están. Por eso te lo decimos.</h2>
-    </div>
-    <ul class="camino">
-      <li id="tareas"><p class="estado obra">En construcción</p><h3>Tareas</h3><p>Qué hay que hacer hoy, quién lo lleva y qué está parado. Para que el negocio no dependa de tu memoria.</p><a class="enlace" href="#contacto" data-interes="Tareas (avisadme cuando salga)">Avisadme cuando salga</a></li>
-      <li id="clientes"><p class="estado previsto">Previsto</p><h3>Clientes</h3><p>Los presupuestos que has enviado y a quién toca llamar. Para que ninguno se pierda por olvido.</p><a class="enlace" href="#contacto" data-interes="Clientes (avisadme cuando salga)">Avisadme cuando salga</a></li>
-      <li id="copiloto"><p class="estado obra">En construcción</p><h3>Copiloto Ihar</h3><p>Cruzará los datos de todas y te avisará. Por ejemplo: «Mañana faltan dos personas y hay tres tareas urgentes».</p></li>
-    </ul>
-  </div>
-</section>
-
 <!-- ======================= a medida ======================= -->
 <section class="secc" id="servicios">
   <div class="cont">
     <div class="secc-cab">
       <p class="ante">Automatizaciones y aplicaciones a medida</p>
-      <h2>¿Tu pregunta es otra? La construimos.</h2>
+      <h2>¿Lo tuyo es otra cosa? Lo construimos.</h2>
       <p>La automatización o la aplicación que te falta, hecha para tu empresa. No te vendemos horas ni informes: te la dejamos funcionando.</p>
     </div>
     <ul class="servicios">
@@ -277,7 +454,7 @@
   <div class="cierre-tarjeta">
     <div class="cierre-texto">
       <p class="ante">Contacto</p>
-      <h2>¿Y tú qué te preguntas cada semana?</h2>
+      <h2>Cuéntanos qué haces todavía a mano.</h2>
       <p class="cierre-entradilla">Con dos líneas basta. Te respondemos en un día laborable para quedar en una videollamada gratuita de 30 minutos.</p>
       <a class="cierre-correo" href="mailto:hola@iharlabs.com"><span>O escríbenos</span><b>hola@iharlabs.com</b></a>
     </div>
@@ -293,11 +470,9 @@
       <div class="campo">
         <label for="f-interes">Qué te interesa</label>
         <select id="f-interes" name="interes">
-          <option>Ver el ecosistema en mi empresa</option>
+          <option>Ver las aplicaciones en mi empresa</option>
           <option>Flow (dinero y cartera)</option>
           <option>Turnos (equipo)</option>
-          <option>Tareas (avisadme cuando salga)</option>
-          <option>Clientes (avisadme cuando salga)</option>
           <option>Una automatización</option>
           <option>Una aplicación a medida</option>
           <option>Convertir mi Excel en aplicación</option>
@@ -327,11 +502,11 @@
   <div class="cont pie-in">
     <div class="pie-marca">
       <a class="logo" href="#arriba" aria-label="Ihar Labs, inicio"><span class="logo-palabra"><b>Ihar</b>Labs</span></a>
-      <p>El ecosistema completo para tu empresa.</p>
+      <p>Aplicaciones para pymes.</p>
     </div>
     <nav class="pie-enl" aria-label="Ihar Labs">
       <h2>Ihar Labs</h2>
-      <a href="#ecosistema">Ecosistema</a><a href="#servicios">Automatizaciones y a medida</a><a href="#como">Cómo trabajamos</a><a href="#preguntas">Preguntas</a>
+      <a href="#que-hacemos">Qué hacemos</a><a href="#servicios">Automatizaciones y a medida</a><a href="#como">Cómo trabajamos</a><a href="#preguntas">Preguntas</a>
     </nav>
     <nav class="pie-enl" aria-label="Aplicaciones">
       <h2>Aplicaciones</h2>
