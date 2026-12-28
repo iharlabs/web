@@ -35,6 +35,8 @@ async function abrir({ width, height, scale, movil = false }) {
     userAgent: movil ? 'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.0 Mobile/15E148 Safari/604.1' : undefined,
   });
   await context.addInitScript(INIT(emp.id));
+  // el icono de Flow de la web (img/flow/icono-flow.png) en lugar del que lleva la app, hasta que la app lo cambie
+  await context.route('**/src/assets/logo.png', (r) => r.fulfill({ path: 'img/flow/icono-flow.png' }));
   const page = await context.newPage();
   page.on('pageerror', (e) => console.log('pageerror:', e.message));
   await page.goto(APP);

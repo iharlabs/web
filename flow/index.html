@@ -3,16 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Flow · La tesorería de tu empresa, clara y al día</title>
-  <meta name="description" content="Flow lleva la tesorería de tu empresa por decenas: lo que entra y sale de cada banco, cuadrado con el extracto, y cuánto dinero tendrás dentro de un mes. Pruébalo 30 días gratis, sin tarjeta.">
-  <meta name="theme-color" content="#f5f4f0">
+  <title>Flow · Sabe si llegas al día 28 | Ihar Labs</title>
+  <meta name="description" content="Flow lleva la tesorería de tu pyme por bloques de diez días: cobros, pagos, cartera y facturas, cuadrado con el banco. Sabe cuánto dinero tendrás dentro de un mes. Pruébalo 30 días gratis, sin tarjeta.">
+  <meta name="theme-color" content="#0b0c0a">
+  <link rel="canonical" href="https://iharlabs.com/flow/">
   <link rel="icon" href="../img/flow/icono-flow.png" type="image/png">
   <link rel="preload" href="../fuentes/archivo-latin-wdth-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../img/flow/inicio.webp" as="image">
-  <meta property="og:title" content="Flow · La tesorería de tu empresa, clara y al día">
-  <meta property="og:description" content="Lo que entra y sale de cada banco, cuadrado con el extracto, y cuánto dinero tendrás dentro de un mes. Pruébalo 30 días gratis.">
+  <meta property="og:title" content="Flow · Sabe si llegas al día 28">
+  <meta property="og:description" content="La tesorería de tu pyme por bloques de diez días: cobros, pagos, cartera y facturas. Pruébalo 30 días gratis.">
   <meta property="og:image" content="https://iharlabs.com/img/flow/inicio.webp">
+  <meta property="og:url" content="https://iharlabs.com/flow/">
   <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
   <link rel="stylesheet" href="../estilos.css">
 </head>
 <body class="pagina-flow">
@@ -20,25 +23,27 @@
 
 <header class="barra" id="arriba">
   <div class="cont barra-in">
-    <a class="logo" href="#arriba" aria-label="Flow, inicio"><img src="../img/flow/icono-flow.png" alt="" width="32" height="32"><span>Flow <small class="logo-by">by Ihar Labs</small></span></a>
-    <nav class="menu" aria-label="Secciones">
+    <a class="logo logo-app" href="#arriba" aria-label="Flow, inicio"><img src="../img/flow/icono-flow.png" alt="" width="32" height="32"><span>Flow <small>by Ihar Labs</small></span></a>
+    <button type="button" class="barra-menu" aria-expanded="false" aria-controls="menu"><span class="barra-menu-rayas" aria-hidden="true"></span>Menú</button>
+    <nav class="menu" id="menu" aria-label="Secciones">
       <a href="#que-hace">Qué hace</a>
       <a href="#probar">Probar Flow</a>
       <a href="#preguntas">Preguntas</a>
+      <a href="../#ecosistema">El ecosistema</a>
     </nav>
-    <a class="btn btn-prim btn-peq" href="#probar">Probar 30 días gratis</a>
+    <a class="btn btn-prim btn-peq barra-cta" href="#probar">Probar 30 días gratis</a>
   </div>
 </header>
 
 <main id="principal">
 
 <!-- ======================= portada ======================= -->
-<section class="portada portada-flow">
-  <div class="cont flow-portada-in">
-    <div class="flow-portada-txt" data-entrada>
-      <p class="pill"><span class="pill-punto"></span>Tesorería por decenas</p>
-      <h1>La tesorería de tu empresa, <span class="brillo">clara y al día</span>.</h1>
-      <p class="entrada">Lo que entra y lo que sale de cada banco, diez días a diez días. Cuadrado con el extracto. Y cuánto dinero tendrás dentro de un mes, sin abrir un Excel.</p>
+<section class="portada">
+  <div class="cont portada-in">
+    <div class="portada-texto">
+      <p class="ante">Flow · dinero y cartera</p>
+      <h1>Sabe si llegas al día 28 antes de que el banco te dé la sorpresa.</h1>
+      <p class="entrada">Lo que entra y lo que sale de cada banco, en bloques de diez días. Cuadrado con el extracto. Y cuánto dinero tendrás dentro de un mes, sin abrir un Excel.</p>
       <div class="acciones">
         <a class="btn btn-prim btn-grande" href="#probar">Probar Flow 30 días gratis</a>
         <a class="btn btn-sec btn-grande" href="#que-hace">Ver qué hace</a>
@@ -49,9 +54,9 @@
         <li>Una cuota por empresa</li>
       </ul>
     </div>
-    <div class="flow-portada-vis" data-entrada>
-      <div class="marco"><img src="../img/flow/inicio.webp" alt="Inicio de Flow: posición de tesorería, cash flow del año, bancos cuadrados y evolución por decenas" width="1680" height="1050"></div>
-      <div class="tel"><img src="../img/flow/movil-inicio.webp" alt="Flow en el móvil" width="640" height="1385"></div>
+    <div class="portada-vis">
+      <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Inicio</span></p><img src="../img/flow/inicio.webp" alt="Inicio de Flow: posición de tesorería, cash flow del año, bancos cuadrados y evolución por decenas" width="1680" height="1050"></div>
+      <img class="portada-movil" src="../img/flow/movil-inicio.webp" alt="Flow en el móvil" width="640" height="1385">
     </div>
   </div>
 </section>
@@ -59,68 +64,61 @@
 <!-- ======================= qué hace ======================= -->
 <section class="secc" id="que-hace">
   <div class="cont">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Qué hace</p>
+    <div class="secc-cab">
+      <p class="ante">Qué hace</p>
       <h2>Todo lo que hacía tu Excel. Y lo que no podía.</h2>
-      <p>Flow nació de una plantilla de cash flow por decenas con cuarenta versiones. Hace lo mismo, sin fórmulas que se rompen y sin copiar y pegar.</p>
+      <p>Flow nació de una plantilla de cash flow con cuarenta versiones. Hace lo mismo, sin fórmulas que se rompen y sin copiar y pegar. Ese dinero que ves en el banco ya tiene dueño. Flow te dice cuál.</p>
     </div>
-    <div class="ventajas">
-      <article class="ventaja" data-revelar><b>El extracto se clasifica solo</b><p>Subes el Excel, CSV o PDF de la banca online y cada movimiento va a su línea. Flow aprende de cada corrección.</p></article>
-      <article class="ventaja" data-revelar><b>Facturas con una foto</b><p>Una foto o el PDF de la factura y queda en la previsión, con su importe y su vencimiento.</p></article>
-      <article class="ventaja" data-revelar><b>Cuadre con el banco</b><p>Cada decena se compara con el saldo real. Si algo no coincide, lo señala y sabe dónde mirar.</p></article>
-      <article class="ventaja" data-revelar><b>Cuánto tendrás dentro de un mes</b><p>Las previsiones de cobros, pagos, nóminas e impuestos, sumadas a lo real, por decenas.</p></article>
-      <article class="ventaja" data-revelar><b>Todos los bancos juntos</b><p>La posición de tesorería consolidada, la comparativa con el año anterior y las gráficas.</p></article>
-      <article class="ventaja" data-revelar><b>En el móvil</b><p>Se instala como una app más. Tu saldo y lo que hay que revisar, siempre a mano.</p></article>
-    </div>
+    <ul class="servicios seis">
+      <li><h3>El extracto se clasifica solo</h3><p>Subes el Excel, CSV o PDF de la banca online y cada movimiento va a su línea. Flow aprende de cada corrección.</p></li>
+      <li><h3>Facturas con una foto</h3><p>Una foto o el PDF de la factura y queda en la previsión, con su importe y su vencimiento.</p></li>
+      <li><h3>Cobros, pagos y cartera</h3><p>Lo que te deben y lo que debes, con su fecha. Sabes a quién toca perseguir antes de que venza.</p></li>
+      <li><h3>Cuadre con el banco</h3><p>Cada bloque de diez días se compara con el saldo real. Si algo no coincide, lo señala.</p></li>
+      <li><h3>Cuánto tendrás dentro de un mes</h3><p>Las previsiones de cobros, pagos, nóminas e impuestos, sumadas a lo real.</p></li>
+      <li><h3>Todos los bancos, y en el móvil</h3><p>La posición de tesorería de todos tus bancos en una pantalla. Se instala en el móvil como una app más.</p></li>
+    </ul>
 
-    <div class="flow-pantallas" data-revelar>
-      <div class="pestanas" role="tablist" aria-label="Pantallas de Flow">
+    <div class="flow-pantallas">
+      <div class="pestanas chips" role="tablist" aria-label="Pantallas de Flow">
         <button type="button" role="tab" aria-selected="true" data-img="../img/flow/graficas.webp" data-alt="Gráficas de Flow: posición de tesorería, en qué se va el dinero, cash flow por mes">Gráficas</button>
         <button type="button" role="tab" aria-selected="false" data-img="../img/flow/posicion.webp" data-alt="Posición de tesorería por decenas, con cada decena cuadrada con el banco">Posición de tesorería</button>
         <button type="button" role="tab" aria-selected="false" data-img="../img/flow/comparativa.webp" data-alt="Comparativa de un año con el anterior">Comparativa</button>
         <button type="button" role="tab" aria-selected="false" data-img="../img/flow/banco.webp" data-alt="La hoja de un banco por decenas, como en el Excel">Hoja del banco</button>
       </div>
-      <div class="marco"><img class="pant" src="../img/flow/graficas.webp" alt="Gráficas de Flow: posición de tesorería, en qué se va el dinero, cash flow por mes" width="1680" height="1050" loading="lazy"></div>
+      <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow</span></p><img class="pant" src="../img/flow/graficas.webp" alt="Gráficas de Flow: posición de tesorería, en qué se va el dinero, cash flow por mes" width="1680" height="1050" loading="lazy"></div>
       <p class="nota">Empresa y cifras de ejemplo.</p>
     </div>
   </div>
 </section>
 
 <!-- ======================= probar flow ======================= -->
-<section class="secc" id="probar">
-  <div class="cont">
-    <div class="probar" data-revelar>
-      <div class="probar-txt">
-        <div class="origen"><span class="archivo"><i class="ico-hoja"></i>tesoreria.xlsx</span><i class="flecha"></i><span class="archivo archivo-app"><img src="../img/flow/icono-flow.png" alt="" width="20" height="20">Flow</span></div>
-        <h2>Pasa de tu Excel a Flow.</h2>
-        <p>¿Llevas la tesorería en un Excel? En la puesta en marcha pasamos tus datos a Flow contigo y lo dejamos cuadrado. Después lo pruebas 30 días con tus propios números.</p>
-        <ul class="lista">
-          <li>Puesta en marcha con nosotros: pasamos tu Excel y lo dejamos cuadrado</li>
-          <li>30 días de prueba, sin tarjeta y sin permanencia</li>
-          <li>Una cuota por empresa: entren las personas que haga falta</li>
-          <li>Servidor y copias de seguridad en la Unión Europea</li>
-        </ul>
-        <div class="acciones">
-          <a class="btn btn-prim btn-grande" href="../?interes=flow#contacto">Probar Flow 30 días</a>
-          <a class="btn btn-sec btn-grande" href="https://flow.iharlabs.com" rel="noopener">Ya soy cliente: entrar</a>
-        </div>
-      </div>
-      <div class="app-vis">
-        <div class="marco"><img src="../img/flow/posicion.webp" alt="Posición de tesorería por decenas en Flow" width="1680" height="1050" loading="lazy"></div>
+<section class="secc franja" id="probar">
+  <div class="cont probar">
+    <div class="probar-txt">
+      <p class="origen"><span class="archivo">tesoreria.xlsx</span><i aria-hidden="true">→</i><span class="archivo archivo-app"><img src="../img/flow/icono-flow.png" alt="" width="20" height="20">Flow</span></p>
+      <h2>Pasa de tu Excel a Flow.</h2>
+      <p>¿Llevas la tesorería en un Excel? En la puesta en marcha pasamos tus datos a Flow contigo y lo dejamos cuadrado. Después lo pruebas 30 días con tus propios números.</p>
+      <ul class="checks">
+        <li>Puesta en marcha con nosotros: pasamos tu Excel y lo dejamos cuadrado</li>
+        <li>30 días de prueba, sin tarjeta y sin permanencia</li>
+        <li>Una cuota por empresa: entren las personas que haga falta</li>
+        <li>Servidor y copias de seguridad en la Unión Europea</li>
+      </ul>
+      <div class="acciones">
+        <a class="btn btn-prim btn-grande" href="../?interes=flow#contacto">Probar Flow 30 días</a>
+        <a class="btn btn-sec btn-grande" href="https://flow.iharlabs.com" rel="noopener">Ya soy cliente: entrar</a>
       </div>
     </div>
+    <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Posición de tesorería</span></p><img src="../img/flow/posicion.webp" alt="Posición de tesorería por decenas en Flow" width="1680" height="1050" loading="lazy"></div>
   </div>
 </section>
 
 <!-- ======================= preguntas ======================= -->
 <section class="secc" id="preguntas">
-  <div class="cont cont-estrecho">
-    <div class="secc-cab" data-revelar>
-      <p class="pill">Preguntas</p>
-      <h2>Lo que suelen preguntarnos</h2>
-    </div>
-    <div class="faq" data-revelar>
-      <details><summary>¿Qué es eso de llevar la tesorería «por decenas»?</summary><p>Dividir cada mes en tres tramos: del 1 al 10, del 11 al 20 y del 21 a fin de mes. Es lo bastante detallado para ver venir un mal momento (nóminas, impuestos, un pago grande) y lo bastante sencillo para llevarlo al día sin dedicarle horas.</p></details>
+  <div class="cont preguntas-in">
+    <div class="secc-cab"><p class="ante">Preguntas</p><h2>Lo que suelen preguntarnos</h2></div>
+    <div class="faq">
+      <details><summary>¿Qué es eso de los bloques de diez días?</summary><p>Dividir cada mes en tres tramos: del 1 al 10, del 11 al 20 y del 21 a fin de mes. Es lo bastante detallado para ver venir un mal momento (nóminas, impuestos, un pago grande) y lo bastante sencillo para llevarlo al día sin dedicarle horas.</p></details>
       <details><summary>¿Flow se conecta con mi banco?</summary><p>Flow no te pide las claves del banco. Descargas el extracto de tu banca online (Excel, CSV o PDF), lo subes y cada movimiento se clasifica solo. Funciona con cualquier banco.</p></details>
       <details><summary>¿Puedo pasar de mi Excel a Flow?</summary><p>Sí. En la puesta en marcha pasamos contigo los datos de tu Excel de tesorería y lo dejamos cuadrado.</p></details>
       <details><summary>¿Cuánto cuesta Flow?</summary><p>Una cuota mensual por empresa, sin pagar por usuario y sin permanencia. Te la decimos en la llamada de puesta en marcha, y antes la pruebas 30 días gratis.</p></details>
@@ -129,14 +127,16 @@
   </div>
 </section>
 
-<!-- puente al servicio -->
-<section class="secc" id="otro-excel">
+<!-- ======================= puente al ecosistema ======================= -->
+<section class="secc franja" id="ecosistema">
   <div class="cont">
-    <div class="puente" data-revelar>
-      <p class="pill">Ihar Labs</p>
-      <h2>Flow nació de un <span class="celda">Excel</span>. ¿Tienes otro?</h2>
-      <p>Pedidos, presupuestos, stock… También lo convertimos en una aplicación propia. También automatizamos tareas y conectamos los programas que ya usas.</p>
-      <a class="btn btn-sec btn-grande" href="../">Conocer Ihar Labs</a>
+    <div class="puente">
+      <p class="ante">Ihar Labs</p>
+      <h2>Flow es la parte del dinero. Hay más.</h2>
+      <p>Turnos organiza al equipo. Tareas y Documentos vienen detrás. Y si tienes otro Excel que sostiene media empresa, también lo convertimos en aplicación.</p>
+      <div class="acciones">
+        <a class="btn btn-sec btn-grande" href="../#ecosistema">Ver el ecosistema</a>
+      </div>
     </div>
   </div>
 </section>
@@ -144,21 +144,24 @@
 </main>
 
 <footer class="pie">
-  <div class="cont pie-in">
+  <div class="cont pie-in pie-3">
     <div class="pie-marca">
-      <a class="logo" href="../"><img src="../img/marca.svg" alt="" width="28" height="28"><span>Ihar Labs</span></a>
-      <p>Flow es una aplicación de Ihar Labs. Hacemos aplicaciones y automatizaciones con IA para empresas.</p>
+      <a class="logo" href="../" aria-label="Ihar Labs, inicio"><span class="logo-palabra"><b>Ihar</b>Labs</span></a>
+      <p>Flow es una aplicación de Ihar Labs. Software e IA para pymes sin humo.</p>
     </div>
-    <nav class="pie-enl" aria-label="Enlaces">
+    <nav class="pie-enl" aria-label="Flow">
+      <h2>Flow</h2>
       <a href="#que-hace">Qué hace</a><a href="#probar">Probar Flow</a><a href="https://flow.iharlabs.com" rel="noopener">Entrar en Flow</a><a href="../">Ihar Labs</a>
     </nav>
-    <nav class="pie-enl" aria-label="Legal">
-      <a href="../legal/aviso-legal.html">Aviso legal</a><a href="../legal/privacidad.html">Privacidad</a><a href="../legal/privacidad.html#cookies">Cookies</a>
-    </nav>
+    <div class="pie-enl">
+      <h2>Contacto</h2>
+      <a href="mailto:hola@iharlabs.com">hola@iharlabs.com</a>
+      <a href="https://www.instagram.com/ihar.labs/" rel="noopener">Instagram: @ihar.labs</a>
+    </div>
   </div>
   <div class="cont pie-legal">
-    <p>Ihar Labs es un nombre comercial de Farmaconsultores Gestión y Formación, S.L. (NIF B48997266), Barrio Lasier 31, 48840 Güeñes, Bizkaia. <a href="mailto:hola@iharlabs.com">hola@iharlabs.com</a></p>
-    <p>© <span data-anyo>2026</span> Ihar Labs</p>
+    <p>© <span data-anyo>2026</span> Ihar Labs, nombre comercial de Farmaconsultores Gestión y Formación, S.L. (NIF B48997266), Barrio Lasier 31, 48840 Güeñes, Bizkaia.</p>
+    <p><a href="../legal/aviso-legal.html">Aviso legal</a><a href="../legal/privacidad.html">Privacidad</a><a href="../legal/privacidad.html#cookies">Cookies</a></p>
   </div>
 </footer>
 

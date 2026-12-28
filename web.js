@@ -1,5 +1,5 @@
-// Ihar Labs · aplicaciones y automatizaciones con IA. Sin cookies ni rastreo.
-// Aquí van la cabecera, las pestañas (pasos, qué hacemos, aplicaciones, ejemplos), las pantallas de Flow y el formulario.
+// Ihar Labs · software e IA para pymes. Sin cookies ni rastreo.
+// Aquí van la cabecera y su menú, las pestañas de ejemplos, las pantallas de Flow y el formulario.
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
@@ -7,9 +7,17 @@
   // año del pie
   $$('[data-anyo]').forEach((e) => { e.textContent = String(new Date().getFullYear()); });
 
-  // la cabecera flota sobre la portada y se pega arriba al bajar
+  // la cabecera marca su borde al bajar; en pantallas estrechas el menú se abre con un botón
   const barra = $('.barra');
-  if (barra) { const mirar = () => barra.toggleAttribute('data-movido', scrollY > 24); mirar(); addEventListener('scroll', mirar, { passive: true }); }
+  if (barra) {
+    const mirar = () => barra.toggleAttribute('data-movido', scrollY > 24); mirar(); addEventListener('scroll', mirar, { passive: true });
+    const boton = $('.barra-menu', barra);
+    const abrir = (si) => { barra.toggleAttribute('data-abierto', si); boton.setAttribute('aria-expanded', String(si)); };
+    boton?.addEventListener('click', () => abrir(!barra.hasAttribute('data-abierto')));
+    $('.menu', barra)?.addEventListener('click', (e) => { if (e.target.closest('a')) abrir(false); });
+    addEventListener('keydown', (e) => { if (e.key === 'Escape' && barra.hasAttribute('data-abierto')) { abrir(false); boton.focus(); } });
+  }
+
 
   // pestañas (pasos, qué hacemos, aplicaciones, ejemplos): cada una enseña el panel de su aria-controls
   const elegir = (b, foco) => {
@@ -24,12 +32,7 @@
   };
   const conPanel = (e) => { const b = e.target.closest?.('[role=tab][aria-controls]'); return b; };
   document.addEventListener('click', (e) => {
-    const b = conPanel(e); if (b) { elegir(b); return; }
-    // «Anterior» y «Siguiente paso»
-    const mover = e.target.closest?.('[data-paso]'); if (!mover) return;
-    const pasos = $$('.me-pasos [role=tab]');
-    const j = pasos.findIndex((x) => x.getAttribute('aria-selected') === 'true') + Number(mover.dataset.paso);
-    if (pasos[j]) { elegir(pasos[j]); $('[data-paso="1"], a.btn', document.getElementById(pasos[j].getAttribute('aria-controls')))?.focus({ preventScroll: true }); }
+    const b = conPanel(e); if (b) elegir(b);
   });
   document.addEventListener('keydown', (e) => {
     const b = conPanel(e); if (!b) return;
@@ -42,7 +45,7 @@
   if (ejemplos) {
     const caso = new URLSearchParams(location.search).get('caso');
     const tab = caso && $$('.chips [role=tab]', ejemplos).find((x) => x.id === `tab-${caso}`);
-    if (tab) { elegir(document.getElementById(tab.closest('.grupo').getAttribute('aria-labelledby'))); elegir(tab); $('.cu-temas', ejemplos).scrollIntoView(); }
+    if (tab) { elegir(tab); ejemplos.scrollIntoView(); }
   }
 
   // pestañas de pantallas: cambia la imagen al pulsar
@@ -70,9 +73,10 @@
     const sel = form?.elements.interes; if (!sel) return;
     const op = [...sel.options].find((x) => x.text === a.dataset.interes); if (op) sel.value = op.value;
   }));
-  // desde la página de Flow se llega con ?interes=flow: el formulario ya sale con «Flow» elegido
-  if (form && new URLSearchParams(location.search).get('interes') === 'flow') {
-    const op = [...form.elements.interes.options].find((x) => x.text.startsWith('Flow')); if (op) form.elements.interes.value = op.value;
+  // se puede llegar con ?interes=flow (o turnos): el formulario ya sale con eso elegido
+  const pedido = new URLSearchParams(location.search).get('interes');
+  if (form && pedido) {
+    const op = [...form.elements.interes.options].find((x) => x.text.toLowerCase().startsWith(pedido.toLowerCase())); if (op) form.elements.interes.value = op.value;
   }
 
   // formulario: validación en texto, envío por Web3Forms; sin servicio, abre el correo del visitante

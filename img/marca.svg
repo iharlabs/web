@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Ihar Labs">
   <!-- I | L: las iniciales, como la palabra «Ihar|Labs» de la cabecera -->
-  <rect width="64" height="64" rx="15" fill="#0a0a0a"/>
+  <rect width="64" height="64" rx="15" fill="#0b0c0a"/>
   <path d="M13 16h9v32h-9zM37 16h9v24h8v8H37z" fill="#fff"/>
-  <path d="M28 12h3v40h-3z" fill="#fff" opacity=".55"/>
+  <path d="M28 12h3v40h-3z" fill="#f3f4ee"/>
 </svg>

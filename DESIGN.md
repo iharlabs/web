@@ -1,73 +1,63 @@
 # Dirección de diseño · iharlabs.com
 
-Decidida el 24-12-2026. Ihar Labs **crea aplicaciones, automatiza tareas y conecta programas** para empresas, con IA.
-No da formación ni asesoría por horas.
+Decidida el 27-12-2026. Ihar Labs construye **el sistema operativo de una pyme**: aplicaciones conectadas para el
+dinero, el equipo, las tareas y los documentos, con una IA que cruza los datos y avisa antes del problema.
+Frase de marca: **Software e IA para pymes sin humo.** Las automatizaciones y las aplicaciones a medida son la
+segunda vía, no la idea principal. No se da formación ni asesoría por horas.
 
-Esta es la tercera versión de diseño del día. Igor pidió **el mismo formato que la web de la casa madre**, con el
-contenido de Ihar Labs, y que **no parezca la típica página hecha con IA**. Los valores viven en `estilos.css`.
+Los valores viven en `estilos.css`.
 
-## Quién la ve y qué debe sentir
+## Quién la ve y qué debe entender en diez segundos
 
-Dueños y gerentes de empresas pequeñas con tareas que se hacen a mano y programas que no se hablan entre sí.
-Deben salir pensando: «esto lo entiendo, y sirve para lo mío». La acción que importa: **pedir la primera llamada**.
+Dueños y encargados de pymes y autónomos que llevan la empresa con Excel, WhatsApp y papeles.
+Qué es Ihar Labs, qué problema resuelve, qué aplicaciones hay, que también se hace a medida y cómo empezar.
+La acción que importa: **pedir la llamada gratuita o contar su caso**.
 
-## El formato, sección a sección
+## La portada, sección a sección
 
-1. **Cabecera**: una pastilla blanca que flota; al bajar se pega arriba. Marca escrita, menú y botón.
-2. **Portada**: nombre enorme en azul, una línea en negrita, la promesa, dos botones y un dato. A la derecha, una
-   captura real (Flow) con sombra desplazada y una insignia.
-3. **Así trabajamos**: cuatro pasos que se tocan. Cada uno, con su ficha de ejemplo.
-4. **Cuatro cosas que hacemos** (niebla): azulejos a la izquierda; a la derecha, escena oscura con una ficha y
-   «Lo que pasa / Lo que hacemos / Lo que ganas».
-5. **Aplicaciones** (noche): pestañas Flow y Turnos, lista de ventajas y la pantalla en una ventana.
-6. **Ejemplos**: tarjeta amarilla, tarjeta azul suave y el selector por negocio o departamento.
-7. **Preguntas** (niebla) y **cierre**: tarjeta azul con el formulario, a caballo sobre el pie oscuro.
+1. **Cabecera** pegada arriba: marca escrita, menú y botón en blanco roto. Por debajo de 1100 px, botón «Menú».
+2. **Portada**: titular enorme y, a la derecha, un tablero con los cuatro módulos y un aviso del Copiloto.
+3. **El problema**: tres dolores numerados.
+4. **El ecosistema** (`#ecosistema`): Flow y Turnos con captura real; Tareas y Documentos sin captura. Debajo, la franja del Copiloto.
+5. **Un día con Ihar Labs**: línea de tiempo de cuatro horas. La última, en rojo.
+6. **Paquetes**: Base, Negocio y Completo, por alcance. Sin precios.
+7. **Automatizaciones y a medida** (`#servicios`) con los ejemplos por negocio (`#ejemplos`).
+8. **Cómo trabajamos** (`#como`), **confianza y datos**, **preguntas** (`#preguntas`) y **contacto** (`#contacto`).
 
-## Marca
+## Estado de cada módulo
 
-No hay símbolo: la marca es la palabra **Ihar|Labs** («Ihar» gruesa, una barra, «Labs» fina), en Archivo estrecha.
-El icono de la pestaña (`img/marca.svg`) son las iniciales con la misma barra.
+Se dice siempre con palabras, en una etiqueta: «En marcha», «Lista de espera», «En construcción», «Previsto».
+No se enseña como hecho lo que no lo está. Los avisos del Copiloto y el tablero van marcados como ejemplos.
 
 ## Color
 
-Igor pidió cambiar el azul por negro (24-12-2026).
-
 | Variable | Valor | Para qué |
 |---|---|---|
-| `--marca` y `--noche` | #0a0a0a | nombre, botones, títulos, sección de aplicaciones, cierre y pie |
-| `--niebla` | #f5f4f0 | portada y secciones alternas (blanco roto) |
-| `--azul-suave` | #ecebe6 | fondos de icono, tarjeta suave (gris cálido) |
-| `--menta` | #ffffff | botón y marcas sobre negro: en blanco. Igor quitó el lima (24-12-2026): no hay color de acento |
-| `--amarillo` | #ffe07a | una sola tarjeta, con texto tostado |
-| rojo, ámbar, verde | | solo los puntos de estado de las fichas |
+| `--fondo` | #0b0c0a | fondo de toda la web |
+| `--franja`, `--panel` | #10120e, #151812 | secciones alternas y tarjetas |
+| `--texto`, `--suave` | #f3f4ee, #a9ae9f | texto y texto secundario |
+| `--acento` | #f3f4ee | color principal (blanco roto): botones, etiquetas, marcas. Se cambia aquí y cambia en toda la web |
+| `--verde` | #5fd38d | solo para decir «va bien»: estado «En marcha» y formulario enviado |
+| `--rojo` | #ff5d52 | solo alertas y el día crítico |
+| `--ambar` | #f2b53a | solo la etiqueta «En construcción» |
 
-Los nombres de las variables vienen de la versión azul; no se han cambiado para no tocar toda la hoja.
+## Tipografía y forma
 
-## Tipografía
+**Archivo**, variable en peso y ancho: títulos a 700–800 y ancho 80 %. **Geist Mono** en etiquetas, horas y estados.
+Tarjetas con borde fino y 14 px de radio; botones de 9 px. Mucho aire. Todo alineado a la izquierda.
 
-**Archivo**, variable en peso y en ancho. Títulos a 700–800 y ancho 78 %. Texto a ancho normal, 17 px.
-**Geist Mono** solo en nombres de archivo de la página de Flow.
+## Movimiento
 
-## Forma
-
-Botones y controles en pastilla. Tarjetas de 18–28 px de radio. Todo alineado a la izquierda.
-
-## Para que no parezca hecha con IA
-
-- Capturas reales de las aplicaciones y fichas con datos concretos, no iconos genéricos ni ilustraciones.
-- Ni emojis, ni degradados morados, ni brillos, ni tres tarjetas iguales con icono, título y frase.
-- Frases que dicen algo concreto: qué pasa, qué hacemos, qué ganas.
-- Nada aparece al hacer scroll. Solo se mueve lo que toca el visitante.
+Solo late el punto del Copiloto. Nada aparece al hacer scroll. Con «reducir movimiento», nada se mueve.
 
 ## Lo que no se hace
 
-- Robots, cerebros o circuitos para decir «IA».
-- Miedo: no se dice «te quedarás atrás».
-- Ofrecer cursos, formación o asesoría por horas.
-- Clientes, cifras o testimonios inventados. Los ejemplos se dicen que son ejemplos.
-- Precios, plazos prometidos ni porcentajes de ahorro.
+- Fotos de oficinas, robots, cerebros o circuitos. Los visuales son capturas reales, saldos, cuadrantes y avisos.
+- Clientes, cifras de ahorro, testimonios, premios o certificaciones inventados.
+- Precios en la web.
+- Jerga: «soluciones disruptivas», «transformación digital», «potenciar», «al siguiente nivel».
 
 ## Textos
 
-De tú, siempre. Frases cortas y sin jerga. Cada botón dice lo que pasa. Miles con punto y decimales con coma.
-Nunca «revolucionar», «potenciar», «solución integral» ni «de última generación».
+De tú, siempre. Español de España, frases cortas. 70 % serio y útil, 30 % humor seco de dueño de negocio:
+una broma por sección como máximo y nunca a costa del cliente. Miles con punto y decimales con coma.

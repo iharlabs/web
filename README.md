@@ -1,6 +1,7 @@
 # Web de Ihar Labs (iharlabs.com)
 
-Aplicaciones, automatizaciones y programas conectados, con IA, para empresas. Sin formación ni asesoría por horas.
+Software e IA para pymes sin humo: el ecosistema (Flow, Turnos, Tareas, Documentos y Copiloto) y, como segunda vía,
+automatizaciones y aplicaciones a medida. Sin formación ni asesoría por horas. El diseño está explicado en `DESIGN.md`.
 
 Página estática: `index.html`, `flow/`, `estilos.css`, `web.js`, `legal/`, `img/` y `fuentes/`.
 Sin cookies ni analítica, sin llamadas a terceros (la fuente Archivo va incluida).
@@ -17,9 +18,11 @@ Abre http://localhost:5190.
 
 - **Textos:** `index.html`. Legal: `legal/aviso-legal.html` y `legal/privacidad.html` (los datos de la
   sociedad son los de `src/model/marca.ts` de Flow: Farmaconsultores Gestión y Formación, S.L.).
-- **Ejemplos por negocio y puesto:** en `index.html`, sección `#ejemplos`. Cada caso tiene enlace directo para
-  redes: `iharlabs.com/?caso=taller` (bar, tienda, asesoria, clinica, reformas, administracion, ventas, atencion,
-  marketing, personas, equipo).
+- **Estado de cada módulo:** en `index.html`, sección `#ecosistema`, en la etiqueta `.estado` de cada tarjeta. Hay que
+  cambiarla cuando un módulo salga (y los paquetes y las preguntas, que lo repiten).
+- **Ejemplos por negocio:** en `index.html`, sección `#ejemplos`. Cada caso tiene enlace directo para
+  redes: `iharlabs.com/?caso=taller` (bar, tienda, asesoria, clinica, reformas).
+- **Formulario con un tema ya elegido:** `iharlabs.com/?interes=flow#contacto` (o `turnos`).
 - **Formulario:** en `index.html`, `<form id="form-contacto" data-endpoint="" data-clave="">`.
   Sin `data-endpoint`, abre el correo del visitante con el mensaje escrito para hola@iharlabs.com.
   Con un servicio de formularios (p. ej. Web3Forms: `data-endpoint="https://api.web3forms.com/submit"`
@@ -41,7 +44,7 @@ npm run optimizar
 
 - **Capturas de Turnos:** con la misma empresa inventada. Con Turnos sin claves en marcha (API 8787 y Vite 5174):
   `npx tsx herramientas/turnos-semilla.ts`, `node herramientas/capturar-turnos.mjs` y `npm run optimizar`.
-- **Las capturas van en negro**, como la web. En Flow es el color de marca de la empresa de ejemplo
+- **Las capturas van en negro**. En Flow es el color de marca de la empresa de ejemplo
   (`COLOR_MARCA=#0a0a0a` al lanzar la semilla). Turnos no tiene color de marca: el negro se pone solo para la foto.
 - `npm run optimizar` también convierte `img/flow/icono-flow.png`: hay que devolverlo desde `herramientas/originales/flow`.
 - `herramientas/ver.mjs` y `herramientas/pagina-entera.mjs`: fotos de la web para revisarla.
