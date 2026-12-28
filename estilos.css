@@ -168,6 +168,80 @@ a { color: var(--acento); text-underline-offset: 3px; }
 .secc-cab { display: grid; gap: 18px; max-width: 54rem; margin-bottom: clamp(36px, 5vw, 60px); }
 .secc-cab > p:not(.ante) { font-size: var(--t-m); line-height: 1.5; color: var(--suave); max-width: 40em; }
 
+/* portada: las preguntas del dueño, una aplicación por pregunta */
+.inicio { padding-block: clamp(28px, 3.4vw, 52px) clamp(56px, 7vw, 96px); }
+.inicio-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px 32px; margin-bottom: clamp(20px, 2.4vw, 32px); }
+.inicio-cab h1 { font-size: var(--t-l); font-weight: 700; line-height: 1.2; letter-spacing: 0; }
+.inicio-cab p { color: var(--suave); }
+.dudas { margin-bottom: clamp(28px, 3vw, 40px); position: relative; scroll-margin-top: 140px; }
+.duda { display: grid; grid-template-columns: minmax(0, 1fr) 110px 170px; align-items: center; gap: 24px; min-height: clamp(96px, 9vw, 128px); padding: 12px 28px; margin-inline: -28px; border-radius: var(--radio); color: var(--texto); text-decoration: none; transition: background var(--rapido), color var(--rapido); }
+.dudas li:nth-child(n+4) { border-top: 1px solid var(--linea); }
+.duda-que { font-size: clamp(2.15rem, .9rem + 4.6vw, 4.9rem); font-weight: 800; font-stretch: 80%; line-height: .98; letter-spacing: -.02em; }
+.duda-app { font-size: 1.3rem; font-weight: 700; }
+.duda:hover, .duda:focus-visible, .dudas:not(:hover) .duda-hoy { background: var(--acento); color: var(--sobre-acento); }
+.duda:hover .estado, .duda:focus-visible .estado, .dudas:not(:hover) .duda-hoy .estado { color: var(--sobre-acento); border-color: var(--sobre-acento); }
+@media (max-width: 859px) {
+  .duda { grid-template-columns: auto 1fr; gap: 12px 14px; padding: 20px; margin-inline: -20px; min-height: 0; }
+  .duda-que { grid-column: 1 / -1; }
+}
+
+/* cabecera y detalle de cada aplicación */
+.app-cab { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px clamp(28px, 5vw, 80px); align-items: end; margin-bottom: clamp(32px, 4vw, 52px); }
+.app-cab .ante { margin-bottom: 16px; }
+.app-cab > p { font-size: var(--t-m); line-height: 1.5; color: var(--suave); }
+.app-detalle { display: grid; grid-template-columns: minmax(0, .8fr) minmax(0, 1.2fr); gap: clamp(28px, 5vw, 72px); align-items: center; margin-top: clamp(56px, 7vw, 96px); }
+.app-texto { display: grid; gap: 24px; }
+.app-texto h3 { font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.3rem); }
+@media (max-width: 899px) { .app-cab, .app-detalle { grid-template-columns: minmax(0, 1fr); } }
+
+/* el mes: tres filas de diez días y el 28 marcado */
+.mes-dias { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 7px; }
+.mes-dias li { min-height: clamp(84px, 8.4vw, 118px); padding: 9px 10px; border-radius: var(--radio-s); background: var(--fondo); color: var(--borde); display: flex; flex-direction: column; justify-content: space-between; cursor: pointer; transition: opacity var(--rapido), background var(--rapido); }
+.mes-dias b { font-family: var(--mono); font-weight: 400; font-size: var(--t-s); line-height: 1; }
+.mes-dias span { font-size: var(--t-xs); line-height: 1.3; }
+.mes-dias strong { display: block; font-size: var(--t-s); font-variant-numeric: tabular-nums; }
+.mes-dias li[data-que] { background: var(--panel-2); color: var(--texto); }
+.mes-dias li.por-venir { opacity: .38; }
+.mes-dias li.fuera span { text-decoration: line-through; opacity: .6; }
+.mes-dias li.es-hoy { background: var(--acento); color: var(--sobre-acento); }
+.mes-dias li.es-hoy b { font-weight: 700; font-size: 1.6rem; }
+.mes-pie { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px 48px; margin-top: 26px; }
+.mes-mando { flex: 1 1 280px; max-width: 520px; display: grid; gap: 6px; }
+.mes-mando label { font-weight: 600; font-size: var(--t-s); }
+.mes-mando input { width: 100%; height: 44px; margin: 0; accent-color: var(--acento); cursor: pointer; }
+.mes-saldo { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 16px; font-size: var(--t-m); margin-left: auto; }
+.mes-saldo b { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.4rem); font-weight: 800; font-stretch: 80%; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.mes-idea { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 32px; margin-top: 22px; padding-top: 22px; border-top: 1px solid var(--linea); }
+.mes-idea .nota { margin: 0; }
+.mes-idea .btn[aria-pressed=true] { background: var(--acento); color: var(--sobre-acento); }
+@media (max-width: 859px) {
+  .mes-dias { gap: 4px; }
+  .mes-dias li { min-height: 46px; padding: 0; align-items: center; justify-content: center; gap: 5px; border-radius: 6px; }
+  .mes-dias li.es-hoy b { font-size: 1.1rem; }
+  .mes-dias b { font-size: var(--t-xs); }
+  .mes-dias span { width: 5px; height: 5px; border-radius: 50%; background: currentColor; overflow: hidden; text-indent: 9px; }
+  .mes-saldo { margin-left: 0; display: grid; }
+}
+
+/* Turnos: el ordenador y el móvil juntos */
+.turnos-vis { position: relative; padding-right: clamp(0px, 13vw, 170px); }
+.turnos-movil { position: absolute; right: 0; bottom: -28px; width: clamp(110px, 21%, 262px); border-radius: clamp(14px, 2vw, 26px); border: 5px solid var(--panel-2); outline: 1px solid var(--linea-fuerte); }
+.turnos-pie { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 28px; margin-top: 64px; }
+.turnos-pie .checks { grid-auto-flow: row; }
+.turnos-lista { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; }
+
+/* lo que viene */
+.camino { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border-top: 1px solid var(--linea-fuerte); }
+.camino li { display: grid; gap: 14px; align-content: start; justify-items: start; padding: 28px 28px 8px 0; scroll-margin-top: 120px; }
+.camino li + li { padding-left: 28px; border-left: 1px solid var(--linea); }
+.camino h3 { font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.3rem); }
+.camino li > p:not(.estado) { color: var(--suave); }
+@media (max-width: 859px) {
+  .camino { grid-template-columns: 1fr; }
+  .camino li, .camino li + li { padding: 24px 0; border-left: 0; }
+  .camino li + li { border-top: 1px solid var(--linea); }
+}
+
 /* el problema: tres dolores */
 .dolores { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--linea-fuerte); }
 .dolores li { padding: 28px 28px 8px 0; display: grid; gap: 14px; align-content: start; }

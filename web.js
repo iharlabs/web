@@ -67,6 +67,40 @@
     });
   });
 
+  // el mes de ejemplo de Flow: al mover el día se recalcula el saldo
+  const mes = $('#mes');
+  if (mes) {
+    const dias = $$('[data-dia]', mes);
+    const mando = $('#mes-dia', mes);
+    const idea = $('.mes-idea button', mes);
+    const APLAZADO = 25;
+    $$('.mes-mando, .mes-idea', mes).forEach((x) => { x.hidden = false; });
+    const euros = (n) => `${String(Math.abs(n)).replace(/\B(?=(\d{3})+$)/g, '.')} €`;
+    const pintar = () => {
+      const hoy = Number(mando.value);
+      const aplaza = idea.getAttribute('aria-pressed') === 'true';
+      let saldo = Number(mes.dataset.saldo);
+      dias.forEach((li) => {
+        const d = Number(li.dataset.dia);
+        const fuera = aplaza && d === APLAZADO;
+        if (d <= hoy && !fuera) saldo += Number(li.dataset.importe || 0);
+        li.classList.toggle('es-hoy', d === hoy);
+        li.classList.toggle('por-venir', d > hoy);
+        li.classList.toggle('fuera', fuera);
+      });
+      const texto = `${saldo < 0 ? 'Te faltan' : 'Tienes'} ${euros(saldo)}`;
+      const { que, importe } = dias[hoy - 1].dataset;
+      const pasa = !que ? '' : aplaza && hoy === APLAZADO ? ` · ${que}, el mes que viene` : ` · ${que} ${importe < 0 ? '−' : '+'}${euros(Number(importe))}`;
+      $('[data-mes-dia]', mes).textContent = `El día ${hoy}${pasa}`;
+      const b = $('[data-mes-saldo]', mes); b.textContent = texto; b.classList.toggle('mal', saldo < 0);
+      mando.setAttribute('aria-valuetext', `Día ${hoy}. ${texto}`);
+    };
+    mando.addEventListener('input', pintar);
+    $('.mes-dias', mes).addEventListener('click', (e) => { const li = e.target.closest('[data-dia]'); if (li) { mando.value = li.dataset.dia; pintar(); } });
+    idea.addEventListener('click', () => { const si = idea.getAttribute('aria-pressed') !== 'true'; idea.setAttribute('aria-pressed', String(si)); if (si) mando.value = '28'; pintar(); });
+    pintar();
+  }
+
   // los enlaces con data-interes dejan elegido el tema en el formulario
   const form = $('#form-contacto');
   $$('[data-interes]').forEach((a) => a.addEventListener('click', () => {

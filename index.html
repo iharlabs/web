@@ -25,10 +25,9 @@
     <a class="logo" href="#arriba" aria-label="Ihar Labs, inicio"><span class="logo-palabra"><b>Ihar</b>Labs</span></a>
     <button type="button" class="barra-menu" aria-expanded="false" aria-controls="menu"><span class="barra-menu-rayas" aria-hidden="true"></span>Menú</button>
     <nav class="menu" id="menu" aria-label="Secciones">
-      <a href="#ecosistema">Ecosistema</a>
-      <a href="flow/">Flow</a>
+      <a href="#flow">Flow</a>
       <a href="#turnos">Turnos</a>
-      <a href="#servicios">Automatizaciones</a>
+      <a href="#servicios">A medida</a>
       <a href="#como">Cómo trabajamos</a>
       <a href="#contacto">Contacto</a>
     </nav>
@@ -39,216 +38,140 @@
 <main id="principal">
 
 <!-- ======================= portada ======================= -->
-<section class="portada">
-  <div class="cont portada-in">
-    <div class="portada-texto">
-      <p class="ante">Dinero, equipo, tareas y clientes</p>
+<section class="inicio">
+  <div class="cont">
+    <div class="inicio-cab">
       <h1>El ecosistema completo para tu empresa.</h1>
-      <p class="entrada">Flow controla tu caja y tu cartera. Turnos organiza tu equipo. Tareas ordena el trabajo y Clientes, lo que está por venir. La IA integrada cruza los datos y te avisa antes de que el problema llegue al banco o al cuadrante.</p>
-      <div class="acciones">
-        <a class="btn btn-prim btn-grande" href="#contacto">Quiero verlo en mi empresa</a>
-        <a class="btn btn-sec btn-grande" href="#ecosistema">Ver el ecosistema</a>
-      </div>
-      <p class="portada-nota">Flow y Turnos ya existen. Tareas, Clientes y la conexión entre todas están en camino. Y si lo tuyo no encaja, también hacemos <a href="#servicios">automatizaciones y aplicaciones a medida</a>.</p>
+      <p>Cuatro preguntas de todas las semanas. Una aplicación para cada una.</p>
     </div>
-
-    <figure class="tablero">
-      <div class="tablero-barra" aria-hidden="true"><span><i class="luz"></i>Ihar · tu empresa hoy</span><span>Lun 23</span></div>
-      <ul class="tablero-modulos">
-        <li class="t-mod">
-          <p class="t-mod-nombre"><b>Flow</b><span>Dinero</span></p>
-          <p class="t-mod-dato mal">−1.200 €</p>
-          <p class="t-mod-pie">Previsto el día 28</p>
-          <div class="t-barras" aria-hidden="true"><i style="--a:62%"></i><i style="--a:78%"></i><i style="--a:54%"></i><i style="--a:70%"></i><i style="--a:38%"></i><i class="mal" style="--a:16%"></i></div>
-        </li>
-        <li class="t-mod">
-          <p class="t-mod-nombre"><b>Turnos</b><span>Equipo</span></p>
-          <p class="t-mod-dato">6 de 8</p>
-          <p class="t-mod-pie">Trabajan mañana</p>
-          <div class="t-celdas" aria-hidden="true"><i></i><i></i><i></i><i class="mal"></i><i></i><i></i><i class="mal"></i><i></i></div>
-        </li>
-        <li class="t-mod">
-          <p class="t-mod-nombre"><b>Tareas</b><span>Operaciones</span></p>
-          <p class="t-mod-dato">3 urgentes</p>
-          <p class="t-mod-pie">Una, bloqueada</p>
-          <div class="t-lista" aria-hidden="true"><i class="hecho"></i><i></i><i class="mal"></i></div>
-        </li>
-        <li class="t-mod">
-          <p class="t-mod-nombre"><b>Clientes</b><span>Ventas</span></p>
-          <p class="t-mod-dato">3 presupuestos</p>
-          <p class="t-mod-pie">Uno, sin responder</p>
-          <div class="t-hojas" aria-hidden="true"><i></i><i></i><i></i></div>
-        </li>
-      </ul>
-      <div class="tablero-hilo" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-      <div class="aviso">
-        <p class="aviso-quien"><i class="luz"></i>Copiloto Ihar</p>
-        <p class="aviso-texto">El día 28 pagas nóminas. <b class="mal">Te faltan 1.200 €</b>, tienes dos facturas vencidas y un presupuesto sin responder.</p>
-      </div>
-      <figcaption>Así se verá con los cuatro módulos. Empresa y cifras inventadas.</figcaption>
-    </figure>
+    <ul class="dudas" id="ecosistema">
+      <li class="ancla" id="apps" aria-hidden="true"></li>
+      <li><a href="#flow" class="duda duda-hoy"><span class="duda-que">¿Llegamos al día 28?</span><span class="duda-app">Flow</span><span class="estado activo">En marcha</span></a></li>
+      <li><a href="#turnos" class="duda"><span class="duda-que">¿Quién libra el sábado?</span><span class="duda-app">Turnos</span><span class="estado ">Lista de espera</span></a></li>
+      <li><a href="#tareas" class="duda"><span class="duda-que">¿Esto quién lo lleva?</span><span class="duda-app">Tareas</span><span class="estado obra">En construcción</span></a></li>
+      <li><a href="#clientes" class="duda"><span class="duda-que">¿Contestó al presupuesto?</span><span class="duda-app">Clientes</span><span class="estado previsto">Previsto</span></a></li>
+    </ul>
+    <div class="acciones">
+      <a class="btn btn-prim btn-grande" href="#contacto">Quiero verlo en mi empresa</a>
+      <a class="btn btn-sec btn-grande" href="#servicios">¿Tu pregunta es otra? La construimos</a>
+    </div>
   </div>
 </section>
 
-<!-- ======================= el problema ======================= -->
-<section class="secc" id="problema">
+<!-- ======================= Flow ======================= -->
+<section class="secc franja" id="flow">
   <div class="cont">
-    <div class="secc-cab">
-      <p class="ante">El problema</p>
-      <h2>Tu empresa no tiene un problema de aplicaciones. Tiene un problema de conexión.</h2>
-      <p>Diez aplicaciones que no se hablan entre ellas. Y un Excel que solo entiende una persona. Esa persona, por supuesto, está de vacaciones.</p>
-    </div>
-    <ol class="dolores">
-      <li><span class="num">01</span><h3>El dinero está en el banco, pero los pagos están en la cabeza.</h3><p>El saldo de hoy dice que todo va bien. Las nóminas, el IVA y el proveedor del día 30 no opinan lo mismo.</p></li>
-      <li><span class="num">02</span><h3>Los turnos están en Excel, en WhatsApp y en la memoria del encargado.</h3><p>Funciona hasta que alguien se pone malo un viernes por la tarde.</p></li>
-      <li><span class="num">03</span><h3>Las tareas y los presupuestos aparecen cuando ya es tarde.</h3><p>La tarea estaba en un «luego te lo paso». El presupuesto, en un WhatsApp sin responder. El cliente, ya con otro.</p></li>
-    </ol>
-  </div>
-</section>
-
-<!-- ======================= el ecosistema ======================= -->
-<section class="secc franja" id="ecosistema">
-  <span class="ancla" id="apps"></span>
-  <div class="cont">
-    <div class="secc-cab">
-      <p class="ante">El ecosistema</p>
-      <h2>Cuatro aplicaciones hechas para hablarse.</h2>
-      <p>Cada una resuelve una cosa. Juntas, te enseñan la empresa entera. Te decimos el estado real de cada una: lo que funciona hoy y lo que está en camino.</p>
+    <div class="app-cab">
+      <div>
+        <p class="ante">Flow · Dinero</p>
+        <h2>No mires el saldo. Mira el calendario.</h2>
+      </div>
+      <p>El día 1 hay 9.000 € y todo parece ir bien. Mueve el día y mira qué pasa cuando llegan las nóminas.</p>
     </div>
 
-    <div class="modulos">
-      <article class="modulo modulo-foto" id="flow">
-        <header class="modulo-cab">
-          <p class="modulo-nombre"><img src="img/flow/icono-flow.png" alt="" width="36" height="36"><span><b>Flow</b><small>Dinero y cartera</small></span></p>
-          <p class="estado activo">En marcha</p>
-        </header>
-        <h3>Sabe si llegas al día 28 antes de que el banco te dé la sorpresa.</h3>
+    <!-- El mes de ejemplo: las cuentas salen de data-importe, partiendo de data-saldo. -->
+    <div class="mes" id="mes" data-saldo="9000">
+      <ol class="mes-dias" aria-hidden="true">
+          <li data-dia="1"><b>1</b></li>
+          <li data-dia="2"><b>2</b></li>
+          <li data-dia="3"><b>3</b></li>
+          <li data-dia="4"><b>4</b></li>
+          <li data-dia="5" data-que="Recambios" data-importe="-3900"><b>5</b><span>Recambios<strong>−3.900</strong></span></li>
+          <li data-dia="6"><b>6</b></li>
+          <li data-dia="7"><b>7</b></li>
+          <li data-dia="8" data-que="Cobro" data-importe="2400"><b>8</b><span>Cobro<strong>+2.400</strong></span></li>
+          <li data-dia="9"><b>9</b></li>
+          <li data-dia="10" data-que="Alquiler" data-importe="-1200"><b>10</b><span>Alquiler<strong>−1.200</strong></span></li>
+          <li data-dia="11"><b>11</b></li>
+          <li data-dia="12"><b>12</b></li>
+          <li data-dia="13"><b>13</b></li>
+          <li data-dia="14" data-que="Cobro" data-importe="3100"><b>14</b><span>Cobro<strong>+3.100</strong></span></li>
+          <li data-dia="15"><b>15</b></li>
+          <li data-dia="16"><b>16</b></li>
+          <li data-dia="17" data-que="Recambios" data-importe="-2750"><b>17</b><span>Recambios<strong>−2.750</strong></span></li>
+          <li data-dia="18"><b>18</b></li>
+          <li data-dia="19"><b>19</b></li>
+          <li data-dia="20" data-que="Cuota" data-importe="-1500"><b>20</b><span>Cuota<strong>−1.500</strong></span></li>
+          <li data-dia="21"><b>21</b></li>
+          <li data-dia="22"><b>22</b></li>
+          <li data-dia="23" data-que="Cobro" data-importe="1900"><b>23</b><span>Cobro<strong>+1.900</strong></span></li>
+          <li data-dia="24"><b>24</b></li>
+          <li data-dia="25" data-que="Recambios" data-importe="-1450"><b>25</b><span>Recambios<strong>−1.450</strong></span></li>
+          <li data-dia="26"><b>26</b></li>
+          <li data-dia="27"><b>27</b></li>
+          <li data-dia="28" data-que="Nóminas" data-importe="-6800" class="es-hoy"><b>28</b><span>Nóminas<strong>−6.800</strong></span></li>
+          <li data-dia="29"><b>29</b></li>
+          <li data-dia="30"><b>30</b></li>
+      </ol>
+      <div class="mes-pie">
+        <div class="mes-mando" hidden>
+          <label for="mes-dia">Mueve el día</label>
+          <input type="range" id="mes-dia" min="1" max="30" value="28" step="1">
+        </div>
+        <p class="mes-saldo" role="status"><span data-mes-dia>El día 28 · Nóminas −6.800 €</span><b data-mes-saldo class="mal">Te faltan 1.200 €</b></p>
+      </div>
+      <div class="mes-idea" hidden>
+        <button type="button" class="btn btn-sec" aria-pressed="false">¿Y si pagas los recambios del 25 el mes que viene?</button>
+        <p class="nota">Un mes de ejemplo, con cifras inventadas. En Flow lo ves de diez en diez días.</p>
+      </div>
+    </div>
+
+    <div class="app-detalle">
+      <div class="app-texto">
+        <h3>La gestoría te cuenta lo que pasó. Flow te enseña lo que viene.</h3>
         <ul class="checks">
-          <li>Tesorería y cash flow de todos tus bancos</li>
-          <li>Previsión por bloques de diez días</li>
-          <li>Cobros, pagos y cartera de clientes</li>
-          <li>Facturas emitidas y pendientes</li>
+          <li>El dinero de todos tus bancos, junto</li>
+          <li>Lo que entra y lo que sale, cada diez días</li>
+          <li>Quién te debe y desde cuándo</li>
+          <li>Tus facturas, emitidas y pendientes</li>
         </ul>
-        <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Inicio</span></p><img src="img/flow/inicio.webp" alt="Inicio de Flow con una empresa de ejemplo: posición de tesorería, cash flow del año y evolución" width="1680" height="1050" loading="lazy"></div>
         <div class="acciones">
           <a class="btn btn-prim" href="#contacto" data-interes="Flow (dinero y cartera)">Probar 30 días gratis</a>
           <a class="btn btn-sec" href="flow/">Conocer Flow</a>
         </div>
-      </article>
-
-      <article class="modulo modulo-foto" id="turnos">
-        <header class="modulo-cab">
-          <p class="modulo-nombre"><span class="sigla" aria-hidden="true">T</span><span><b>Turnos</b><small>Equipo</small></span></p>
-          <p class="estado activo">Lista de espera</p>
-        </header>
-        <h3>Se acabó el «¿quién libra el sábado?».</h3>
-        <ul class="checks">
-          <li>Cuadrantes de todo el equipo</li>
-          <li>Calendario laboral</li>
-          <li>Fichaje desde el móvil</li>
-          <li>Vacaciones, bajas y cambios de turno</li>
-        </ul>
-        <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Calendario mensual</span></p><img src="img/turnos/calendario.webp" alt="Calendario mensual de Turnos con una empresa de ejemplo: nueve personas con sus turnos y las horas del mes" width="1680" height="1050" loading="lazy"></div>
-        <div class="acciones">
-          <a class="btn btn-prim" href="#contacto" data-interes="Turnos (equipo)">Apuntarme a la lista de espera</a>
-        </div>
-      </article>
-
-      <article class="modulo" id="tareas">
-        <header class="modulo-cab">
-          <p class="modulo-nombre"><span class="sigla" aria-hidden="true">Ta</span><span><b>Tareas</b><small>Operaciones</small></span></p>
-          <p class="estado obra">En construcción</p>
-        </header>
-        <h3>Que el negocio no dependa de que tú estés pendiente de todo.</h3>
-        <ul class="checks">
-          <li>Qué hay que hacer hoy</li>
-          <li>Quién lo hace</li>
-          <li>Qué está bloqueado</li>
-          <li>Incidencias y listas de comprobación</li>
-        </ul>
-        <a class="enlace" href="#contacto" data-interes="Tareas (avisadme cuando salga)">Avisadme cuando salga</a>
-      </article>
-
-      <article class="modulo" id="clientes">
-        <header class="modulo-cab">
-          <p class="modulo-nombre"><span class="sigla" aria-hidden="true">C</span><span><b>Clientes</b><small>Presupuestos y seguimiento</small></span></p>
-          <p class="estado previsto">Previsto</p>
-        </header>
-        <h3>Que ningún presupuesto se pierda por no haber llamado.</h3>
-        <ul class="checks">
-          <li>Ficha de cada cliente, con lo hablado y lo enviado</li>
-          <li>Presupuestos enviados, aceptados y perdidos</li>
-          <li>Aviso cuando uno lleva días sin respuesta</li>
-          <li>Si lo aceptan: proyecto en Tareas y cobro previsto en Flow</li>
-        </ul>
-        <a class="enlace" href="#contacto" data-interes="Clientes (avisadme cuando salga)">Avisadme cuando salga</a>
-      </article>
-    </div>
-
-    <div class="copiloto" id="copiloto">
-      <div class="copiloto-texto">
-        <p class="copiloto-cab"><span class="ante"><i class="luz"></i>Copiloto Ihar</span><span class="estado obra">En construcción</span></p>
-        <h3>La capa que cruza todo.</h3>
-        <p>No es magia. Son avisos concretos, sacados de tus propios datos cuando los módulos se hablan. Cuantos más módulos tengas, más cosas ve.</p>
-        <p class="copiloto-broma">La IA no viene a por tu puesto. Viene a por tus tareas repetitivas.</p>
       </div>
-      <ul class="copiloto-avisos">
-        <li><p class="cruza">Flow + Clientes</p><p>«El día 28 pagas nóminas. <b class="mal">Te faltan 1.200 €</b>, tienes dos facturas vencidas y un presupuesto sin responder.»</p></li>
-        <li><p class="cruza">Turnos + Tareas</p><p>«Mañana faltan dos personas y hay tres tareas urgentes.»</p></li>
-        <li><p class="cruza">Flow</p><p>«Este mes facturas más, pero cobras peor. El problema no es vender; es perseguir cobros.»</p></li>
+      <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Flow · Inicio</span></p><img src="img/flow/inicio.webp" alt="Inicio de Flow con una empresa de ejemplo: posición de tesorería, cash flow del año y evolución" width="1680" height="1050" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= Turnos ======================= -->
+<section class="secc" id="turnos">
+  <div class="cont">
+    <div class="app-cab">
+      <div>
+        <p class="ante">Turnos · Equipo</p>
+        <h2>Se acabó el «¿quién libra el sábado?».</h2>
+      </div>
+      <p>El cuadrante del mes, en minutos. Y cada uno ve el suyo y ficha desde el móvil.</p>
+    </div>
+    <div class="turnos-vis">
+      <div class="ventana"><p class="ventana-barra" aria-hidden="true"><i></i><i></i><i></i><span>Turnos · Calendario mensual</span></p><img src="img/turnos/calendario.webp" alt="Calendario mensual de Turnos con una empresa de ejemplo: nueve personas con sus turnos y las horas del mes" width="1680" height="1050" loading="lazy"></div>
+      <img class="turnos-movil" src="img/turnos/movil-hoy.webp" alt="Turnos en el móvil: quién trabaja hoy por la mañana y por la tarde" width="640" height="1385" loading="lazy">
+    </div>
+    <div class="turnos-pie">
+      <ul class="checks">
+        <li>Cuadrantes y calendario laboral</li>
+        <li>Fichaje desde el móvil</li>
+        <li>Vacaciones, bajas y cambios de turno</li>
       </ul>
+      <div class="turnos-lista"><p class="estado">Lista de espera</p><a class="btn btn-prim" href="#contacto" data-interes="Turnos (equipo)">Apuntarme a la lista</a></div>
     </div>
-    <p class="nota">Avisos, empresas y cifras de ejemplo.</p>
   </div>
 </section>
 
-<!-- ======================= un día ======================= -->
-<section class="secc" id="un-dia">
+<!-- ======================= lo que viene ======================= -->
+<section class="secc franja" id="en-camino">
   <div class="cont">
     <div class="secc-cab">
-      <p class="ante">Un día con Ihar Labs</p>
-      <h2>No mires el saldo. Mira el calendario.</h2>
-      <p>Así es un lunes cualquiera cuando todo está conectado.</p>
+      <p class="ante">Lo que viene</p>
+      <h2>Todavía no están. Por eso te lo decimos.</h2>
     </div>
-    <ol class="dia">
-      <li><p class="hora">8:00</p><p class="dia-que">Ves quién trabaja hoy y qué tareas son urgentes.</p><p class="dia-mod">Turnos · Tareas</p></li>
-      <li><p class="hora">10:30</p><p class="dia-que">Un cliente acepta un presupuesto y se crea el proyecto.</p><p class="dia-mod">Clientes · Tareas</p></li>
-      <li><p class="hora">13:00</p><p class="dia-que">Flow apunta el cobro y actualiza la previsión de caja.</p><p class="dia-mod">Flow</p></li>
-      <li class="critico"><p class="hora">18:00</p><p class="dia-que">El Copiloto avisa de un cobro vencido antes del día 28.</p><p class="dia-mod">Copiloto</p></li>
-    </ol>
-    <p class="nota">Es el día con el ecosistema completo. Hoy puedes empezar por la parte de Flow y de Turnos.</p>
-  </div>
-</section>
-
-<!-- ======================= paquetes ======================= -->
-<section class="secc franja" id="paquetes">
-  <div class="cont">
-    <div class="secc-cab">
-      <p class="ante">Paquetes</p>
-      <h2>Empieza por un módulo. Crece cuando te haga falta.</h2>
-      <p>Tres niveles según lo que quieras tener controlado. No hace falta contratarlo todo, ni decidirlo hoy.</p>
-    </div>
-    <div class="paquetes">
-      <article class="paquete">
-        <p class="estado activo">Lo que hay hoy</p>
-        <h3>Base</h3>
-        <p class="paquete-que">El dinero y el equipo, controlados.</p>
-        <ul class="piezas"><li>Flow</li><li>Turnos</li></ul>
-      </article>
-      <article class="paquete">
-        <p class="estado obra">Cuando salga Tareas</p>
-        <h3>Negocio</h3>
-        <p class="paquete-que">Además, el día a día: qué se hace y quién lo hace.</p>
-        <ul class="piezas"><li class="heredado">Base</li><li>Tareas</li></ul>
-      </article>
-      <article class="paquete">
-        <p class="estado previsto">Más adelante</p>
-        <h3>Completo</h3>
-        <p class="paquete-que">Todo conectado, con los clientes al día y los avisos del Copiloto.</p>
-        <ul class="piezas"><li class="heredado">Negocio</li><li>Clientes</li><li>Copiloto</li></ul>
-      </article>
-    </div>
-    <p class="paquetes-pie">También puedes empezar solo con Flow o solo con Turnos. El precio te lo damos cerrado y por escrito, según tu empresa. <a href="#contacto">Pídelo sin compromiso</a>.</p>
+    <ul class="camino">
+      <li id="tareas"><p class="estado obra">En construcción</p><h3>Tareas</h3><p>Qué hay que hacer hoy, quién lo lleva y qué está parado. Para que el negocio no dependa de tu memoria.</p><a class="enlace" href="#contacto" data-interes="Tareas (avisadme cuando salga)">Avisadme cuando salga</a></li>
+      <li id="clientes"><p class="estado previsto">Previsto</p><h3>Clientes</h3><p>Los presupuestos que has enviado y a quién toca llamar. Para que ninguno se pierda por olvido.</p><a class="enlace" href="#contacto" data-interes="Clientes (avisadme cuando salga)">Avisadme cuando salga</a></li>
+      <li id="copiloto"><p class="estado obra">En construcción</p><h3>Copiloto Ihar</h3><p>Cruzará los datos de todas y te avisará. Por ejemplo: «Mañana faltan dos personas y hay tres tareas urgentes».</p></li>
+    </ul>
   </div>
 </section>
 
@@ -257,8 +180,8 @@
   <div class="cont">
     <div class="secc-cab">
       <p class="ante">Automatizaciones y aplicaciones a medida</p>
-      <h2>¿Tu problema no encaja en el ecosistema? Lo construimos.</h2>
-      <p>Hacemos la automatización o la aplicación que necesitas y la conectamos con lo demás. No te vendemos horas ni informes. Te dejamos funcionando el sistema.</p>
+      <h2>¿Tu pregunta es otra? La construimos.</h2>
+      <p>La automatización o la aplicación que te falta, hecha para tu empresa. No te vendemos horas ni informes: te la dejamos funcionando.</p>
     </div>
     <ul class="servicios">
       <li><h3>Automatizaciones</h3><p>Lo que alguien hace a mano cada semana pasa a hacerse solo. Tú solo revisas.</p><a class="enlace" href="#contacto" data-interes="Una automatización">Contar mi caso</a></li>
@@ -332,38 +255,18 @@
   </div>
 </section>
 
-<!-- ======================= confianza y datos ======================= -->
-<section class="secc" id="datos">
-  <div class="cont datos-in">
-    <div class="secc-cab">
-      <p class="ante">Confianza y datos</p>
-      <h2>Tus datos son tuyos. Lo decimos aquí, no en la letra pequeña.</h2>
-      <p>No vas a encontrar en esta página clientes inventados ni cifras de ahorro milagrosas. Sí lo que hacemos con tu información.</p>
-    </div>
-    <ul class="garantias">
-      <li><h3>Servidores en la Unión Europea</h3><p>Los datos de tu empresa se guardan en la UE.</p></li>
-      <li><h3>Copias de seguridad</h3><p>Para que un fallo no se lleve tu trabajo por delante.</p></li>
-      <li><h3>Te los llevas cuando quieras</h3><p>Son tuyos y puedes descargarlos. Sin pedir permiso.</p></li>
-      <li><h3>A la IA, lo justo</h3><p>Solo se le envía lo necesario para cada tarea. Nada más.</p></li>
-      <li><h3>Ni sustituimos a tu gestoría ni te cambiamos todo</h3><p>La gestoría sigue haciendo lo suyo. Y los programas que te funcionan se quedan.</p></li>
-    </ul>
-  </div>
-</section>
-
 <!-- ======================= preguntas ======================= -->
 <section class="secc franja" id="preguntas">
   <div class="cont preguntas-in">
     <div class="secc-cab"><p class="ante">Preguntas frecuentes</p><h2>Lo que nos suelen preguntar</h2></div>
     <div class="faq">
       <details><summary>No entiendo de tecnología. ¿Es para mí?</summary><p>Sí. Tú conoces tu negocio y nosotros la tecnología. Te hablamos sin jerga y empezamos por una sola cosa.</p></details>
-      <details><summary>¿Tengo que contratar todo el ecosistema?</summary><p>No. Cada módulo funciona por separado. Lo normal es empezar por el que más te duele y añadir los demás cuando te hagan falta.</p></details>
-      <details><summary>¿Puedo empezar solo con Flow o con Turnos?</summary><p>Sí. Flow lo puedes probar 30 días gratis. Turnos se abre por lista de espera: te apuntas y te avisamos.</p></details>
+      <details><summary>¿Tengo que contratarlo todo?</summary><p>No. Cada aplicación funciona por separado y empiezas por la que más te duele. Flow lo puedes probar 30 días gratis. Turnos se abre por lista de espera: te apuntas y te avisamos.</p></details>
       <details><summary>¿Cuánto cuesta?</summary><p>La primera llamada, nada. Flow tiene una cuota mensual por empresa, sin pagar por usuario. Los trabajos a medida, un precio cerrado y por escrito antes de empezar. Te lo decimos en la llamada, según tu caso.</p></details>
-      <details><summary>¿Mis datos están seguros?</summary><p>Se guardan en servidores de la Unión Europea, con copias de seguridad. Son tuyos y puedes descargarlos cuando quieras. A la IA solo se le envía lo necesario para cada tarea.</p></details>
+      <details><summary>¿Mis datos están seguros?</summary><p>Se guardan en servidores de la Unión Europea, con copias de seguridad. Son tuyos y te los llevas cuando quieras. A la IA solo se le envía lo necesario para cada tarea.</p></details>
       <details><summary>¿La IA va a sustituir a mi equipo?</summary><p>No. Hoy hace tareas sueltas, no el trabajo completo de una persona, y hay que revisarla. Lo que buscamos es quitar horas de copiar y pegar.</p></details>
-      <details><summary>¿Tengo que cambiar los programas que ya uso?</summary><p>Casi nunca. Primero intentamos conectar lo que ya tienes. Solo proponemos algo nuevo cuando lo actual no da más de sí.</p></details>
+      <details><summary>¿Tengo que cambiar los programas que ya uso?</summary><p>Casi nunca. Primero intentamos conectar lo que ya tienes. Y tu gestoría sigue haciendo lo suyo.</p></details>
       <details><summary>¿Dais formación?</summary><p>No damos cursos. Sí enseñamos a tu equipo a usar lo que te entregamos, hasta que lo manejéis sin nosotros.</p></details>
-      <details><summary>¿Convertís un Excel en aplicación?</summary><p>Sí. Nos lo enseñas compartiendo pantalla, sin enviarnos nada, y te damos un precio cerrado. Flow nació así.</p></details>
     </div>
   </div>
 </section>
@@ -374,7 +277,7 @@
   <div class="cierre-tarjeta">
     <div class="cierre-texto">
       <p class="ante">Contacto</p>
-      <h2>Cuéntanos qué hueco tiene tu empresa.</h2>
+      <h2>¿Y tú qué te preguntas cada semana?</h2>
       <p class="cierre-entradilla">Con dos líneas basta. Te respondemos en un día laborable para quedar en una videollamada gratuita de 30 minutos.</p>
       <a class="cierre-correo" href="mailto:hola@iharlabs.com"><span>O escríbenos</span><b>hola@iharlabs.com</b></a>
     </div>
@@ -428,7 +331,7 @@
     </div>
     <nav class="pie-enl" aria-label="Ihar Labs">
       <h2>Ihar Labs</h2>
-      <a href="#ecosistema">Ecosistema</a><a href="#paquetes">Paquetes</a><a href="#servicios">Automatizaciones y a medida</a><a href="#como">Cómo trabajamos</a><a href="#preguntas">Preguntas</a>
+      <a href="#ecosistema">Ecosistema</a><a href="#servicios">Automatizaciones y a medida</a><a href="#como">Cómo trabajamos</a><a href="#preguntas">Preguntas</a>
     </nav>
     <nav class="pie-enl" aria-label="Aplicaciones">
       <h2>Aplicaciones</h2>
