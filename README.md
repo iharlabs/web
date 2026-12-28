@@ -1,6 +1,6 @@
 # Web de Ihar Labs (iharlabs.com)
 
-Software e IA para pymes sin humo: el ecosistema (Flow, Turnos, Tareas, Documentos y Copiloto) y, como segunda vía,
+El ecosistema completo para tu empresa (Flow, Turnos, Tareas, Clientes y Copiloto) y, como segunda vía,
 automatizaciones y aplicaciones a medida. Sin formación ni asesoría por horas. El diseño está explicado en `DESIGN.md`.
 
 Página estática: `index.html`, `flow/`, `estilos.css`, `web.js`, `legal/`, `img/` y `fuentes/`.

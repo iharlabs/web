@@ -1,8 +1,9 @@
 # Dirección de diseño · iharlabs.com
 
-Decidida el 27-12-2026. Ihar Labs construye **el sistema operativo de una pyme**: aplicaciones conectadas para el
-dinero, el equipo, las tareas y los documentos, con una IA que cruza los datos y avisa antes del problema.
-Frase de marca: **Software e IA para pymes sin humo.** Las automatizaciones y las aplicaciones a medida son la
+Decidida el 27-12-2026; enfoque cambiado por Igor el 28-12-2026. Ihar Labs es **el ecosistema completo para tu
+empresa**: aplicaciones para el dinero, el equipo, las tareas y los clientes, con una IA integrada que cruza los datos
+y avisa antes del problema. La IA no es el titular. No decir que las aplicaciones ya están conectadas hasta que lo estén.
+Frase de marca: **El ecosistema completo para tu empresa.** Las automatizaciones y las aplicaciones a medida son la
 segunda vía, no la idea principal. No se da formación ni asesoría por horas.
 
 Los valores viven en `estilos.css`.
@@ -18,7 +19,7 @@ La acción que importa: **pedir la llamada gratuita o contar su caso**.
 1. **Cabecera** pegada arriba: marca escrita, menú y botón en blanco roto. Por debajo de 1100 px, botón «Menú».
 2. **Portada**: titular enorme y, a la derecha, un tablero con los cuatro módulos y un aviso del Copiloto.
 3. **El problema**: tres dolores numerados.
-4. **El ecosistema** (`#ecosistema`): Flow y Turnos con captura real; Tareas y Documentos sin captura. Debajo, la franja del Copiloto.
+4. **El ecosistema** (`#ecosistema`): Flow y Turnos con captura real; Tareas y Clientes sin captura. Debajo, la franja del Copiloto.
 5. **Un día con Ihar Labs**: línea de tiempo de cuatro horas. La última, en rojo.
 6. **Paquetes**: Base, Negocio y Completo, por alcance. Sin precios.
 7. **Automatizaciones y a medida** (`#servicios`) con los ejemplos por negocio (`#ejemplos`).
